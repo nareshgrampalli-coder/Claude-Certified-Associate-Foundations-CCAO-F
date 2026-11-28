@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Complete study guide and practice materials for Claude Certified Associate – Foundations (CCAO-F) certification exam">
-    <meta name="keywords" content="Claude, Certification, CCAO-F, Study Guide, Practice Exam">
-    <title>Claude Certified Associate – Foundations (CCAO-F) Study Guide</title>
+    <meta name="description" content="Complete study materials for Claude Certified Associate – Foundations (CCAO-F) certification exam">
+    <title>CCAO-F Study Materials</title>
     <style>
         * {
             margin: 0;
@@ -14,7 +13,7 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
             color: #333;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -23,7 +22,7 @@
         }
 
         .container {
-            max-width: 1200px;
+            max-width: 900px;
             margin: 0 auto;
             background: white;
             border-radius: 12px;
@@ -40,23 +39,14 @@
 
         header h1 {
             font-size: 2.5em;
-            margin-bottom: 10px;
+            margin-bottom: 15px;
             font-weight: bold;
         }
 
         header p {
-            font-size: 1.2em;
+            font-size: 1.1em;
             opacity: 0.95;
-            margin-bottom: 20px;
-        }
-
-        .badge {
-            display: inline-block;
-            background: rgba(255, 255, 255, 0.3);
-            padding: 8px 16px;
-            border-radius: 20px;
-            margin: 5px;
-            font-size: 0.9em;
+            margin-bottom: 10px;
         }
 
         main {
@@ -65,96 +55,46 @@
 
         .overview {
             background: #f8f9fa;
-            padding: 30px;
+            padding: 25px;
             border-radius: 8px;
-            margin-bottom: 40px;
+            margin-bottom: 30px;
             border-left: 4px solid #667eea;
         }
 
-        .overview h2 {
-            margin-bottom: 15px;
-            color: #667eea;
-        }
-
-        .stats {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 20px;
-            margin-bottom: 40px;
-        }
-
-        .stat-card {
-            background: white;
-            border: 2px solid #e0e0e0;
-            padding: 20px;
-            border-radius: 8px;
-            text-align: center;
-            transition: transform 0.3s, border-color 0.3s;
-        }
-
-        .stat-card:hover {
-            transform: translateY(-5px);
-            border-color: #667eea;
-        }
-
-        .stat-card .number {
-            font-size: 2em;
-            font-weight: bold;
-            color: #667eea;
-            margin-bottom: 10px;
-        }
-
-        .stat-card .label {
-            font-size: 0.9em;
-            color: #666;
-        }
-
-        .materials {
-            margin-bottom: 40px;
-        }
-
-        .materials h2 {
-            color: #667eea;
-            margin-bottom: 20px;
-            font-size: 1.8em;
+        .overview p {
+            margin-bottom: 12px;
         }
 
         .materials-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 20px;
-            margin-bottom: 30px;
+            margin-bottom: 40px;
         }
 
         .material-card {
             background: white;
             border: 2px solid #e0e0e0;
             border-radius: 8px;
-            padding: 20px;
+            padding: 25px;
             transition: all 0.3s ease;
             display: flex;
             flex-direction: column;
         }
 
         .material-card:hover {
-            transform: translateY(-8px);
+            transform: translateY(-5px);
             border-color: #667eea;
-            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
-        }
-
-        .material-card .icon {
-            font-size: 2em;
-            margin-bottom: 10px;
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.15);
         }
 
         .material-card h3 {
             color: #667eea;
-            margin-bottom: 8px;
-            font-size: 1.1em;
+            margin-bottom: 10px;
+            font-size: 1.3em;
         }
 
         .material-card p {
-            font-size: 0.9em;
             color: #666;
             margin-bottom: 15px;
             flex-grow: 1;
@@ -164,116 +104,126 @@
             display: inline-block;
             background: #667eea;
             color: white;
-            padding: 8px 16px;
-            border-radius: 4px;
+            padding: 10px 20px;
+            border-radius: 5px;
             text-decoration: none;
-            font-size: 0.9em;
+            font-weight: bold;
             transition: background 0.3s;
             text-align: center;
+            width: 100%;
         }
 
         .material-card .link-button:hover {
             background: #764ba2;
         }
 
-        .domains {
-            margin-bottom: 40px;
+        .domains-overview {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
         }
 
-        .domains h2 {
+        .domains-overview h2 {
             color: #667eea;
             margin-bottom: 20px;
-            font-size: 1.8em;
-        }
-
-        .domains-list {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 15px;
         }
 
         .domain-item {
-            background: white;
-            border: 1px solid #e0e0e0;
-            border-left: 4px solid #667eea;
-            padding: 15px;
-            border-radius: 4px;
-        }
-
-        .domain-item h4 {
-            color: #667eea;
-            margin-bottom: 8px;
+            padding: 12px 0;
+            border-bottom: 1px solid #ddd;
             display: flex;
+            justify-content: space-between;
             align-items: center;
-            gap: 10px;
         }
 
-        .domain-item .percentage {
+        .domain-item:last-child {
+            border-bottom: none;
+        }
+
+        .domain-name {
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .domain-weight {
             background: #667eea;
             color: white;
-            padding: 2px 10px;
-            border-radius: 20px;
+            padding: 3px 10px;
+            border-radius: 15px;
             font-size: 0.85em;
             font-weight: bold;
         }
 
-        .domain-item p {
-            font-size: 0.9em;
-            color: #666;
-        }
-
-        .cta {
+        .cta-section {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
-            padding: 40px;
+            padding: 30px;
             border-radius: 8px;
             text-align: center;
-            margin: 40px 0;
+            margin-bottom: 30px;
         }
 
-        .cta h2 {
+        .cta-section h2 {
+            color: white;
             margin-bottom: 15px;
-            font-size: 1.8em;
-        }
-
-        .cta p {
-            font-size: 1.1em;
-            margin-bottom: 20px;
+            border: none;
         }
 
         .cta-buttons {
             display: flex;
-            gap: 15px;
+            gap: 10px;
             justify-content: center;
             flex-wrap: wrap;
+            margin-top: 15px;
         }
 
-        .btn {
-            padding: 12px 30px;
-            border-radius: 4px;
+        .cta-buttons a {
             text-decoration: none;
-            font-weight: bold;
-            transition: all 0.3s;
-            border: 2px solid white;
-            display: inline-block;
-        }
-
-        .btn-primary {
             background: white;
             color: #667eea;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s ease;
         }
 
-        .btn-primary:hover {
+        .cta-buttons a:hover {
             background: #f0f0f0;
+            transform: translateY(-2px);
         }
 
-        .btn-secondary {
-            background: transparent;
-            color: white;
+        .study-sequence {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
         }
 
-        .btn-secondary:hover {
-            background: rgba(255, 255, 255, 0.2);
+        .study-sequence h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+
+        .week {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: white;
+            border-left: 4px solid #667eea;
+            border-radius: 5px;
+        }
+
+        .week h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .week ul {
+            margin: 0 0 0 20px;
+        }
+
+        .week li {
+            margin: 5px 0;
         }
 
         footer {
@@ -289,32 +239,13 @@
             font-size: 0.9em;
         }
 
-        .success-checklist {
-            background: #f0f7ff;
-            border: 2px solid #667eea;
-            padding: 25px;
-            border-radius: 8px;
-            margin-bottom: 30px;
-        }
-
-        .success-checklist h3 {
+        footer a {
             color: #667eea;
-            margin-bottom: 15px;
+            text-decoration: none;
         }
 
-        .checklist-item {
-            display: flex;
-            align-items: center;
-            margin-bottom: 10px;
-            font-size: 0.95em;
-        }
-
-        .checklist-item:before {
-            content: "✓";
-            color: #667eea;
-            font-weight: bold;
-            margin-right: 10px;
-            font-size: 1.2em;
+        footer a:hover {
+            text-decoration: underline;
         }
 
         @media (max-width: 768px) {
@@ -326,16 +257,16 @@
                 padding: 20px;
             }
 
+            .materials-grid {
+                grid-template-columns: 1fr;
+            }
+
             .cta-buttons {
                 flex-direction: column;
             }
 
-            .btn {
+            .cta-buttons a {
                 width: 100%;
-            }
-
-            .materials-grid, .domains-list {
-                grid-template-columns: 1fr;
             }
         }
     </style>
@@ -343,182 +274,148 @@
 <body>
     <div class="container">
         <header>
-            <h1>🎓 Claude Certified Associate – Foundations (CCAO-F)</h1>
-            <p>Complete Study Guide & Practice Materials for Certification Success</p>
-            <div>
-                <span class="badge">📚 9 Study Documents</span>
-                <span class="badge">🎯 25+ Practice Questions</span>
-                <span class="badge">💼 15+ Real-World Scenarios</span>
-                <span class="badge">📊 2 Study Plans</span>
-            </div>
+            <h1>🎓 Claude Certified Associate – Foundations</h1>
+            <p>CCAO-F Study Materials & Practice</p>
         </header>
 
         <main>
             <div class="overview">
-                <h2>Welcome to Your Complete CCAO-F Study Package!</h2>
-                <p>
-                    This comprehensive resource contains everything you need to prepare for and pass the Claude Certified Associate – Foundations (CCAO-F) exam. 
-                    Whether you have 2 weeks or 4 weeks to study, we have a structured plan for you.
-                </p>
+                <p><strong>Welcome!</strong> Complete study materials for the CCAO-F exam. Follow the 4-week study plan below.</p>
+                <p><strong>Exam Info:</strong> 60-70 questions | 120 minutes | Passing Score: 720/1000</p>
             </div>
 
-            <div class="stats">
-                <div class="stat-card">
-                    <div class="number">9</div>
-                    <div class="label">Study Documents</div>
-                </div>
-                <div class="stat-card">
-                    <div class="number">25+</div>
-                    <div class="label">Practice Questions</div>
-                </div>
-                <div class="stat-card">
-                    <div class="number">15+</div>
-                    <div class="label">Scenario Exercises</div>
-                </div>
-                <div class="stat-card">
-                    <div class="number">20-30</div>
-                    <div class="label">Study Hours (est.)</div>
-                </div>
-            </div>
-
-            <div class="cta">
-                <h2>🚀 Get Started Now!</h2>
-                <p>Choose where to begin your study journey</p>
+            <div class="cta-section">
+                <h2>Quick Start</h2>
                 <div class="cta-buttons">
-                    <a href="#materials" class="btn btn-primary">📖 View All Materials</a>
-                    <a href="./QUICK_START.md" class="btn btn-secondary">⚡ Quick Start (5 min)</a>
+                    <a href="docs/pages/quick-start.html">⚡ 5-Minute Quick Start</a>
+                    <a href="docs/pages/study-guide.html">📖 Start Studying</a>
                 </div>
             </div>
 
-            <div class="domains">
-                <h2>🎯 The 7 Exam Domains</h2>
-                <div class="domains-list">
-                    <div class="domain-item">
-                        <h4>Output Evaluation & Validation <span class="percentage">21%</span></h4>
-                        <p>Can you tell if Claude's output is correct before using it?</p>
-                    </div>
-                    <div class="domain-item">
-                        <h4>Workflow Integration <span class="percentage">16%</span></h4>
-                        <p>Can you design workflows with appropriate Claude roles?</p>
-                    </div>
-                    <div class="domain-item">
-                        <h4>Governance & Risk <span class="percentage">15%</span></h4>
-                        <p>Do you use Claude responsibly and ethically?</p>
-                    </div>
-                    <div class="domain-item">
-                        <h4>Prompting <span class="percentage">14%</span></h4>
-                        <p>Can you write effective prompts for better results?</p>
-                    </div>
-                    <div class="domain-item">
-                        <h4>Product Selection <span class="percentage">12%</span></h4>
-                        <p>Do you choose the right Claude tool for the job?</p>
-                    </div>
-                    <div class="domain-item">
-                        <h4>Configuration <span class="percentage">12%</span></h4>
-                        <p>Can you set up Claude Projects correctly?</p>
-                    </div>
-                    <div class="domain-item">
-                        <h4>Troubleshooting <span class="percentage">10%</span></h4>
-                        <p>Can you diagnose and fix Claude issues?</p>
-                    </div>
+            <div class="domains-overview">
+                <h2>7 Domains (by exam weight)</h2>
+                <div class="domain-item">
+                    <span class="domain-name">1. Output Evaluation & Validation</span>
+                    <span class="domain-weight">21%</span>
+                </div>
+                <div class="domain-item">
+                    <span class="domain-name">2. Workflow Integration</span>
+                    <span class="domain-weight">16%</span>
+                </div>
+                <div class="domain-item">
+                    <span class="domain-name">3. Governance & Risk</span>
+                    <span class="domain-weight">15%</span>
+                </div>
+                <div class="domain-item">
+                    <span class="domain-name">4. Prompting & Task Execution</span>
+                    <span class="domain-weight">14%</span>
+                </div>
+                <div class="domain-item">
+                    <span class="domain-name">5. Product & Model Selection</span>
+                    <span class="domain-weight">12%</span>
+                </div>
+                <div class="domain-item">
+                    <span class="domain-name">6. Configuration & Knowledge</span>
+                    <span class="domain-weight">12%</span>
+                </div>
+                <div class="domain-item">
+                    <span class="domain-name">7. Troubleshooting & Optimization</span>
+                    <span class="domain-weight">10%</span>
                 </div>
             </div>
 
-            <div class="materials" id="materials">
-                <h2>📚 Study Materials</h2>
-                <p style="margin-bottom: 25px; color: #666;">
-                    <strong>Start with QUICK_START.md</strong> for a 5-minute orientation, then follow the recommended study sequence based on your available time.
-                </p>
+            <div class="materials-grid">
+                <div class="material-card">
+                    <h3>📖 Study Guide</h3>
+                    <p>Complete overview of all 7 domains. Start here to understand everything.</p>
+                    <a href="docs/pages/study-guide.html" class="link-button">Read →</a>
+                </div>
 
-                <div class="materials-grid">
-                    <div class="material-card">
-                        <div class="icon">⚡</div>
-                        <h3>Quick Start</h3>
-                        <p>5-minute orientation + first hour action plan. The perfect entry point for your study journey.</p>
-                        <a href="./QUICK_START.md" class="link-button">Start Reading →</a>
-                    </div>
+                <div class="material-card">
+                    <h3>🔥 Domain 1 Practice</h3>
+                    <p>10 questions focused on Domain 1 (21% of exam). Most important.</p>
+                    <a href="docs/pages/domain1-practice.html" class="link-button">Practice →</a>
+                </div>
 
-                    <div class="material-card">
-                        <div class="icon">📖</div>
-                        <h3>Complete Roadmap</h3>
-                        <p>Full navigation guide, recommended study sequences, FAQ, and resource recommendations.</p>
-                        <a href="./README.md" class="link-button">View Roadmap →</a>
-                    </div>
+                <div class="material-card">
+                    <h3>❓ All Domains Practice</h3>
+                    <p>15 comprehensive questions covering Domains 2-7.</p>
+                    <a href="docs/pages/all-domains-practice.html" class="link-button">Practice →</a>
+                </div>
 
-                    <div class="material-card">
-                        <div class="icon">🎓</div>
-                        <h3>Study Guide (All Domains)</h3>
-                        <p>Detailed explanation of all 7 exam domains with key concepts, principles, and study strategies.</p>
-                        <a href="docs/pages/study-guide.html" class="link-button">Read Guide →</a>
-                    </div>
+                <div class="material-card">
+                    <h3>🌍 Real-World Scenarios</h3>
+                    <p>5 practical scenarios showing real-world applications.</p>
+                    <a href="docs/pages/scenarios.html" class="link-button">View →</a>
+                </div>
 
-                    <div class="material-card">
-                        <div class="icon">🔥</div>
-                        <h3>Domain 1 Practice (Priority)</h3>
-                        <p>10 detailed practice questions on Output Evaluation (the most important domain at 21% of exam).</p>
-                        <a href="docs/pages/domain1-practice.html" class="link-button">Practice Now →</a>
-                    </div>
+                <div class="material-card">
+                    <h3>⚡ Quick Reference</h3>
+                    <p>Quick lookup tables and exam day tips for final review.</p>
+                    <a href="docs/pages/quick-reference.html" class="link-button">Review →</a>
+                </div>
 
-                    <div class="material-card">
-                        <div class="icon">🎯</div>
-                        <h3>All Domains Practice</h3>
-                        <p>15 comprehensive practice questions covering all 7 domains with detailed explanations.</p>
-                        <a href="docs/pages/all-domains-practice.html" class="link-button">Start Practice →</a>
-                    </div>
-
-                    <div class="material-card">
-                        <div class="icon">💼</div>
-                        <h3>Real-World Scenarios</h3>
-                        <p>5 scenario sets (15+ exercises) with realistic situations showing how to apply concepts.</p>
-                        <a href="docs/pages/scenarios.html" class="link-button">View Scenarios →</a>
-                    </div>
-
-                    <div class="material-card">
-                        <div class="icon">⚡</div>
-                        <h3>Quick Reference Cheat Sheet</h3>
-                        <p>Quick lookup tables, decision frameworks, and exam day tips for last-minute review.</p>
-                        <a href="docs/pages/quick-reference.html" class="link-button">Review Sheet →</a>
-                    </div>
-
-                    <div class="material-card">
-                        <div class="icon">📊</div>
-                        <h3>Exam Strategy & Study Tracker</h3>
-                        <p>4-week study program, domain mastery checklist, practice exam tracking, and success indicators.</p>
-                        <a href="docs/pages/study-tracker.html" class="link-button">View Strategy →</a>
-                    </div>
+                <div class="material-card">
+                    <h3>📋 Study Tracker</h3>
+                    <p>4-week study plan and progress tracking checklist.</p>
+                    <a href="docs/pages/study-tracker.html" class="link-button">View →</a>
                 </div>
             </div>
 
-            <div class="success-checklist">
-                <h3>✅ Success Indicators - You're Ready When You Can:</h3>
-                <div class="checklist-item">Explain all 7 domains in plain English</div>
-                <div class="checklist-item">Score 75%+ on domain-specific practice questions</div>
-                <div class="checklist-item">Take a full practice exam and score 720+</div>
-                <div class="checklist-item">Identify Claude evaluation issues in 10-15 seconds</div>
-                <div class="checklist-item">Explain why high-stakes outputs need human review</div>
-                <div class="checklist-item">Design a Claude workflow for a real problem</div>
-                <div class="checklist-item">Manage time well on practice exams (2 min per question)</div>
-                <div class="checklist-item">Consistently score 720+ on practice tests</div>
+            <div class="study-sequence">
+                <h2>4-Week Study Plan</h2>
+                
+                <div class="week">
+                    <h4>Week 1: Foundation (3-4 hours)</h4>
+                    <ul>
+                        <li>Read the Study Guide</li>
+                        <li>Focus on understanding all 7 domains</li>
+                        <li>Special emphasis on Domain 1 (21%)</li>
+                    </ul>
+                </div>
+
+                <div class="week">
+                    <h4>Week 2: Deep Dive (4-5 hours)</h4>
+                    <ul>
+                        <li>Complete Domain 1 Practice (10 questions)</li>
+                        <li>Complete All Domains Practice (15 questions)</li>
+                        <li>Review explanations carefully</li>
+                    </ul>
+                </div>
+
+                <div class="week">
+                    <h4>Week 3: Real-World (3-4 hours)</h4>
+                    <ul>
+                        <li>Work through Real-World Scenarios</li>
+                        <li>Take full-length practice exams</li>
+                        <li>Review every incorrect answer</li>
+                    </ul>
+                </div>
+
+                <div class="week">
+                    <h4>Week 4: Final Prep (2-3 hours)</h4>
+                    <ul>
+                        <li>Take more practice exams</li>
+                        <li>Quick Reference review</li>
+                        <li>Get good sleep before exam</li>
+                    </ul>
+                </div>
             </div>
 
-            <div class="cta">
-                <h2>💡 Key Success Principles</h2>
-                <div style="text-align: left; max-width: 600px; margin: 20px auto; font-size: 1em;">
-                    <p><strong>1.</strong> Claude's output is a draft, not a finished product</p>
-                    <p><strong>2.</strong> Fluency ≠ Accuracy — confident ≠ correct</p>
-                    <p><strong>3.</strong> Verify by risk — verification depth = output stakes</p>
-                    <p><strong>4.</strong> Humans keep final authority — especially on high-stakes decisions</p>
-                    <p><strong>5.</strong> Clear context wins — task + audience + format = better output</p>
+            <div class="cta-section">
+                <h2>Ready to Begin?</h2>
+                <p>Start your 4-week journey to passing the CCAO-F exam</p>
+                <div class="cta-buttons">
+                    <a href="docs/pages/study-guide.html">Start Studying →</a>
                 </div>
             </div>
         </main>
 
         <footer>
-            <p><strong>Claude Certified Associate – Foundations (CCAO-F) Study Materials</strong></p>
+            <p><strong>CCAO-F Study Materials</strong></p>
             <p>Format: 60-70 questions | Time: 120 minutes | Passing Score: 720/1000</p>
-            <p>📍 All materials available as Markdown files in this repository</p>
-            <p>🔗 Repository: <a href="https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-" style="color: #667eea; text-decoration: none;">GitHub - CCAO-F Study Materials</a></p>
-            <p>✅ Last Updated: November 2026 | Version: 1.1 (70 questions format)</p>
+            <p><a href="docs/pages/overview.html">📖 Project Overview</a> | <a href="https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-" target="_blank">🐙 GitHub</a></p>
+            <p>✅ Last Updated: November 2026</p>
         </footer>
     </div>
 </body>
