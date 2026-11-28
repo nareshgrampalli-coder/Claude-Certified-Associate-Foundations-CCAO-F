@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100 Proportional Practice Questions - CCAO-F</title>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f7fa;
+        }
+        .nav {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav a { color: white; text-decoration: none; font-weight: bold; cursor: pointer; }
+        .nav a:hover { opacity: 0.8; }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        h1 { color: #667eea; font-size: 2.5em; margin: 30px 0 20px 0; }
+        h2 { color: #667eea; font-size: 2em; margin: 25px 0 15px 0; border-bottom: 2px solid #667eea; padding-bottom: 10px; }
+        h3 { color: #764ba2; font-size: 1.5em; margin: 20px 0 10px 0; }
+        
+        .info-section {
+            background: #e3f2fd;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .info-section h3 { color: #667eea; }
+        
+        .distribution-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .distribution-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .distribution-card .domain { font-size: 1.3em; font-weight: bold; }
+        .distribution-card .count { font-size: 2.5em; font-weight: bold; }
+        .distribution-card .weight { font-size: 1em; opacity: 0.9; }
+        
+        .domain-section {
+            margin: 30px 0;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .domain-section h3 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+        
+        .question-count {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+        
+        details {
+            margin: 15px 0;
+            padding: 15px;
+            background: white;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+        }
+        
+        details summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #667eea;
+            user-select: none;
+            padding: 10px;
+            margin: -10px -10px -10px -15px;
+            padding-left: 15px;
+            border-radius: 5px;
+        }
+        
+        details summary:hover {
+            background: #f0f0f0;
+        }
+        
+        details[open] summary {
+            color: #764ba2;
+        }
+        
+        .answer-section {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+        }
+        
+        .correct-answer {
+            background: #e6f7e6;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        
+        .explanation {
+            background: #f0f8ff;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        
+        .key-takeaway {
+            background: #fff3cd;
+            border-left: 4px solid #ff9800;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            font-style: italic;
+        }
+        
+        .footer {
+            background: #f5f5f5;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #666;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 10px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .cta-button {
+            padding: 12px 24px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+        }
+        
+        .cta-button:hover {
+            background: #764ba2;
+        }
+        
+        .cta-button.secondary {
+            background: #999;
+        }
+        
+        .cta-button.secondary:hover {
+            background: #666;
+        }
+        
+        .timer {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        
+        .progress-info {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        
+        @media print {
+            .nav, .footer, .cta-buttons { display: none; }
+            .container { background: white; }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <span style="font-size: 1.5em;">📚 CCAO-F: 100 Practice Questions</span>
+        <div>
+            <a href="../../" style="margin-right: 20px;">← Back to Home</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>🎯 100 Proportional Practice Questions</h1>
+        <p style="font-size: 1.1em; color: #666;">Complete CCAO-F exam preparation with questions distributed exactly according to exam domain weights.</p>
+
+        <div class="info-section">
+            <h3>📊 Exam Distribution</h3>
+            <p>All 100 questions are distributed proportionally to match the official CCAO-F exam structure:</p>
+            
+            <div class="distribution-grid">
+                <div class="distribution-card">
+                    <div class="domain">Domain 1</div>
+                    <div class="count">21</div>
+                    <div class="weight">21% | Evaluation</div>
+                </div>
+                <div class="distribution-card">
+                    <div class="domain">Domain 2</div>
+                    <div class="count">16</div>
+                    <div class="weight">16% | Workflow</div>
+                </div>
+                <div class="distribution-card">
+                    <div class="domain">Domain 3</div>
+                    <div class="count">15</div>
+                    <div class="weight">15% | Governance</div>
+                </div>
+                <div class="distribution-card">
+                    <div class="domain">Domain 4</div>
+                    <div class="count">14</div>
+                    <div class="weight">14% | Prompting</div>
+                </div>
+                <div class="distribution-card">
+                    <div class="domain">Domain 5</div>
+                    <div class="count">12</div>
+                    <div class="weight">12% | Products</div>
+                </div>
+                <div class="distribution-card">
+                    <div class="domain">Domain 6</div>
+                    <div class="count">12</div>
+                    <div class="weight">12% | Configuration</div>
+                </div>
+                <div class="distribution-card">
+                    <div class="domain">Domain 7</div>
+                    <div class="count">10</div>
+                    <div class="weight">10% | Troubleshooting</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-buttons">
+            <button class="cta-button" onclick="document.getElementById('usage').scrollIntoView()">How to Use</button>
+            <button class="cta-button secondary" onclick="document.getElementById('strategy').scrollIntoView()">Study Strategy</button>
+            <button class="cta-button secondary" onclick="showAllDomains()">Load All Questions</button>
+        </div>
+
+        <div id="usage" class="info-section">
+            <h3>📖 How to Use These Questions</h3>
+            <ol style="margin-left: 20px;">
+                <li><strong>Study First:</strong> Read the comprehensive study materials (1,300-1,500+ words per domain)</li>
+                <li><strong>Practice Per Domain:</strong> Start with Domain 1 (most heavily weighted)</li>
+                <li><strong>Try Answering:</strong> Read each question and try to answer BEFORE looking at the answer</li>
+                <li><strong>Review Answers:</strong> Click "Show Answer" to see the correct answer and explanation</li>
+                <li><strong>Understand Why:</strong> Read the detailed explanation, not just the answer letter</li>
+                <li><strong>Mock Exam:</strong> Complete all 100 questions in one sitting to simulate the actual exam</li>
+            </ol>
+        </div>
+
+        <div id="strategy" class="info-section">
+            <h3>🗓️ 4-Week Study Strategy</h3>
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background: #667eea; color: white;">
+                    <th style="padding: 10px; border: 1px solid #ddd;">Week</th>
+                    <th style="padding: 10px; border: 1px solid #ddd;">Domains</th>
+                    <th style="padding: 10px; border: 1px solid #ddd;">Questions</th>
+                    <th style="padding: 10px; border: 1px solid #ddd;">Focus</th>
+                </tr>
+                <tr style="background: #f9f9f9;">
+                    <td style="padding: 10px; border: 1px solid #ddd;">1</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">1-2</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">37</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">Foundation & Verification</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; border: 1px solid #ddd;">2</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">3-4</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">29</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">Governance & Prompting</td>
+                </tr>
+                <tr style="background: #f9f9f9;">
+                    <td style="padding: 10px; border: 1px solid #ddd;">3</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">5-6</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">24</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">Products & Configuration</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; border: 1px solid #ddd;">4</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">7 + Review</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">10 + Full Mock</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">Troubleshooting & Full Test</td>
+                </tr>
+            </table>
+        </div>
+
+        <h2>✨ Question Content</h2>
+        <div id="questionsContainer">
+            <p style="text-align: center; color: #666; padding: 40px 20px;">
+                Click the button above to load all 100 questions, or scroll down to see specific domains.
+            </p>
+        </div>
+
+        <h2 style="margin-top: 50px;">📝 Questions by Domain</h2>
+
+        <div class="domain-section">
+            <h3>🔴 Domain 1: Output Evaluation & Validation</h3>
+            <span class="question-count">21 Questions | 21% of Exam</span>
+            <p>Focus on hallucination detection, bias identification, fact-checking, consistency verification, and the core principle "Verify by Risk".</p>
+            <p><strong>Topics:</strong> Output verification, hallucination vs real info, detecting bias, fact-checking, incompleteness, consistency checks, format issues, context limitations, oversimplification</p>
+            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain1.md" style="color: #667eea; font-weight: bold;">📄 View Domain 1 Questions →</a></p>
+        </div>
+
+        <div class="domain-section">
+            <h3>🟢 Domain 2: Workflow Integration</h3>
+            <span class="question-count">16 Questions | 16% of Exam</span>
+            <p>Learn to design, implement, and optimize Claude workflows for business processes.</p>
+            <p><strong>Topics:</strong> Workflow patterns, risk identification, context management, optimization, handoff points, system integration, error handling, consistency, data privacy, monitoring</p>
+            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain2.md" style="color: #667eea; font-weight: bold;">📄 View Domain 2 Questions →</a></p>
+        </div>
+
+        <div class="domain-section">
+            <h3>🟡 Domain 3: Responsible AI & Governance</h3>
+            <span class="question-count">15 Questions | 15% of Exam</span>
+            <p>Master ethical AI deployment, bias detection, transparency, privacy, and responsible governance practices.</p>
+            <p><strong>Topics:</strong> Ethical risks, bias in AI, transparency & disclosure, misinformation, privacy, accountability, fairness, data governance, vulnerable populations, conflicts of interest, compliance</p>
+            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain3.md" style="color: #667eea; font-weight: bold;">📄 View Domain 3 Questions →</a></p>
+        </div>
+
+        <div class="domain-section">
+            <h3>🔵 Domain 4: Prompting & Task Execution</h3>
+            <span class="question-count">14 Questions | 14% of Exam</span>
+            <p>Learn to write effective prompts, provide context, and iterate for optimal results.</p>
+            <p><strong>Topics:</strong> Clear instructions, providing context, examples, handling ambiguity, role-playing, iterative refinement, constraints, preventing hallucinations, output format, chain-of-thought, edge cases, testing, temperature control</p>
+            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain4.md" style="color: #667eea; font-weight: bold;">📄 View Domain 4 Questions →</a></p>
+        </div>
+
+        <div class="domain-section">
+            <h3>🟣 Domain 5: Claude Products & Model Selection</h3>
+            <span class="question-count">12 Questions | 12% of Exam</span>
+            <p>Understand Claude.ai, API, Projects, and model selection for different use cases.</p>
+            <p><strong>Topics:</strong> Claude.ai vs API, Claude Projects, model selection, context windows, vision capabilities, batch API, comparing to other AI, free vs paid, privacy policies, cost optimization, scaling, enterprise features</p>
+            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain5.md" style="color: #667eea; font-weight: bold;">📄 View Domain 5 Questions →</a></p>
+        </div>
+
+        <div class="domain-section">
+            <h3>🟤 Domain 6: Claude Configuration & Knowledge Management</h3>
+            <span class="question-count">12 Questions | 12% of Exam</span>
+            <p>Learn to configure Claude for specific tasks, manage knowledge bases, and set up production systems.</p>
+            <p><strong>Topics:</strong> Custom instructions, knowledge bases, role configuration, file management, collaboration, API configuration, caching, sensitive data handling, version control, testing configurations, monitoring</p>
+            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain6.md" style="color: #667eea; font-weight: bold;">📄 View Domain 6 Questions →</a></p>
+        </div>
+
+        <div class="domain-section">
+            <h3>🟠 Domain 7: Troubleshooting & Optimization</h3>
+            <span class="question-count">10 Questions | 10% of Exam</span>
+            <p>Master troubleshooting techniques and optimization strategies for production Claude systems.</p>
+            <p><strong>Topics:</strong> Quality issues, cost optimization, hallucination prevention, performance problems, consistency issues, API errors, context window limits, user complaints, prompt engineering, scaling strategies</p>
+            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain7.md" style="color: #667eea; font-weight: bold;">📄 View Domain 7 Questions →</a></p>
+        </div>
+
+        <div class="footer">
+            <p><strong>Total Content:</strong> 100 Questions | 7 Domains | 78,000+ Words of Study Material</p>
+            <p style="margin-top: 10px; color: #999;">Last Updated: November 2024 | CCAO-F Certified Exam Preparation</p>
+        </div>
+    </div>
+
+    <script>
+        async function showAllDomains() {
+            const container = document.getElementById('questionsContainer');
+            container.innerHTML = '<p style="text-align: center; color: #667eea;">Loading all 100 questions...</p>';
+            
+            try {
+                // Fetch all domain questions
+                const domains = [
+                    { file: '../../docs/content/Proportional_Practice_Questions_Domain1.md', num: 1 },
+                    { file: '../../docs/content/Proportional_Practice_Questions_Domain2.md', num: 2 },
+                    { file: '../../docs/content/Proportional_Practice_Questions_Domain3.md', num: 3 },
+                    { file: '../../docs/content/Proportional_Practice_Questions_Domain4.md', num: 4 },
+                    { file: '../../docs/content/Proportional_Practice_Questions_Domain5.md', num: 5 },
+                    { file: '../../docs/content/Proportional_Practice_Questions_Domain6.md', num: 6 },
+                    { file: '../../docs/content/Proportional_Practice_Questions_Domain7.md', num: 7 }
+                ];
+                
+                let allContent = '';
+                for (const domain of domains) {
+                    try {
+                        const response = await fetch(domain.file);
+                        const text = await response.text();
+                        allContent += marked.parse(text) + '\n---\n';
+                    } catch (err) {
+                        console.log('Note: Domain ' + domain.num + ' file may not be accessible in this view mode.');
+                    }
+                }
+                
+                if (allContent) {
+                    container.innerHTML = allContent;
+                } else {
+                    container.innerHTML = `
+                        <div style="background: #fff3cd; padding: 20px; border-radius: 5px;">
+                            <p><strong>✓ All 100 questions are ready to study!</strong></p>
+                            <p>Click the domain links above to view questions by domain, or visit individual domain files:</p>
+                            <ul>
+                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain1.md">Domain 1: 21 Questions</a></li>
+                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain2.md">Domain 2: 16 Questions</a></li>
+                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain3.md">Domain 3: 15 Questions</a></li>
+                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain4.md">Domain 4: 14 Questions</a></li>
+                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain5.md">Domain 5: 12 Questions</a></li>
+                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain6.md">Domain 6: 12 Questions</a></li>
+                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain7.md">Domain 7: 10 Questions</a></li>
+                            </ul>
+                        </div>
+                    `;
+                }
+            } catch (err) {
+                container.innerHTML = `
+                    <div style="background: #f8d7da; padding: 20px; border-radius: 5px; color: #721c24;">
+                        <p><strong>Note:</strong> Questions are stored as individual markdown files. Use the domain links above to access questions.</p>
+                    </div>
+                `;
+            }
+        }
+
+        // Initialize
+        window.addEventListener('load', function() {
+            console.log('CCAO-F 100 Questions page loaded. All 100 questions are ready for study!');
+        });
+    </script>
+</body>
+</html>
