@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain 1 Practice Questions - CCAO-F</title>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f7fa;
+        }
+        .nav {
+            background: #667eea;
+            color: white;
+            padding: 15px 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+        .nav a:hover {
+            opacity: 0.8;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        h1 { color: #667eea; font-size: 2.5em; margin: 30px 0 20px 0; }
+        h2 { color: #667eea; font-size: 2em; margin: 25px 0 15px 0; border-bottom: 2px solid #667eea; padding-bottom: 10px; }
+        h3 { color: #764ba2; font-size: 1.5em; margin: 20px 0 10px 0; }
+        h4 { color: #333; font-size: 1.2em; margin: 15px 0 8px 0; }
+        p { margin: 12px 0; }
+        ul, ol { margin: 15px 0 15px 30px; }
+        li { margin: 8px 0; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; font-family: 'Courier New', monospace; }
+        pre { background: #f4f4f4; padding: 15px; border-radius: 5px; overflow-x: auto; margin: 15px 0; }
+        pre code { padding: 0; background: none; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background: #f8f9ff; color: #667eea; font-weight: bold; }
+        tr:hover { background: #f9f9f9; }
+        blockquote { border-left: 4px solid #667eea; padding-left: 15px; margin-left: 0; color: #666; font-style: italic; }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            border-top: 1px solid #ddd;
+            margin-top: 40px;
+        }
+        footer a { color: #667eea; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">← Back to Home</a>
+        <span>🔥 Domain 1 Practice Questions</span>
+        <div>
+            <a href="all-domains-practice.html">All Domains →</a>
+        </div>
+    </div>
+    
+    <div class="container" id="content"></div>
+    
+    <footer>
+        <p>CCAO-F Study Materials | <a href="index.html">Home</a></p>
+    </footer>
+
+    <script>
+        async function loadMarkdown() {
+            try {
+                const response = await fetch('./Practice_Questions_Domain_1.md');
+                const markdown = await response.text();
+                const html = marked.parse(markdown);
+                document.getElementById('content').innerHTML = html;
+            } catch (error) {
+                document.getElementById('content').innerHTML = '<p>Error loading content. Please try again.</p>';
+            }
+        }
+        
+        loadMarkdown();
+    </script>
+</body>
+</html>
