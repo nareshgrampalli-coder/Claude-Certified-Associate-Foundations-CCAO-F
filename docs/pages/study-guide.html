@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quick Reference - CCAO-F</title>
+    <title>CCAO-F Complete Study Guide</title>
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <style>
         * {
@@ -60,6 +60,9 @@
         th { background: #f8f9ff; color: #667eea; font-weight: bold; }
         tr:hover { background: #f9f9f9; }
         blockquote { border-left: 4px solid #667eea; padding-left: 15px; margin-left: 0; color: #666; font-style: italic; }
+        .toc { background: #f8f9ff; padding: 20px; border-radius: 5px; margin: 20px 0; }
+        .toc a { color: #667eea; text-decoration: none; display: block; margin: 8px 0; }
+        .toc a:hover { text-decoration: underline; }
         footer {
             text-align: center;
             padding: 20px;
@@ -72,23 +75,24 @@
 </head>
 <body>
     <div class="nav">
-        <a href="index.html">← Back to Home</a>
-        <span>⚡ Quick Reference Cheat Sheet</span>
+        <a href="../../index.html">← Back to Home</a>
+        <span>CCAO-F Study Guide</span>
         <div>
-            <a href="study-tracker.html">Study Tracker →</a>
+            <a href="domain1-practice.html">Domain 1 →</a>
         </div>
     </div>
     
     <div class="container" id="content"></div>
     
     <footer>
-        <p>CCAO-F Study Materials | <a href="index.html">Home</a></p>
+        <p>CCAO-F Study Materials | <a href="../../index.html">Home</a> | <a href="README.md">Full README</a></p>
     </footer>
 
     <script>
+        // Load and render markdown
         async function loadMarkdown() {
             try {
-                const response = await fetch('./Quick_Reference_Cheat_Sheet.md');
+                const response = await fetch('../content/CCAO-F_Study_Guide.md');
                 const markdown = await response.text();
                 const html = marked.parse(markdown);
                 document.getElementById('content').innerHTML = html;

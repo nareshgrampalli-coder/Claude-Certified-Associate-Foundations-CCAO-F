@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Domain 1 Practice Questions - CCAO-F</title>
+    <title>Real-World Scenarios - CCAO-F</title>
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <style>
         * {
@@ -72,23 +72,23 @@
 </head>
 <body>
     <div class="nav">
-        <a href="index.html">← Back to Home</a>
-        <span>🔥 Domain 1 Practice Questions</span>
+        <a href="../../index.html">← Back to Home</a>
+        <span>🌍 Real-World Scenarios</span>
         <div>
-            <a href="all-domains-practice.html">All Domains →</a>
+            <a href="quick-reference.html">Quick Reference →</a>
         </div>
     </div>
     
     <div class="container" id="content"></div>
     
     <footer>
-        <p>CCAO-F Study Materials | <a href="index.html">Home</a></p>
+        <p>CCAO-F Study Materials | <a href="../../index.html">Home</a></p>
     </footer>
 
     <script>
         async function loadMarkdown() {
             try {
-                const response = await fetch('./Practice_Questions_Domain_1.md');
+                const response = await fetch('../content/Real_World_Scenario_Practice.md');
                 const markdown = await response.text();
                 const html = marked.parse(markdown);
                 document.getElementById('content').innerHTML = html;
