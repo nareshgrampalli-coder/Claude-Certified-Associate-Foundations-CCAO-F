@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain materials - CCAO-F</title>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f7fa;
+        }
+        nav { background: #667eea; padding: 15px 20px; }
+        nav a { color: white; font-weight: bold; }
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            overflow-wrap: break-word;
+        }
+        h1, h2 { color: #667eea; }
+        h2 { border-bottom: 2px solid #667eea; padding-bottom: 10px; }
+        h3 { color: #764ba2; }
+        pre { background: #f4f4f4; padding: 12px; overflow-x: auto; }
+        table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+        th, td { padding: 8px; border: 1px solid #ddd; }
+        details { margin: 15px 0; padding: 15px; background: #fff9e6; border: 1px solid #ffe6cc; border-radius: 5px; }
+        summary { cursor: pointer; font-weight: bold; color: #805500; }
+        .related { margin-top: 30px; }
+        .related a { color: #4055b2; font-weight: bold; }
+        @media (max-width: 768px) { main { margin: 10px; padding: 20px; } }
+    </style>
+</head>
+<body>
+    <nav><a href="../../index.html">← Back to Home</a></nav>
+    <main>
+        <div id="content" aria-live="polite">Loading content...</div>
+        <p class="related"><a id="related-link" hidden></a></p>
+    </main>
+    <script>
+        async function loadDomain() {
+            const params = new URLSearchParams(window.location.search);
+            const domain = params.get('domain');
+            const type = params.get('type');
+            const content = document.getElementById('content');
+
+            if (!/^[1-7]$/.test(domain || '') || !['study', 'practice'].includes(type)) {
+                content.textContent = 'Invalid domain or material type. Return home and select a domain.';
+                return;
+            }
+
+            const filename = type === 'study'
+                ? `Domain_${domain}_Comprehensive_Study.md`
+                : `Proportional_Practice_Questions_Domain${domain}.md`;
+            document.title = `Domain ${domain} ${type === 'study' ? 'Study' : 'Questions'} - CCAO-F`;
+
+            try {
+                const response = await fetch(`../content/${filename}`);
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                if (typeof marked === 'undefined') throw new Error('Markdown renderer unavailable');
+                content.innerHTML = marked.parse(await response.text());
+
+                const related = document.getElementById('related-link');
+                related.href = `domain.html?domain=${domain}&type=${type === 'study' ? 'practice' : 'study'}`;
+                related.textContent = type === 'study' ? 'Practice questions for this domain →' : 'Study material for this domain →';
+                related.hidden = false;
+            } catch (error) {
+                console.error('Unable to load domain material:', error);
+                content.textContent = 'Unable to load this material. Please check your connection and try again.';
+            }
+        }
+        loadDomain();
+    </script>
+</body>
+</html>
