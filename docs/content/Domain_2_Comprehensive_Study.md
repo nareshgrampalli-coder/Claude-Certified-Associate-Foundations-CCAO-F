@@ -16,7 +16,7 @@ This is about strategic integration, not just technical implementation.
 
 Claude excels at generating drafts, suggestions, and analysis that humans then refine. Claude struggles when you need:
 - Real-time interaction (Claude has response latency)
-- Persistent memory across unrelated conversations
+- Reliably recalling all context across conversations without appropriate configuration
 - Guaranteed correctness (requires human verification)
 - Final authority on decisions (needs human approval)
 
@@ -191,14 +191,14 @@ When designing a workflow using Claude, ask yourself:
 
 **The trap:** Starting a new conversation expecting Claude to remember previous context
 
-**Why it fails:** Claude doesn't have conversation memory across sessions
+**Why it fails:** Available memory and its scope depend on the product, settings, and workspace. Do not assume a new conversation has all the context it needs.
 
 **The fix:** Use Claude Projects for ongoing work, or provide context manually in each conversation
 
 **Example of what doesn't work:**
 ```
 Conversation 1: "I work in healthcare and use a lot of medical terminology"
-Conversation 2: "What do you think about my new policy?" [Claude doesn't remember you're in healthcare]
+Conversation 2: "What do you think about my new policy?" [Relevant context may not be available]
 ```
 
 ---
@@ -258,7 +258,7 @@ Conversation 2: "What do you think about my new policy?" [Claude doesn't remembe
 - **Pattern:** Augmentation Workflow
 - **Claude's role:** Categorize, summarize, extract
 - **Human's role:** Spot-check results, intervene on edge cases
-- **Verification:** Sampling (check ~10% of output)
+- **Verification:** Choose a review rate based on risk, error rates, and the consequences of missed errors
 - **Oversight needed:** Medium-High (errors can accumulate)
 
 ### Brainstorming & Ideation
@@ -283,7 +283,7 @@ Conversation 2: "What do you think about my new policy?" [Claude doesn't remembe
 
 **When to use:** When Claude needs to remember information across multiple conversations
 
-**Example:** Customer support where Claude maintains conversation history with context
+**Example:** Customer support using shared guidelines across conversations
 
 **How it works:**
 1. Upload customer docs/guidelines to Project
@@ -296,7 +296,7 @@ Conversation 2: "What do you think about my new policy?" [Claude doesn't remembe
 
 **When to use:** When Claude needs to access real-time data or take actions
 
-**Current state:** Claude can't directly integrate with most tools, but humans can:
+**Options:** Depending on the product and permissions, use supported connectors or an API integration. Alternatively, a human can provide approved data manually:
 
 **Example workflow:**
 1. You: "Summarize today's sales data"
@@ -305,7 +305,7 @@ Conversation 2: "What do you think about my new policy?" [Claude doesn't remembe
 4. Claude: Summarizes
 5. Human: Uses summary to inform decisions
 
-**Future:** Claude API might support direct integrations
+Apply least-privilege access and verify that the integration is permitted by your organization's policies.
 
 ---
 
@@ -355,7 +355,7 @@ Result: Campaign created in 2 hours vs 1 week of brainstorming
 3. **Context matters:** Provide clear framing and background
 4. **Keep humans in loop:** Especially for decisions
 5. **Choose the right pattern:** Draft-and-Refine vs. Expert-Guided vs. Augmentation
-6. **Know the limitations:** No persistent memory, response latency, needs verification
+6. **Know the limitations:** Memory depends on configuration; allow for latency and verify outputs
 
 ---
 

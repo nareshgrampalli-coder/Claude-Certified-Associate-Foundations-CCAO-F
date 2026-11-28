@@ -221,9 +221,9 @@ Result: Claude responds with more sophisticated thinking
 
 ---
 
-### Technique 2: Chain-of-Thought
+### Technique 2: Structured Analysis
 
-**What it is:** Ask Claude to explain its reasoning
+**What it is:** Ask Claude to summarize relevant evidence, assumptions, and trade-offs
 
 **When to use:** For complex analysis, decisions, or when you want to understand why
 
@@ -235,7 +235,9 @@ Result: Claude responds with more sophisticated thinking
 3. What are the pros and cons?
 4. What would you recommend?"
 
-Result: You get to see Claude's thinking, can spot where you disagree
+Result: You get a structured explanation to review. It is not proof of
+correctness or a complete record of the model's internal reasoning; verify
+important claims independently.
 ```
 
 ---

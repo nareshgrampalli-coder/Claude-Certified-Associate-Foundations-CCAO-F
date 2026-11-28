@@ -1,11 +1,13 @@
-﻿# Domain 6: Claude Configuration & Knowledge Management (12 Questions - 12%)
+﻿# Domain 6: Configuration & Knowledge (12% of Exam)
+
+**Practice: 12 questions**
 
 ## Question 1: Custom Instructions vs System Prompts
 
 What's the difference between Claude.ai Custom Instructions and system prompts?
 
 **A)** They're the same thing  
-**B)** Custom Instructions: persistent user preferences. System prompt: per-conversation role setting  
+**B)** Custom instructions set reusable preferences; an API system prompt guides an application's requests\
 **C)** System prompts only  
 **D)** Neither matters  
 
@@ -14,7 +16,7 @@ What's the difference between Claude.ai Custom Instructions and system prompts?
 
 **Correct Answer: B**
 
-**Explanation:** Custom Instructions in Claude.ai persist across all chats (e.g., "I'm a marketer, help me with market research"). System prompts set up for specific conversations.
+**Explanation:** Custom instructions can provide reusable preferences in Claude.ai, while an API system prompt sets application-level guidance. Availability and scope depend on product settings.
 
 **Key Takeaway:** Use Custom Instructions for persistent preferences.
 
@@ -24,7 +26,7 @@ What's the difference between Claude.ai Custom Instructions and system prompts?
 
 ## Question 2: Knowledge Base Setup in Projects
 
-You have 50 PDFs of product documentation. How do you set this up in Claude Projects?
+You have a set of product documentation PDFs within your plan's project limits. How do you set this up in Claude Projects?
 
 **A)** Copy-paste all PDFs into chat each time  
 **B)** Upload once to Project knowledge base, available in all conversations  
@@ -36,7 +38,7 @@ You have 50 PDFs of product documentation. How do you set this up in Claude Proj
 
 **Correct Answer: B**
 
-**Explanation:** Upload all docs to Project knowledge base once. Claude references them automatically in every conversation. Way more efficient than re-uploading.
+**Explanation:** Add relevant documents to the project knowledge base so they can be used across conversations. Check plan limits and verify important citations against the source.
 
 **Key Takeaway:** Projects enable persistent knowledge bases.
 
@@ -71,7 +73,7 @@ You have a 200-page operations manual. What's the best way to give Claude access
 You want Claude to act as a code reviewer for your engineering team. How do you set this up?
 
 **A)** Ask every conversation "can you review code?"  
-**B)** Set up system prompt with code review guidelines in Claude Projects  
+**B)** Set up project instructions with code review guidelines in Claude Projects\
 **C)** This isn't possible  
 **D)** Use a different tool  
 
@@ -80,7 +82,7 @@ You want Claude to act as a code reviewer for your engineering team. How do you 
 
 **Correct Answer: B**
 
-**Explanation:** Set up a Project with: system prompt defining code reviewer role, knowledge base with your coding standards, examples of good/bad reviews.
+**Explanation:** Set up a Project with instructions defining the code reviewer role, knowledge containing coding standards, and examples of good reviews.
 
 **Key Takeaway:** Projects enable role-specific configurations.
 
@@ -227,7 +229,7 @@ You update Claude's system prompt to be more concise. How do you verify it still
 **A)** Deploy immediately  
 **B)** Test new prompt on representative samples before deploying  
 **C)** Testing isn't necessary  
-**D)** A/B test both versions  
+**D)** Assume the new prompt works because it is shorter\
 
 <details>
 <summary>Show Answer</summary>

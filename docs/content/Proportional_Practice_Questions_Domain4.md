@@ -1,4 +1,6 @@
-﻿# Domain 4: Prompting & Task Execution (14 Questions - 14%)
+﻿# Domain 4: Prompting & Task Execution (14% of Exam)
+
+**Practice: 14 questions**
 
 ## Question 1: Clarity in Instructions
 
@@ -139,13 +141,13 @@ You ask Claude to "write email content" with no constraints. Claude produces 200
 
 ---
 
-## Question 7: Temperature and Output Variety
+## Question 7: Prompting for Output Variety
 
 You need Claude to generate 10 different product taglines. What approach works?
 
 **A)** Ask once, Claude will generate 10 different ones  
-**B)** Ask Claude multiple times, emphasizing you want diverse/creative/different options  
-**C)** One ask is enough  
+**B)** Ask for ten options with distinct approaches, such as benefit-led and emotional\
+**C)** Ask repeatedly without specifying what should differ\
 **D)** Claude can't do this  
 
 <details>
@@ -163,7 +165,7 @@ You need Claude to generate 10 different product taglines. What approach works?
 
 ## Question 8: Handling Hallucinations Through Prompting
 
-You ask Claude to fact about a competitor. Claude might hallucinate. How do you prevent this?
+You ask Claude for facts about a competitor. Claude might hallucinate. How can you reduce that risk?
 
 **A)** There's no way  
 **B)** Ask Claude to cite sources; provide documents with correct information  
@@ -175,7 +177,7 @@ You ask Claude to fact about a competitor. Claude might hallucinate. How do you 
 
 **Correct Answer: B**
 
-**Explanation:** Provide source documents and ask Claude to cite them: "Based on the attached document, what are the competitor's features?" Reduces hallucination risk.
+**Explanation:** Provide source documents and ask Claude to cite them: "Based on the attached document, what are the competitor's features?" This reduces risk but does not eliminate errors; verify the citations and claims.
 
 **Key Takeaway:** Source documents anchor Claude to facts.
 
@@ -205,12 +207,12 @@ You ask Claude for analysis in "clear format" but don't specify structure. Claud
 
 ---
 
-## Question 10: Chain-of-Thought Prompting
+## Question 10: Evidence-Based Decision Support
 
 You ask Claude: "Should we hire this candidate?" Claude responds: "Yes" with minimal explanation.
 
 **A)** This is sufficient  
-**B)** Ask Claude to show reasoning: "Walk through your reasoning step-by-step"  
+**B)** Ask for a comparison against job-related criteria with evidence, then have a human decide\
 **C)** Yes/no is perfect  
 **D)** Reasoning doesn't matter  
 
@@ -219,9 +221,9 @@ You ask Claude: "Should we hire this candidate?" Claude responds: "Yes" with min
 
 **Correct Answer: B**
 
-**Explanation:** Asking Claude to "think through it step-by-step" improves reasoning quality and shows you the logic. Better for decision-making.
+**Explanation:** A structured comparison makes the supporting evidence easier to review, but Claude's explanation is not proof of correctness. A qualified human must assess the evidence, fairness, and final decision.
 
-**Key Takeaway:** Chain-of-thought prompting improves reasoning quality.
+**Key Takeaway:** Request evidence and criteria, then independently review consequential decisions.
 
 </details>
 

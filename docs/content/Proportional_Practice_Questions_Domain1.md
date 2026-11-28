@@ -1,17 +1,6 @@
-﻿# CCAO-F Practice Questions: Proportional Distribution (100 Total Questions)
+﻿# Domain 1: Output Evaluation & Validation (21% of Exam)
 
-## Domain Distribution
-- Domain 1: 21 questions (21%)
-- Domain 2: 16 questions (16%)
-- Domain 3: 15 questions (15%)
-- Domain 4: 14 questions (14%)
-- Domain 5: 12 questions (12%)
-- Domain 6: 12 questions (12%)
-- Domain 7: 10 questions (10%)
-
----
-
-# Domain 1: Output Evaluation & Validation (21 Questions - 21%)
+**Practice: 21 questions**
 
 ## Question 1: Hallucination Detection
 
@@ -99,7 +88,7 @@ You ask Claude to list all major regulatory risks for a healthcare AI product. C
 
 **Correct Answer: B**
 
-**Explanation:** 5 risks with 3+ regulatory bodies suggests incomplete coverage. Claude might have missed: data privacy, federal requirements, state laws, international regulations, liability.
+**Explanation:** The number of risks alone does not establish completeness. Compare the output with relevant federal and state requirements and involve qualified regulatory experts to identify missing issues.
 
 **Risk Level:** CRITICAL
 
@@ -213,7 +202,7 @@ Claude describes "Claude's latest features" but its training data cutoff is Apri
 
 **Correct Answer: B**
 
-**Explanation:** Claude has a training cutoff and can't access real-time info. Recent features (last 6 months) are especially risky. Claude might not know it doesn't have current information.
+**Explanation:** Model knowledge has a cutoff. Depending on the product and settings, Claude may also have access to search or connected sources, but recent claims still need verification against current official information.
 
 **Key Takeaway:** Always verify "latest" claims against official sources.
 
@@ -223,21 +212,21 @@ Claude describes "Claude's latest features" but its training data cutoff is Apri
 
 ## Question 10: Identifying When to Request Sources
 
-Claude provides 15 specific competitor capability claims without any source materials provided.
+Claude provides 15 specific competitor capability claims, but gives no verifiable sources. What is the best next step?
 
 **A)** Claude has conducted research independently  
-**B)** You should ask Claude to cite sources for each claim  
-**C)** The analysis is likely partially or fully hallucinated  
+**B)** Request sources and independently verify the claims before using them\
+**C)** Assume every claim is false\
 **D)** Trust the analysis because it's detailed  
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B & C**
+**Correct Answer: B**
 
-**Explanation:** 15 specific claims without sources = hallucination red flag. Claude can't research independently or access internet. Detail and confidence don't mean accuracy.
+**Explanation:** Unsourced claims can be correct or incorrect. Ask for supporting sources and check them directly. Search may be available depending on the product and settings, but generated citations still need verification.
 
-**Key Takeaway:** Claims without sources = likely hallucinated.
+**Key Takeaway:** Detail and confidence do not replace source verification.
 
 </details>
 
@@ -292,23 +281,23 @@ Claude generates a customer FAQ with inconsistent formatting:
 
 ## Question 13: Recognizing Context Limitations
 
-You ask Claude about "our internal product roadmap priorities" without providing context about which company or product.
+You ask Claude about "our internal product roadmap priorities" without providing context, and no internal connector is enabled. What should you do?
 
-**A)** Claude will figure it out from context  
-**B)** Claude will make up a plausible but false roadmap  
-**C)** Claude cannot access internal information  
-**D)** Claude has access to all company roadmaps  
+**A)** Assume Claude knows the roadmap\
+**B)** Provide the relevant approved context or use an authorized connector\
+**C)** Assume every response will be fabricated\
+**D)** Trust an unsourced roadmap as authoritative\
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B & C**
+**Correct Answer: B**
 
-**Explanation:** Claude has NO access to internal systems or private information. Claude will confidently generate fake company info that sounds real.
+**Explanation:** Claude cannot know the private roadmap unless the information is provided or made available through an authorized integration. Without it, Claude may ask for clarification or produce unsupported assumptions.
 
-**Rule:** Provide all context explicitly.
+**Rule:** Provide the necessary approved context and verify the result.
 
-**Key Takeaway:** Claude can't read your mind or access internals.
+**Key Takeaway:** Internal context must be provided or explicitly connected.
 
 </details>
 

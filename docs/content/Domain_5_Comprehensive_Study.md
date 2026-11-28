@@ -19,6 +19,11 @@ The right tool depends on:
 
 ## Claude Product Options
 
+Claude.ai includes features such as chat, Projects, and Artifacts; availability
+depends on the plan and settings. Chat supports interactive work, Projects
+organize recurring context, and Artifacts present outputs such as documents or
+interactive content in a separate workspace.
+
 ### Option 1: Claude.ai (Web Chat)
 
 **What it is:** Web browser interface to Claude
@@ -30,11 +35,10 @@ The right tool depends on:
 - Low-tech workflows
 - When you don't need integration
 
-**Limitations:**
-- No persistent memory between conversations
-- No integration with your tools/systems
-- Can't automate workflows
-- Manual copy-paste for context
+**Considerations:**
+- Memory, connectors, and other features depend on the plan and settings
+- Check permissions and data-handling terms before connecting tools
+- For custom programmatic integration, evaluate the Claude API
 
 **Example use case:**
 ```
@@ -51,7 +55,7 @@ Marketing manager asks: "Help me brainstorm campaign angles for Q4"
 **What it is:** Web interface with persistent context (documents, instructions, files)
 
 **Best for:**
-- Ongoing projects that need memory
+- Ongoing work that needs shared instructions and reference material
 - Keeping guidelines/docs with Claude
 - Collaborative projects (share with team)
 - When you need context available every conversation
@@ -59,8 +63,8 @@ Marketing manager asks: "Help me brainstorm campaign angles for Q4"
 
 **Key features:**
 - Upload files/documents Claude can reference
-- Write custom instructions Claude always follows
-- Share projects with team members
+- Write project instructions that guide responses
+- Share projects with team members when supported by the plan
 - Conversation history within project
 
 **Example use case:**
@@ -89,10 +93,9 @@ Legal team has an ongoing contract review project:
 
 **Key features:**
 - API calls from your code/systems
-- Fast response times
-- Full customization
-- Scale to millions of requests
-- Cost-effective at scale
+- Programmatic configuration and integration
+- Ability to build monitoring and error handling
+- Usage-based pricing and rate limits that vary by configuration
 
 **Example use case:**
 ```
@@ -111,12 +114,12 @@ SaaS company wants to offer Claude-powered email categorization:
 | Need | Claude.ai | Projects | API |
 |------|-----------|----------|-----|
 | **One-off conversation** | ✅ Perfect | ❌ Overkill | ❌ Overkill |
-| **Ongoing context** | ❌ No memory | ✅ Perfect | ✅ Possible |
-| **Team collaboration** | ⚠️ Manual sharing | ✅ Built-in | ⚠️ Needs setup |
-| **Integration with tools** | ❌ Manual | ❌ Manual | ✅ Perfect |
-| **Automation/scale** | ❌ No | ⚠️ Limited | ✅ Perfect |
-| **Low technical skills** | ✅ Easy | ✅ Easy | ❌ Requires dev |
-| **Cost-effective scaling** | ❌ Expensive at scale | ⚠️ Medium | ✅ Best |
+| **Ongoing context** | Memory and settings vary | Project knowledge and instructions | Application supplies context |
+| **Team collaboration** | Depends on plan and sharing settings | Project sharing depends on plan | Application controls access |
+| **Integration with tools** | Supported connectors depend on plan | Supported connectors depend on plan | Developer-built integrations |
+| **Automation/scale** | Depends on product features | Depends on product features | Programmatic workflows |
+| **Low technical skills** | Generally accessible | Generally accessible | Requires development |
+| **Cost** | Check plan pricing | Check plan and usage limits | Usage-based; estimate for workload |
 
 ---
 
@@ -136,10 +139,8 @@ SaaS company wants to offer Claude-powered email categorization:
    - No → Claude.ai or Projects
    - Yes → API
 
-4. **What's the scale? How many times will you use Claude?**
-   - <10 times → Claude.ai
-   - 10-1000 times → Projects
-   - 1000+ times → API
+4. **What's the scale and operating cost?**
+   - Compare usage, plan limits, maintenance, and the cost of building an integration.
 
 5. **Who is the user? Do they need technical skills?**
    - Non-technical → Claude.ai or Projects
@@ -159,32 +160,13 @@ Answer: Claude Projects (upload brand docs, share with team, persistent context)
 
 ---
 
-## Claude Models (For API Users)
+## Claude Models
 
-If you're using the API, you need to pick which Claude model:
-
-### Claude 3.5 Sonnet (Current recommendation)
-- **Best for:** Most use cases
-- **Speed:** Fast
-- **Capability:** Strong (handles complex tasks)
-- **Cost:** Moderate
-- **When to choose:** Most tasks, good balance
-
-### Claude 3 Opus
-- **Best for:** Most complex reasoning
-- **Speed:** Slower
-- **Capability:** Strongest (best for hardest problems)
-- **Cost:** Higher
-- **When to choose:** Only when Sonnet isn't capable enough
-
-### Claude 3 Haiku
-- **Best for:** Simple, fast tasks
-- **Speed:** Very fast
-- **Capability:** Basic
-- **Cost:** Cheapest
-- **When to choose:** Only when speed/cost is critical and task is simple
-
-**General guidance:** Use Sonnet unless you have a specific reason not to.
+Compare available models on your actual task: quality, latency, cost, context
+window, and required capabilities such as vision. Model availability and
+specifications change, and a model that works for one task is not necessarily
+best for another. Use representative examples to evaluate candidates and check
+the current [official model overview](https://platform.claude.com/docs/en/models/overview).
 
 ---
 
@@ -204,9 +186,9 @@ If you're using the API, you need to pick which Claude model:
 
 **The trap:** Starting with Claude.ai, realizing you need recurring context
 
-**Why it fails:** Have to re-upload context each conversation
+**Why it fails:** Relevant context may be missing or inconsistent between conversations
 
-**The fix:** If you'll use Claude 2+ times with same context → use Projects
+**The fix:** Consider a Project when recurring work needs shared reference material and instructions
 
 ---
 
@@ -261,7 +243,7 @@ If you're using the API, you need to pick which Claude model:
 3. **Integrate strategically:** Use API when automated/scalable
 4. **Match tool to task:** Don't over-engineer
 5. **Consider your team:** Technical vs. non-technical
-6. **Think about cost:** API is cheapest at scale
+6. **Think about cost:** Compare actual plan and API costs for the workload
 
 ---
 

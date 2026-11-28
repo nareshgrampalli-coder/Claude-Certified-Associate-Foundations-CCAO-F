@@ -8,6 +8,11 @@ Welcome! This folder contains comprehensive study materials to help you prepare 
 
 This GitHub Pages site provides an interactive, beautifully formatted view of all study materials with easy navigation.
 
+The site's domain numbers are sorted by weight and do not match the ordering in
+Anthropic's exam guide. These are independent practice materials; consult the
+[official certification page and exam guide](https://anthropic-partners.skilljar.com/page/partner-certifications)
+for the current blueprint and exam details.
+
 ---
 
 ## Project layout

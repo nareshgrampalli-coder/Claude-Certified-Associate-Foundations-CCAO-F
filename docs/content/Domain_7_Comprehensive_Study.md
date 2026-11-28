@@ -204,7 +204,7 @@ Claude: [Security best practices for access control]
 - Network latency
 
 **Solutions:**
-- **Use Claude 3.5 Sonnet:** Good balance of speed and quality
+- **Compare available models:** Test latency, quality, and cost for your workload using current model specifications
 - **Simplify your request:** Break into smaller tasks
 - **Reduce context:** Remove unnecessary files/documents
 - **Use Claude.ai for quick answers:** Faster for simple tasks

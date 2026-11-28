@@ -1,4 +1,6 @@
-﻿# Domain 3: Responsible AI & Governance (15 Questions - 15%)
+﻿# Domain 3: Governance & Risk (15% of Exam)
+
+**Practice: 15 questions**
 
 ## Question 1: Identifying Ethical Risks
 
@@ -230,23 +232,23 @@ What's the governance issue?
 
 ---
 
-## Question 11: Environmental Impact Governance
+## Question 11: Use-Case Policy Review
 
-Claude API calls consume computational resources and energy. What's a governance consideration?
+Your team proposes using Claude for a new customer-facing workflow. Your organization's AI policy has restrictions on this use, and you are unsure whether the deployment is permitted. What should you do?
 
-**A)** No environmental concern  
-**B)** For high-volume applications, monitor and optimize API usage  
-**C)** Environment doesn't matter  
-**D)** Only big companies care about this  
+**A)** Deploy first and check the policy later\
+**B)** Review applicable Anthropic and organizational policies and seek approval before deployment\
+**C)** Assume customer-facing use is always permitted\
+**D)** Ignore the policy if the pilot performs well\
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Large-scale AI applications have environmental cost. Responsible governance: monitor API usage, optimize prompts for efficiency, use appropriate models, understand your carbon footprint.
+**Explanation:** Evaluate the proposed use against applicable usage policies and organizational controls. Resolve uncertainty with the appropriate policy or compliance owner before deployment.
 
-**Key Takeaway:** Responsible governance includes environmental impact.
+**Key Takeaway:** Policy review and appropriate approval come before deployment.
 
 </details>
 

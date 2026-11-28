@@ -1,11 +1,13 @@
-﻿# Domain 5: Claude Products & Model Selection (12 Questions - 12%)
+﻿# Domain 5: Product & Model Selection (12% of Exam)
+
+**Practice: 12 questions**
 
 ## Question 1: Claude.ai vs Claude API
 
 You need to integrate Claude into your company's internal app. Should you use Claude.ai?
 
 **A)** Yes, Claude.ai is best for everything  
-**B)** No, Claude.ai is a consumer chat product. Use Claude API for integration  
+**B)** Use the Claude API for a custom programmatic integration\
 **C)** They're interchangeable  
 **D)** Don't use Claude at all  
 
@@ -24,9 +26,9 @@ You need to integrate Claude into your company's internal app. Should you use Cl
 
 ## Question 2: Claude Projects for Team Collaboration
 
-Your team needs to consistently reference the same knowledge base across multiple projects. What's ideal?
+Your team needs to reference shared documentation across conversations in one recurring project. Your plan supports project sharing. What's ideal?
 
-**A)** Use Claude.ai free version  
+**A)** Re-upload the same documents in every conversation\
 **B)** Use Claude Projects—persistent context across team, conversations  
 **C)** Share access to Claude.ai  
 **D)** Don't collaborate  
@@ -36,7 +38,7 @@ Your team needs to consistently reference the same knowledge base across multipl
 
 **Correct Answer: B**
 
-**Explanation:** Projects are designed for team collaboration with persistent context. Upload docs once, all team members use them in every conversation. Way more efficient than re-uploading.
+**Explanation:** Project knowledge provides reusable context. Share the project with authorized colleagues, check permissions, and verify important claims against the documents.
 
 **Key Takeaway:** Projects = team-friendly, context persistence.
 
@@ -44,9 +46,9 @@ Your team needs to consistently reference the same knowledge base across multipl
 
 ---
 
-## Question 3: Choosing Between Claude 3.5 Sonnet and Opus
+## Question 3: Choosing a Model
 
-You need to decide which Claude model to use. Sonnet is faster and cheaper. Opus is more capable.
+You need to choose among available Claude models for a task with quality, latency, and budget constraints.
 
 Which should you pick?
 
@@ -60,7 +62,7 @@ Which should you pick?
 
 **Correct Answer: B**
 
-**Explanation:** Match model to task. Complex reasoning/analysis: Opus. Customer support/summarization: Sonnet. Tight budget/simple tasks: Haiku. Speed/cost tradeoffs matter.
+**Explanation:** Compare current model specifications, then test candidates on representative tasks. Model capabilities, pricing, and latency vary by version.
 
 **Key Takeaway:** Choose model based on task needs and constraints.
 
@@ -73,7 +75,7 @@ Which should you pick?
 You need to process 10,000 customer messages through Claude. What's efficient?
 
 **A)** Call API once per message (10,000 individual calls)  
-**B)** Use Batch API for cost/speed optimization  
+**B)** Consider the Batch API if asynchronous processing meets the deadline\
 **C)** Don't use Claude  
 **D)** This is impossible  
 
@@ -82,7 +84,7 @@ You need to process 10,000 customer messages through Claude. What's efficient?
 
 **Correct Answer: B**
 
-**Explanation:** Batch API processes many requests at once, cheaper and faster than individual calls. Perfect for large volumes. Single calls for time-sensitive needs.
+**Explanation:** Batch processing can reduce cost for workloads that tolerate asynchronous completion. Check current pricing and turnaround expectations; it is not a guarantee of faster individual responses.
 
 **Key Takeaway:** Batch API = efficient for high-volume processing.
 
@@ -95,8 +97,8 @@ You need to process 10,000 customer messages through Claude. What's efficient?
 You have 100 product images and need to generate descriptions. Which Claude can do this?
 
 **A)** Claude can't process images  
-**B)** Claude 3.5 Sonnet and Opus have vision—process images and generate descriptions  
-**C)** Only Haiku  
+**B)** Select an available Claude model that supports image input\
+**C)** Every model necessarily supports image input\
 **D)** Need a different AI  
 
 <details>
@@ -104,7 +106,7 @@ You have 100 product images and need to generate descriptions. Which Claude can 
 
 **Correct Answer: B**
 
-**Explanation:** Claude's vision capability means it can analyze images. Use Sonnet for image descriptions (good quality, good speed). Opus for complex visual analysis.
+**Explanation:** Models with vision can analyze supported images. Check current model capabilities and test description quality for your images.
 
 **Key Takeaway:** Claude has vision—use it for image tasks.
 
@@ -117,7 +119,7 @@ You have 100 product images and need to generate descriptions. Which Claude can 
 Your task requires processing 150-page documents. Which Claude model should you pick?
 
 **A)** Any model works the same  
-**B)** All Claude models have large context windows (100k+). Pick based on task complexity.  
+**B)** Check token count, the model's context window, and task quality before choosing\
 **C)** This is impossible  
 **D)** Use a different AI  
 
@@ -126,9 +128,9 @@ Your task requires processing 150-page documents. Which Claude model should you 
 
 **Correct Answer: B**
 
-**Explanation:** All Claude models have huge context windows (200k+), so size isn't the differentiator. Pick model based on reasoning complexity and cost, not context.
+**Explanation:** Page count alone does not establish token count, and context limits vary. Include instructions and expected output in your budget, and test whether the model retrieves the relevant details.
 
-**Key Takeaway:** Context window is sufficient; pick model on complexity.
+**Key Takeaway:** Verify both context capacity and task performance.
 
 </details>
 
@@ -161,7 +163,7 @@ Your team is evaluating Claude vs ChatGPT vs Gemini. How do you decide?
 Should your company use Claude's free tier (Claude.ai free)?
 
 **A)** Yes, it's free so use it  
-**B)** Free tier fine for exploration; for production, use paid API with SLAs  
+**B)** Evaluate plan terms, support, limits, and production requirements before choosing\
 **C)** Free tier is never appropriate  
 **D)** Pricing doesn't matter  
 
@@ -170,7 +172,7 @@ Should your company use Claude's free tier (Claude.ai free)?
 
 **Correct Answer: B**
 
-**Explanation:** Free tier is great for learning/testing but no guarantees. Production needs: paid API for reliability, rate limits, SLAs, support.
+**Explanation:** A free tier can help with exploration. Production requirements may call for a commercial plan or API integration, but support and SLAs depend on the agreement.
 
 **Key Takeaway:** Free for exploration, paid for production.
 
@@ -249,7 +251,7 @@ You started with Claude.ai (chat), now need to scale to serve 1,000 users. What'
 Your Fortune 500 company has compliance requirements (HIPAA, SOC2, data residency). What's the right product?
 
 **A)** Use standard API  
-**B)** Use Claude Enterprise for dedicated support, compliance options, custom terms  
+**B)** Evaluate available commercial offerings and contracts with legal and security teams\
 **C)** This is impossible  
 **D)** Don't use Claude  
 
@@ -258,9 +260,9 @@ Your Fortune 500 company has compliance requirements (HIPAA, SOC2, data residenc
 
 **Correct Answer: B**
 
-**Explanation:** Claude Enterprise serves companies with strict compliance needs: custom SLAs, compliance documentation, dedicated support, data handling options.
+**Explanation:** Review current product capabilities, contractual terms, data handling, and any required agreements with legal and security teams. A product name alone does not establish compliance.
 
-**Key Takeaway:** Enterprise product exists for companies with compliance needs.
+**Key Takeaway:** Verify the specific product and agreement against your compliance requirements.
 
 </details>
 

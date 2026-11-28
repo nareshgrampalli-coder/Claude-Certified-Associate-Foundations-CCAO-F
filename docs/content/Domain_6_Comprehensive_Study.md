@@ -39,25 +39,25 @@ A Claude Project is a workspace where you can:
    - Training materials
    - Standard procedures
 2. Claude can read: PDFs, text, images, documents
-3. Files are referenced in every conversation
+3. Project knowledge is available as context; verify that Claude used the relevant source
 
 **Step 3: Write Custom Instructions**
-1. Set system instructions that apply to every conversation
+1. Set project instructions that apply to conversations in the project
 2. Example instruction: "You are a customer support specialist. Always cite our policies. Be empathetic. Offer specific solutions."
 3. Instructions persist across conversations in this project
 
 **Step 4: Invite Team Members**
-1. Share project with team
-2. Everyone has access to same files and instructions
-3. Everyone can see conversation history
+1. Share the project with authorized team members when your plan supports sharing
+2. Check the permissions for project knowledge, instructions, and individual conversations
+3. Share individual conversations separately when appropriate
 
 ---
 
-## Custom Instructions (System Prompts)
+## Project Instructions and System Prompts
 
 ### What are System Instructions?
 
-System instructions are rules/guidelines that Claude follows in every conversation within a project.
+Project instructions provide guidance across conversations in a project. API system prompts provide application-level instructions for an API request. Both guide behavior, but neither guarantees compliance; test and review outputs.
 
 **Example instructions:**
 
@@ -146,6 +146,14 @@ Templates/
 ---
 
 ## Knowledge Management
+
+### Connectors and Access
+
+When a supported connector is available, check which sources and actions it
+can access, who can authorize it, and whether it meets organizational data
+policies. Grant only the access needed and review it when the workflow changes.
+Uploaded files and connected sources may have different update behavior; verify
+that the information used for a task is current.
 
 ### Building a Knowledge Base
 
@@ -373,7 +381,7 @@ Assume the reader is a competent engineer but might not know our specific system
 
 ## Key Takeaways
 
-1. **Projects provide persistent context:** Files and instructions available every conversation
+1. **Projects provide persistent context:** Project knowledge and instructions are available to conversations in the project
 2. **Good instructions guide behavior:** Clear instructions = better outputs
 3. **Organization matters:** Keep files organized and current
 4. **Team sharing works:** Everyone using same, up-to-date info

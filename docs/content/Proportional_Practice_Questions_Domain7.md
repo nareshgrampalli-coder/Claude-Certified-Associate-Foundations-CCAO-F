@@ -1,4 +1,6 @@
-﻿# Domain 7: Troubleshooting & Optimization (10 Questions - 10%)
+﻿# Domain 7: Troubleshooting & Optimization (10% of Exam)
+
+**Practice: 10 questions**
 
 ## Question 1: Poor Output Quality
 
@@ -62,7 +64,7 @@ Your Claude implementation is generating false information that reached customer
 
 **Explanation:** Prevent hallucinations through: source-grounded prompts, human verification for high-stakes outputs, automated quality checks, monitoring for user complaints.
 
-**Key Takeaway:** Hallucinations are preventable with proper controls.
+**Key Takeaway:** Controls reduce hallucination risk but do not eliminate it.
 
 </details>
 

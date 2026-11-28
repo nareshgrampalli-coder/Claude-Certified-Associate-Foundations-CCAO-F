@@ -1,4 +1,6 @@
-﻿# Domain 2: Workflow Integration (16 Questions - 16%)
+﻿# Domain 2: Workflow Integration (16% of Exam)
+
+**Practice: 16 questions**
 
 ## Question 1: Choosing Workflow Pattern
 
@@ -42,7 +44,7 @@ What's the primary risk?
 
 **Explanation:** Without human review, wrong categories compound. Quality degrades invisibly until high error rates appear.
 
-**Fix:** Add sampling review—spot-check 10% of categorizations daily.
+**Fix:** Add review appropriate to the stakes and error rate; increase oversight for consequential cases.
 
 **Key Takeaway:** Always build in verification points, especially at scale.
 
@@ -298,7 +300,7 @@ Different team members use Claude different ways, leading to inconsistent output
 
 **Correct Answer: B**
 
-**Explanation:** Standardized prompts, templates, and instructions ensure consistent outputs. Improves quality, makes results comparable, reduces surprises.
+**Explanation:** Standardized prompts, templates, and instructions can improve consistency and make results easier to compare. Outputs still need testing and appropriate review.
 
 **Key Takeaway:** Standardize workflows for consistency and reliability.
 
@@ -308,10 +310,10 @@ Different team members use Claude different ways, leading to inconsistent output
 
 ## Question 14: Workflow Quality Assurance
 
-Your workflow processes customer feedback. You review 100% of Claude's work, taking 2 hours/day.
+Your workflow processes low-risk, non-consequential customer feedback. Review shows a low error rate, but checking every item takes 2 hours/day.
 
 **A)** This is necessary  
-**B)** Use statistical sampling (5-10%) to detect issues; spot-check randomly  
+**B)** Consider risk-based random sampling, with a plan to increase review if errors rise\
 **C)** Don't review at all  
 **D)** Use a different AI  
 
@@ -320,7 +322,7 @@ Your workflow processes customer feedback. You review 100% of Claude's work, tak
 
 **Correct Answer: B**
 
-**Explanation:** 100% review is inefficient. Statistical sampling detects problems while reducing review time. If sampling finds errors, increase sample size. Good QA = strategic sampling.
+**Explanation:** For a low-risk task with measured performance, random sampling may reduce review time. Choose the sample based on acceptable risk and error rates; sampling does not guarantee detection. High-stakes decisions may require individual review.
 
 **Key Takeaway:** Use sampling for scalable quality assurance.
 
@@ -342,7 +344,7 @@ You need Claude to look up customer data from your internal database automatical
 
 **Correct Answer: B**
 
-**Explanation:** Use your system's API to fetch customer data, include that data in Claude's prompt. Claude doesn't access databases directly, but workflows can bridge that gap.
+**Explanation:** An integration can fetch authorized customer data and provide only the necessary context to Claude. Supported connectors or tools can also provide access when configured and permitted.
 
 **Key Takeaway:** Integrate Claude via APIs and context passing.
 
