@@ -3,7 +3,7 @@
 ## 🎓 Your CCAO-F Study Site is Now Live!
 
 ### 📍 Access Your Site Here:
-**🌐 https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/**
+**🌐 https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/**
 
 ---
 
@@ -45,7 +45,7 @@ Your original markdown files are preserved:
 ## 🚀 How to Use
 
 ### **For Studying Online (Recommended)**
-1. Go to: **https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/**
+1. Go to: **https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/**
 2. Click on the material you want to study
 3. Use the Next/Previous buttons to navigate between pages
 4. Bookmark for easy access anytime
@@ -113,7 +113,7 @@ dc0e5d6 - Add HTML rendering pages for all markdown files with proper styling
 ## ✅ Next Steps
 
 1. **Share the link** with study partners:
-   - https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+   - https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 
 2. **Start studying** - Click "Start Studying" on the homepage
 
@@ -142,7 +142,7 @@ Your comprehensive CCAO-F study site is now live and ready to help you pass the 
 **Good luck, and get certified! 🚀**
 
 For questions or updates, check the GitHub repository:
-https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
+https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
 
 ---
 

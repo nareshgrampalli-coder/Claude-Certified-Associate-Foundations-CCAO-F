@@ -4,15 +4,26 @@ Welcome! This folder contains comprehensive study materials to help you prepare 
 
 ## 🌐 View Online
 
-**📖 Read these materials online at:** [https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/](https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/)
+**📖 Read these materials online at:** [https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/](https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/)
 
 This GitHub Pages site provides an interactive, beautifully formatted view of all study materials with easy navigation.
 
 ---
 
+## Project layout
+
+- `index.html` — website homepage.
+- `docs/content/` — study guides, practice questions, and quick start.
+- `docs/pages/` — pages that render the study materials.
+- `docs/assets/` — shared website assets.
+- `docs/GITHUB_PAGES_SETUP.md` — deployment instructions.
+- `docs/archive/` — historical project summaries; their descriptions may be outdated.
+
+---
+
 ## 📋 What's Included
 
-### 1. **[CCAO-F_Study_Guide.md](./CCAO-F_Study_Guide.md)** - START HERE
+### 1. **[CCAO-F_Study_Guide.md](./docs/content/CCAO-F_Study_Guide.md)** - START HERE
    - Complete overview of all 7 exam domains
    - Detailed explanation of each domain with key concepts
    - Study strategies and prioritization
@@ -20,7 +31,7 @@ This GitHub Pages site provides an interactive, beautifully formatted view of al
    - **Read Time**: 30-45 minutes
    - **Best For**: Understanding the big picture and test structure
 
-### 2. **[Practice_Questions_Domain_1.md](./Practice_Questions_Domain_1.md)** - HIGHEST PRIORITY
+### 2. **[Practice_Questions_Domain_1.md](./docs/content/Practice_Questions_Domain_1.md)** - HIGHEST PRIORITY
    - 10 detailed practice questions focused on Domain 1 (Output Evaluation)
    - Domain 1 is the **most heavily weighted at 21%** of the exam
    - Full explanations for each question
@@ -28,14 +39,14 @@ This GitHub Pages site provides an interactive, beautifully formatted view of al
    - **Read Time**: 45-60 minutes
    - **Best For**: Deep dive into the most important domain
 
-### 3. **[Practice_Questions_All_Domains.md](./Practice_Questions_All_Domains.md)** - COMPREHENSIVE PRACTICE
+### 3. **[Practice_Questions_All_Domains.md](./docs/content/Practice_Questions_All_Domains.md)** - COMPREHENSIVE PRACTICE
    - Practice questions for Domains 2-7 (15 total questions)
    - Mixed scenarios testing different domains
    - Real-world context for each question
    - **Read Time**: 45-60 minutes
    - **Best For**: Testing yourself across all domains
 
-### 4. **[Quick_Reference_Cheat_Sheet.md](./Quick_Reference_Cheat_Sheet.md)** - EXAM DAY COMPANION
+### 4. **[Quick_Reference_Cheat_Sheet.md](./docs/content/Quick_Reference_Cheat_Sheet.md)** - EXAM DAY COMPANION
    - Quick lookup tables for all 7 domains
    - Key principles and decision frameworks
    - Time management strategies
@@ -44,7 +55,7 @@ This GitHub Pages site provides an interactive, beautifully formatted view of al
    - **Read Time**: 15-20 minutes
    - **Best For**: Last-minute review and exam day reference
 
-### 5. **[Exam_Strategy_And_Study_Tracker.md](./Exam_Strategy_And_Study_Tracker.md)** - YOUR STUDY PLAN
+### 5. **[Exam_Strategy_And_Study_Tracker.md](./docs/content/Exam_Strategy_And_Study_Tracker.md)** - YOUR STUDY PLAN
    - 4-week intensive study plan
    - Domain mastery checklist for tracking progress
    - Practice exam score tracker
@@ -53,7 +64,7 @@ This GitHub Pages site provides an interactive, beautifully formatted view of al
    - **Read Time**: 20-30 minutes
    - **Best For**: Planning your preparation and tracking progress
 
-### 6. **[Real_World_Scenario_Practice.md](./Real_World_Scenario_Practice.md)** - PRACTICE LIKE THE EXAM
+### 6. **[Real_World_Scenario_Practice.md](./docs/content/Real_World_Scenario_Practice.md)** - PRACTICE LIKE THE EXAM
    - 5 scenario sets with real-world examples
    - Situations you'll actually encounter using Claude
    - Thinking through decisions step-by-step
@@ -103,7 +114,7 @@ This GitHub Pages site provides an interactive, beautifully formatted view of al
 ### **For Maximum Effectiveness, Follow This Order:**
 
 #### **Week 1: Foundation Building (3-4 hours)**
-1. Read [CCAO-F_Study_Guide.md](./CCAO-F_Study_Guide.md) thoroughly
+1. Read [CCAO-F_Study_Guide.md](./docs/content/CCAO-F_Study_Guide.md) thoroughly
    - Understand all 7 domains
    - Focus especially on Domain 1
    - Write 1-2 key takeaways per domain
@@ -113,24 +124,24 @@ This GitHub Pages site provides an interactive, beautifully formatted view of al
    - Shows weak areas
    - No pressure—this is for learning
 
-3. Review [Exam_Strategy_And_Study_Tracker.md](./Exam_Strategy_And_Study_Tracker.md)
+3. Review [Exam_Strategy_And_Study_Tracker.md](./docs/content/Exam_Strategy_And_Study_Tracker.md)
    - Choose your study plan
    - Set up tracking
    - Identify study schedule
 
 #### **Week 2: Deep Dive by Domain (4-5 hours)**
-1. Work through [Practice_Questions_Domain_1.md](./Practice_Questions_Domain_1.md) carefully
+1. Work through [Practice_Questions_Domain_1.md](./docs/content/Practice_Questions_Domain_1.md) carefully
    - Read each question
    - Answer before reading explanation
    - Review why each answer is correct/incorrect
 
-2. Work through [Practice_Questions_All_Domains.md](./Practice_Questions_All_Domains.md)
+2. Work through [Practice_Questions_All_Domains.md](./docs/content/Practice_Questions_All_Domains.md)
    - Continue practicing mixed scenarios
 
 3. Review weak domain(s) with deeper study
 
 #### **Week 3: Real-World Application (3-4 hours)**
-1. Work through [Real_World_Scenario_Practice.md](./Real_World_Scenario_Practice.md)
+1. Work through [Real_World_Scenario_Practice.md](./docs/content/Real_World_Scenario_Practice.md)
    - Think through each scenario
    - Justify your answers
    - Focus on decision-making, not memorization
@@ -150,7 +161,7 @@ This GitHub Pages site provides an interactive, beautifully formatted view of al
    - Track improvement
    - Should consistently score 720+ or close
 
-2. Light review of [Quick_Reference_Cheat_Sheet.md](./Quick_Reference_Cheat_Sheet.md)
+2. Light review of [Quick_Reference_Cheat_Sheet.md](./docs/content/Quick_Reference_Cheat_Sheet.md)
    - Quick refresher on key concepts
    - Review decision frameworks
    - Final confidence check
@@ -378,13 +389,13 @@ You have comprehensive materials covering:
 
 ## 📋 Study Order (TL;DR)
 
-1. Read [CCAO-F_Study_Guide.md](./CCAO-F_Study_Guide.md) (45 min)
-2. Work through [Practice_Questions_Domain_1.md](./Practice_Questions_Domain_1.md) (60 min)
-3. Work through [Practice_Questions_All_Domains.md](./Practice_Questions_All_Domains.md) (60 min)
-4. Practice [Real_World_Scenario_Practice.md](./Real_World_Scenario_Practice.md) (60 min)
+1. Read [CCAO-F_Study_Guide.md](./docs/content/CCAO-F_Study_Guide.md) (45 min)
+2. Work through [Practice_Questions_Domain_1.md](./docs/content/Practice_Questions_Domain_1.md) (60 min)
+3. Work through [Practice_Questions_All_Domains.md](./docs/content/Practice_Questions_All_Domains.md) (60 min)
+4. Practice [Real_World_Scenario_Practice.md](./docs/content/Real_World_Scenario_Practice.md) (60 min)
 5. Take full-length practice exams (3-4 total, 120 min each)
-6. Use [Quick_Reference_Cheat_Sheet.md](./Quick_Reference_Cheat_Sheet.md) for final review
-7. Use [Exam_Strategy_And_Study_Tracker.md](./Exam_Strategy_And_Study_Tracker.md) for planning
+6. Use [Quick_Reference_Cheat_Sheet.md](./docs/content/Quick_Reference_Cheat_Sheet.md) for final review
+7. Use [Exam_Strategy_And_Study_Tracker.md](./docs/content/Exam_Strategy_And_Study_Tracker.md) for planning
 
 **Total estimated study time**: 20-30 hours over 4-5 weeks
 

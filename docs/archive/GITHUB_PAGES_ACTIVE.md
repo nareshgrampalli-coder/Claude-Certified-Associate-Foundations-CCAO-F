@@ -1,7 +1,7 @@
 # ✅ GitHub Pages Site is ACTIVE & WORKING
 
 ## 🌐 Live Site URL
-**https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/**
+**https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/**
 
 ## ✅ What's Working
 
@@ -109,7 +109,7 @@ This approach allows us to:
 
 ## 🔗 Repository
 
-**GitHub:** https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
+**GitHub:** https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
 
 ## ✅ Testing Checklist
 

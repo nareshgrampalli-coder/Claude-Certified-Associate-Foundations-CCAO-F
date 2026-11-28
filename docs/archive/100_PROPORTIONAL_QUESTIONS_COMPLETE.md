@@ -76,11 +76,11 @@
 ## How to Access
 
 ### Via Homepage
-1. Visit: https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+1. Visit: https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 2. Click "🎯 All Domains: 100 Questions NEW"
 
 ### Via Direct Links
-- **Full 100 Questions:** https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/docs/pages/proportional-100-questions.html
+- **Full 100 Questions:** https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/docs/pages/proportional-100-questions.html
 - **Domain-Specific Questions:** View individual markdown files in `docs/content/`
 
 ---
@@ -143,8 +143,8 @@ After completing all 100 questions, you should be able to:
 
 ## Repository Information
 
-- **Repository:** https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
-- **Live Site:** https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+- **Repository:** https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
+- **Live Site:** https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 - **Study Material:** 78,000+ words across 7 domains
 - **Practice Questions:** 100 unique, proportionally distributed
 - **Last Updated:** November 2024

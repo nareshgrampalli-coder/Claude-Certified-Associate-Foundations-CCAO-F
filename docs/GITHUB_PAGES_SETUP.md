@@ -9,7 +9,7 @@ Your study materials are now ready for GitHub Pages! All files have been committ
 To enable GitHub Pages for this repository and make the site live, follow these steps:
 
 ### Step 1: Go to Your Repository Settings
-1. Navigate to: https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
+1. Navigate to: https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
 2. Click on **Settings** (in the repository menu)
 
 ### Step 2: Enable GitHub Pages
@@ -21,7 +21,7 @@ To enable GitHub Pages for this repository and make the site live, follow these 
 
 ### Step 3: Verify Deployment
 - Wait 1-2 minutes for GitHub to build and deploy your site
-- You should see a message: "Your site is live at: https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/"
+- You should see a message: "Your site is live at: https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/"
 - Click the link to view your GitHub Pages site!
 
 ## 📋 What's Included
@@ -37,14 +37,14 @@ Your GitHub Pages site includes:
 
 Once enabled, your site will be available at:
 ```
-https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 ```
 
 You can share this link with others or use it as your primary study resource portal.
 
 ## 📝 Repository Details
 
-- **Repository**: https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
+- **Repository**: https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
 - **Main Branch**: master
 - **Pages Source**: Root (/)
 - **Index File**: index.html

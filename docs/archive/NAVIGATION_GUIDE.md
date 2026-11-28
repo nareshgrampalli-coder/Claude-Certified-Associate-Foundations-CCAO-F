@@ -66,13 +66,13 @@ Visit: index.html and click "Start Studying"
 #### Check the Repository on GitHub
 ```
 Go to: https://github.com/nareshgrampalli-coder/
-       Claude-Certified-Associate-Foundations-CCAO-F-
+       Claude-Certified-Associate-Foundations-CCAO-F
 ```
 
 #### Access the Live Website
 ```
 Go to: https://nareshgrampalli-coder.github.io/
-       Claude-Certified-Associate-Foundations-CCAO-F-/
+       Claude-Certified-Associate-Foundations-CCAO-F/
 ```
 
 ---
@@ -163,12 +163,12 @@ Go to: https://nareshgrampalli-coder.github.io/
 
 ### GitHub Pages (Live Site)
 ```
-https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 ```
 
 ### GitHub Repository
 ```
-https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
+https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
 ```
 
 ### Direct Page Links
@@ -301,7 +301,7 @@ https://.../docs/pages/study-tracker.html
 
 ### Technical Issues
 - Check GitHub Issues: 
-  `github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-/issues`
+  `github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F/issues`
 - Create new issue to report problems
 
 ### Study Questions

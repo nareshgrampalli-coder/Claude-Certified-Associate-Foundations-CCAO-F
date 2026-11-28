@@ -1,7 +1,7 @@
 # 📊 Project Directory Tree
 
 ```
-Claude-Certified-Associate-Foundations-CCAO-F-/
+Claude-Certified-Associate-Foundations-CCAO-F/
 │
 │   📄 Main Files (Root Level)
 ├── .gitignore                           # Git ignore configuration
@@ -184,7 +184,7 @@ Everything in this directory is served by GitHub Pages
 
 ### Main Site
 ```
-https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 ```
 
 ### Direct Page URLs
@@ -210,7 +210,7 @@ https://.../docs/pages/study-tracker.html
 
 ### Repository
 ```
-https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
+https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
 ```
 
 ---
@@ -319,7 +319,7 @@ GitHub Pages automatically updates!
 
 ## 🎯 Next Steps
 
-1. Visit: https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+1. Visit: https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 2. Click "Start Studying"
 3. Follow the 4-week study plan
 4. Practice with 25+ questions

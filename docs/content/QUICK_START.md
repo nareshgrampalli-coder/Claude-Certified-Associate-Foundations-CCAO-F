@@ -59,7 +59,7 @@ Here's what you need to know:
 **Key Insight**: Domain 1 (Output Evaluation) is 21%—spend 30-40% of study time there!
 
 ### **Step 5: Start Studying Now (5 min)**
-Open the [README.md](./README.md) file and follow the "Recommended Study Sequence"
+Open the [README.md](../../README.md) file and follow the "Recommended Study Sequence"
 
 ---
 
@@ -85,7 +85,7 @@ Open the [README.md](./README.md) file and follow the "Recommended Study Sequenc
 3. [Quick_Reference_Cheat_Sheet.md](./Quick_Reference_Cheat_Sheet.md) - 15 min
 
 ### **Full Study Program** (20-30 hours over 4-5 weeks)
-See [README.md](./README.md) for complete 4-week study plan
+See [README.md](../../README.md) for complete 4-week study plan
 
 ---
 
@@ -214,7 +214,7 @@ A: When you consistently score 750+ on practice exams (not just 720). The practi
 **Do this RIGHT NOW** (60 minutes):
 
 1. **0-5 min**: Read this Quick Start Guide completely
-2. **5-15 min**: Read the [README.md](./README.md) - understand structure
+2. **5-15 min**: Read the [README.md](../../README.md) - understand structure
 3. **15-30 min**: Read [CCAO-F_Study_Guide.md](./CCAO-F_Study_Guide.md) - Domain Overview section
 4. **30-45 min**: Review [Quick_Reference_Cheat_Sheet.md](./Quick_Reference_Cheat_Sheet.md)
 5. **45-60 min**: Choose your study plan from [Exam_Strategy_And_Study_Tracker.md](./Exam_Strategy_And_Study_Tracker.md)
@@ -261,7 +261,7 @@ You'll succeed if you:
 
 ## Next Step
 
-👉 **Go read [README.md](./README.md) and start your study plan!**
+👉 **Go read [README.md](../../README.md) and start your study plan!**
 
 Good luck! 🎯
 

@@ -8,7 +8,7 @@ Your Claude Certified Associate – Foundations (CCAO-F) study materials have be
 
 ## 🌐 Live Study Site
 
-**Visit:** https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+**Visit:** https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 
 The site is **live and fully functional** with:
 - ✅ No 404 errors
@@ -112,7 +112,7 @@ Total:            25 Questions
 ## 🚀 Quick Start: How to Use
 
 ### Step 1: Visit the Site
-👉 https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+👉 https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 
 ### Step 2: Start with Domain 1
 Click: **🟢 Domain 1: Output Evaluation (Comprehensive Study)**
@@ -225,7 +225,7 @@ Highest priority. Practice these concepts:
 ## 🔗 Repository Information
 
 **GitHub Repository:**
-https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
+https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
 
 **Files Included:**
 - Comprehensive study materials (7 markdown files)
@@ -317,9 +317,9 @@ Your CCAO-F study materials are:
 ## 📞 Support
 
 For issues or questions:
-1. Check the [Quick Reference Guide](docs/pages/quick-reference.html)
-2. Review the [Study Tracker](docs/pages/study-tracker.html)
-3. Go through relevant [Domain Comprehensive Study](docs/pages/domain1-study.html)
+1. Check the [Quick Reference Guide](../pages/quick-reference.html)
+2. Review the [Study Tracker](../pages/study-tracker.html)
+3. Go through relevant [Domain Comprehensive Study](../pages/domain1-study.html)
 
 ---
 

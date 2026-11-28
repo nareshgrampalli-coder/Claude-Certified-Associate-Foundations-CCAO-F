@@ -15,7 +15,7 @@ cat << 'EOF'
 📁 NEW ORGANIZED STRUCTURE
 ════════════════════════════════════════════════════════════════
 
-Claude-Certified-Associate-Foundations-CCAO-F-/
+Claude-Certified-Associate-Foundations-CCAO-F/
 │
 ├── 📄 index.html                  ← MAIN HOMEPAGE
 ├── 📄 README.md                   ← Project documentation
@@ -145,10 +145,10 @@ After:
 ════════════════════════════════════════════════════════════════
 
 🌐 GitHub Pages: 
-   https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+   https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 
 📚 Repository: 
-   https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
+   https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
 
 
 📋 QUICK REFERENCE
@@ -180,7 +180,7 @@ UNDERSTAND ORGANIZATION             → This file!
 3. ✅ All links are updated
 4. 📚 START STUDYING!
 
-Visit: https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+Visit: https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 
 
 📊 GIT COMMIT

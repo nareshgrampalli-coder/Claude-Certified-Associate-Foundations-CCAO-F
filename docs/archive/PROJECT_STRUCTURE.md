@@ -4,7 +4,7 @@
 This project is organized into a clean, professional structure for optimal maintainability and scalability.
 
 ```
-Claude-Certified-Associate-Foundations-CCAO-F-/
+Claude-Certified-Associate-Foundations-CCAO-F/
 │
 ├── 📄 index.html                          # Main homepage (Entry point)
 ├── 📄 README.md                            # Project documentation
@@ -124,7 +124,7 @@ Currently empty, available for:
 ## 🚀 Navigation Flow
 
 ### From Homepage (index.html)
-1. User visits: `https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/`
+1. User visits: `https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/`
 2. Sees beautiful homepage with all options
 3. Clicks material they want to study
 4. Navigates to: `docs/pages/[page].html`
@@ -142,7 +142,7 @@ Currently empty, available for:
 
 **Source**: `master` branch, `/ (root)` directory
 **Deployment**: Automatic on every push
-**URL**: `https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/`
+**URL**: `https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/`
 
 ---
 
@@ -252,7 +252,7 @@ Live site updates
 ## 📞 Support & Updates
 
 For questions or updates:
-- **GitHub Repository**: https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
+- **GitHub Repository**: https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
 - **Report Issues**: GitHub Issues
 - **Contributing**: Fork, modify, submit Pull Request
 

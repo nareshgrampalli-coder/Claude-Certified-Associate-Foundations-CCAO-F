@@ -7,7 +7,7 @@
 ## 📁 Project Structure (Organized)
 
 ```
-Claude-Certified-Associate-Foundations-CCAO-F-/
+Claude-Certified-Associate-Foundations-CCAO-F/
 │
 ├── 📄 index.html                        [MAIN HOMEPAGE]
 ├── 📄 README.md                         [Project Documentation]
@@ -89,12 +89,12 @@ Claude-Certified-Associate-Foundations-CCAO-F-/
 
 ### GitHub Pages (Live Website)
 ```
-https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 ```
 
 ### GitHub Repository
 ```
-https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F-
+https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-CCAO-F
 ```
 
 ---
@@ -123,7 +123,7 @@ https://github.com/nareshgrampalli-coder/Claude-Certified-Associate-Foundations-
 
 1. **Visit Homepage**
    ```
-   https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+   https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
    ```
 
 2. **Read QUICK_START.md** (optional, for 5-min orientation)
@@ -359,7 +359,7 @@ You're ready when you can:
 Your CCAO-F study project is **fully organized, professionally structured, and ready for use**!
 
 ### Start Here
-1. Visit: https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F-/
+1. Visit: https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/
 2. Click: "Start Studying"
 3. Follow: 4-week study plan
 4. Practice: 25+ questions
