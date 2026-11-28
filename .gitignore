@@ -1,0 +1,25 @@
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node (if used for processing)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+dist/
+build/
+out/
+
+# Local environment
+.env
+.env.local
+
+# OS specific
+Thumbs.db
+.DS_Store
