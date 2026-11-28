@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain 1: Output Evaluation - CCAO-F</title>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f7fa;
+        }
+        .nav {
+            background: #667eea;
+            color: white;
+            padding: 15px 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav a { color: white; text-decoration: none; font-weight: bold; }
+        .nav a:hover { opacity: 0.8; }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        h1 { color: #667eea; font-size: 2.5em; margin: 30px 0 20px 0; }
+        h2 { color: #667eea; font-size: 2em; margin: 25px 0 15px 0; border-bottom: 2px solid #667eea; padding-bottom: 10px; }
+        h3 { color: #764ba2; font-size: 1.5em; margin: 20px 0 10px 0; }
+        p { margin: 12px 0; }
+        ul, ol { margin: 15px 0 15px 30px; }
+        li { margin: 8px 0; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+        pre { background: #f4f4f4; padding: 12px; border-radius: 5px; overflow-x: auto; margin: 10px 0; }
+        footer { text-align: center; padding: 20px; color: #666; border-top: 1px solid #ddd; margin-top: 40px; }
+        footer a { color: #667eea; text-decoration: none; }
+        .badge { display: inline-block; background: #667eea; color: white; padding: 5px 12px; border-radius: 15px; font-size: 0.85em; margin: 0 5px; }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="../../index.html">← Back to Home</a>
+        <span>🟢 Domain 1: Output Evaluation (Comprehensive)</span>
+    </div>
+    
+    <div class="container">
+        <div style="background: #f0f7ff; padding: 15px; border-left: 4px solid #667eea; margin-bottom: 20px;">
+            <strong>📚 Comprehensive Study Material</strong>
+            <p>1500+ words • 15-20 min read • <span class="badge">Beginner</span> <span class="badge">Intermediate</span></p>
+            <p>Learn the core principles of evaluating Claude's output with real-world examples and verification strategies.</p>
+        </div>
+        <div id="content"></div>
+    </div>
+    
+    <footer>
+        <p><a href="../../index.html">Home</a> | <a href="domain1-practice.html">Domain 1 Practice Questions</a></p>
+    </footer>
+
+    <script>
+        async function loadMarkdown() {
+            try {
+                const response = await fetch('../../docs/content/Domain_1_Comprehensive_Study.md');
+                const markdown = await response.text();
+                const html = marked.parse(markdown);
+                document.getElementById('content').innerHTML = html;
+            } catch (error) {
+                document.getElementById('content').innerHTML = '<p>Error loading content. Please try again.</p>';
+            }
+        }
+        loadMarkdown();
+    </script>
+</body>
+</html>
