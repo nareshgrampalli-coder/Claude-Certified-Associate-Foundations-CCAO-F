@@ -191,15 +191,23 @@ function renderQuestion() {
         fieldset.append(label);
     });
 
-    const actions = document.createElement('div');
-    actions.className = 'actions';
+    const examControls = document.createElement('div');
+    examControls.className = 'exam-controls';
+    examControls.append(button('Pause exam', () => {
+        state.paused = true;
+        saveProgress();
+        render();
+    }, true), button('Reset exam', restartExam, true));
+
+    const navigation = document.createElement('div');
+    navigation.className = 'question-navigation';
     const submit = document.createElement('button');
     submit.type = 'submit';
     submit.textContent = 'Submit answer';
     submit.disabled = state.draft === null;
-    if (!submitted) actions.append(submit);
+    if (!submitted) navigation.append(submit);
     form.append(fieldset);
-    if (!submitted) form.append(actions);
+    if (!submitted) form.append(navigation);
     form.addEventListener('submit', event => {
         event.preventDefault();
         if (state.draft === null || state.answers[state.index] !== null) return;
@@ -224,19 +232,18 @@ function renderQuestion() {
             `**Correct Answer: ${question.answer}**`, `**Correct Answer: ${displayedAnswer}**`
         ));
         feedback.append(topic, result, explanation);
-        examElement.append(feedback, actions);
-        actions.append(button(state.index === 99 ? 'Finish and see score' : 'Next question', () => {
+        examElement.append(feedback);
+        const next = document.createElement('div');
+        next.className = 'question-navigation';
+        next.append(button(state.index === 99 ? 'Finish and see score' : 'Next question', () => {
             state.index++;
             saveProgress();
             render();
         }));
+        examElement.append(next, examControls);
+    } else {
+        examElement.append(examControls);
     }
-    actions.append(button('Pause exam', () => {
-        state.paused = true;
-        saveProgress();
-        render();
-    }, true));
-    actions.append(button('Reset exam', restartExam, true));
 }
 
 function renderResults() {
@@ -264,7 +271,7 @@ function renderResults() {
     totals.forEach((total, index) => {
         const row = document.createElement('tr');
         const domain = document.createElement('td');
-        domain.textContent = `Domain ${index + 1}`;
+        domain.textContent = `Domain ${index + 1}: ${domainNames[index]}`;
         const correct = document.createElement('td');
         correct.textContent = `${total.correct} / ${total.total}`;
         row.append(domain, correct);

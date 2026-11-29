@@ -6,10 +6,10 @@
 
 Claude is generating mediocre customer service responses. What do you check first?
 
-**A)** Replace Claude with another AI  
+**A)** Switch to a more capable model before checking whether the prompt has enough context\
 **B)** Review and improve your prompt instructions  
-**C)** Claude has degraded  
-**D)** Nothing can be done  
+**C)** Add more reference material without clarifying the task or desired response\
+**D)** Rewrite the final outputs manually while leaving the underlying workflow unchanged
 
 <details>
 <summary>Show Answer</summary>
@@ -30,10 +30,10 @@ Claude is generating mediocre customer service responses. What do you check firs
 
 Your team repeats the same background and style requirements in every conversation for a recurring task. What should you investigate?
 
-**A)** Add more unrelated background to every request\
+**A)** Create a longer shared prompt and paste it into each conversation\
 **B)** Consider a Project with focused instructions and approved reference material\
-**C)** Stop reviewing outputs\
-**D)** Assume repeating context has no effect on workflow time
+**C)** Save a reusable prompt but keep reattaching reference files for every task\
+**D)** Automate the repeated task before checking whether the requirements are stable
 
 <details>
 <summary>Show Answer</summary>
@@ -52,10 +52,10 @@ Your team repeats the same background and style requirements in every conversati
 
 An associate notices that an AI-assisted customer update contains an incorrect product claim. What should the team do?
 
-**A)** It's unavoidable  
+**A)** Correct the claim in the message but leave the source prompt and review process unchanged\
 **B)** Correct the claim, verify against approved sources, and improve the review step\
-**C)** Don't use Claude  
-**D)** This is acceptable  
+**C)** Send a correction only if a customer reports the claim as inaccurate\
+**D)** Add a general disclaimer to future updates instead of correcting the source claim
 
 <details>
 <summary>Show Answer</summary>
@@ -74,10 +74,10 @@ An associate notices that an AI-assisted customer update contains an incorrect p
 
 An associate's drafting workflow is slower than expected. The task is simple, but every request includes long, unrelated background. What should they try first?
 
-**A)** Add more unrelated background\
+**A)** Use the most capable model available without changing the amount of context\
 **B)** Remove irrelevant context and compare suitable models while checking output quality\
-**C)** Skip the quality check to save time\
-**D)** Assume the delay proves the content is accurate
+**C)** Shorten the request by removing review criteria along with irrelevant background\
+**D)** Split the work into more conversations without checking whether that adds handoff effort
 
 <details>
 <summary>Show Answer</summary>
@@ -96,10 +96,10 @@ An associate's drafting workflow is slower than expected. The task is simple, bu
 
 Claude sometimes gives answer A, sometimes B, for the same question. Why?
 
-**A)** Claude is unreliable  
+**A)** Treat the variation as a sign the model is unsuitable, without testing alternative instructions\
 **B)** This is expected variability. For consistency, improve instructions or add examples  
-**C)** This is acceptable  
-**D)** Use different AI  
+**C)** Add a longer prompt but leave the output criteria open-ended\
+**D)** Pick the preferred answer from each pair and assume future outputs will match it
 
 <details>
 <summary>Show Answer</summary>
@@ -118,10 +118,10 @@ Claude sometimes gives answer A, sometimes B, for the same question. Why?
 
 A Project response ignores a policy document the associate expected Claude to use. What should they check first?
 
-**A)** Assume the policy is reflected in the answer\
+**A)** Rephrase the question several times until Claude mentions the policy\
 **B)** Check that the correct document is available in the Project and request support from it\
-**C)** Publish the answer without verification\
-**D)** Add an unrelated document to the Project
+**C)** Upload a second copy of the policy without checking whether it is current\
+**D)** Ask Claude to summarize the policy from prior conversations
 
 <details>
 <summary>Show Answer</summary>
@@ -140,10 +140,10 @@ A Project response ignores a policy document the associate expected Claude to us
 
 An associate's long conversation no longer includes all the information needed for a new task. What is a practical next step?
 
-**A)** Assume the whole conversation is always available\
+**A)** Ask Claude to continue from its last response and rely on earlier context remaining available\
 **B)** Start a focused conversation with a checked summary and relevant source material\
-**C)** Remove the task instructions\
-**D)** Publish the next response without checking its context
+**C)** Keep the same conversation but repeat only the latest request\
+**D)** Copy the entire conversation into a new chat, including unrelated material
 
 <details>
 <summary>Show Answer</summary>
@@ -162,10 +162,10 @@ An associate's long conversation no longer includes all the information needed f
 
 Users say Claude outputs are unhelpful but other users are satisfied. What's happening?
 
-**A)** Claude is broken  
+**A)** Roll back the workflow for all users before identifying what differs\
 **B)** Likely: different user contexts, expectations, or use cases. Analyze complaint patterns  
-**C)** Everyone's wrong  
-**D)** Change everything  
+**C)** Interview only the satisfied users to learn which features are working\
+**D)** Standardize the prompt immediately, before checking whether complaints share a cause
 
 <details>
 <summary>Show Answer</summary>
@@ -184,10 +184,10 @@ Users say Claude outputs are unhelpful but other users are satisfied. What's hap
 
 An associate's recurring summary misses important details in several reviewed examples. How do they improve the workflow?
 
-**A)** Accept 15% error rate  
+**A)** Add more examples based only on the cases already handled correctly\
 **B)** Clarify requirements, add examples, request source references, and verify outputs\
-**C)** Replace Claude  
-**D)** This is unfixable  
+**C)** Ask Claude to explain its reasoning and trust the explanation for missing details\
+**D)** Ask reviewers to flag omissions without defining what details are required
 
 <details>
 <summary>Show Answer</summary>
@@ -206,10 +206,10 @@ An associate's recurring summary misses important details in several reviewed ex
 
 A team has piloted a Claude-assisted meeting-summary workflow. Before recommending broader adoption, what should the associate do?
 
-**A)** Announce a time-saving benefit without measuring it\
+**A)** Expand to the most enthusiastic users and collect informal feedback\
 **B)** Compare quality and time saved, collect feedback, and define review and escalation steps\
-**C)** Remove human review regardless of the stakes\
-**D)** Assume a successful pilot eliminates all future risks
+**C)** Compare average completion time but leave output quality and responsibility unchanged\
+**D)** Set a scale-up date based on the pilot's best-performing week
 
 <details>
 <summary>Show Answer</summary>

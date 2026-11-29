@@ -6,10 +6,10 @@
 
 A team wants consistent response formatting and access to a reference handbook across conversations in one Project. Where should each item go?
 
-**A)** Put both in an unrelated conversation and expect every Project to use them\
+**A)** Put the handbook in project instructions and formatting rules in the title\
 **B)** Put formatting guidance in project instructions and the handbook in project knowledge\
-**C)** Put the handbook only in the Project title\
-**D)** Omit both and expect Claude to know the team's requirements
+**C)** Put both in project knowledge and expect Claude to infer which is a rule and which is reference\
+**D)** Add both to every task prompt, even when they are reused across conversations
 
 <details>
 <summary>Show Answer</summary>
@@ -28,10 +28,10 @@ A team wants consistent response formatting and access to a reference handbook a
 
 You have a set of product documentation PDFs within your plan's project limits. How do you set this up in Claude Projects?
 
-**A)** Copy-paste all PDFs into chat each time  
+**A)** Add the PDFs to a single conversation and keep reusing that chat for every project task\
 **B)** Upload once to Project knowledge base, available in all conversations  
-**C)** This isn't possible  
-**D)** Use separate Claude instances  
+**C)** Summarize the PDFs manually and upload only the summary, regardless of required detail\
+**D)** Upload every PDF to project knowledge without checking relevance or version
 
 <details>
 <summary>Show Answer</summary>
@@ -50,10 +50,10 @@ You have a set of product documentation PDFs within your plan's project limits. 
 
 Your team has a long operations manual within the Project's supported limits and needs to consult it across conversations. What is a suitable approach?
 
-**A)** Paste it all into the chat  
+**A)** Paste the complete manual into every new conversation to ensure it is included\
 **B)** Upload to Project knowledge base, ask Claude to reference specific sections  
-**C)** Don't use Claude  
-**D)** This is impossible  
+**C)** Upload the manual and ask broad questions without pointing to the relevant section\
+**D)** Split the manual arbitrarily and assume every answer will combine all sections correctly
 
 <details>
 <summary>Show Answer</summary>
@@ -72,10 +72,10 @@ Your team has a long operations manual within the Project's supported limits and
 
 Your communications team wants Claude to draft consistent event announcements. How do you configure the Project?
 
-**A)** Expect Claude to infer the team's style without guidance\
+**A)** Add several past announcements to knowledge and expect the tone to be inferred consistently\
 **B)** Add project instructions describing the audience, tone, and required format\
-**C)** This isn't possible  
-**D)** Use a different tool  
+**C)** Put audience and tone in each request but rely on conversation history for format\
+**D)** Add a role title to project instructions without examples or output requirements
 
 <details>
 <summary>Show Answer</summary>
@@ -94,10 +94,10 @@ Your communications team wants Claude to draft consistent event announcements. H
 
 You update a product document that was uploaded as a static file to a Project. How do you keep the project knowledge current?
 
-**A)** Claude updates automatically  
+**A)** Upload the new file with the same name and assume the older version is replaced\
 **B)** You need to manually update files in the Project  
-**C)** This isn't necessary  
-**D)** Create a new Project  
+**C)** Keep both versions and tell Claude to prefer whichever seems newer\
+**D)** Add a note to project instructions describing changes without updating the source
 
 <details>
 <summary>Show Answer</summary>
@@ -116,10 +116,10 @@ You update a product document that was uploaded as a static file to a Project. H
 
 Your team has five people, and your plan supports project sharing. You need authorized colleagues to use the same Project. How?
 
-**A)** Each person gets their own Project copy  
+**A)** Share exported copies of the reference files and ask each person to maintain them\
 **B)** Use Project sharing features to give team access  
-**C)** Only one person can use Projects  
-**D)** This isn't possible  
+**C)** Share one account so all five people see the same Projects\
+**D)** Keep one owner and have colleagues request answers instead of access
 
 <details>
 <summary>Show Answer</summary>
@@ -138,10 +138,10 @@ Your team has five people, and your plan supports project sharing. You need auth
 
 An associate wants to connect a work document source to Claude for an approved task. What should they check first?
 
-**A)** Connect every available source without reviewing access\
+**A)** Connect the broadest source first, then remove access if sensitive material appears\
 **B)** Check organizational policy, connector permissions, and the data needed for the task\
-**C)** Share a colleague's credentials to save time\
-**D)** Assume connecting a source makes its contents public
+**C)** Use the associate's existing source permissions and assume they apply to the connector\
+**D)** Connect the source and rely on the prompt to limit which records Claude uses
 
 <details>
 <summary>Show Answer</summary>
@@ -160,10 +160,10 @@ An associate wants to connect a work document source to Claude for an approved t
 
 Project instructions say to use a formal tone in one paragraph and an informal tone throughout in another. What should the Project owner do?
 
-**A)** Add more contradictory instructions\
+**A)** Place the more important tone instruction later so Claude is more likely to follow it\
 **B)** Resolve the conflict and test the revised instructions on representative tasks\
-**C)** Assume Claude will always choose the intended instruction\
-**D)** Remove the Project's reference documents without reviewing the instructions
+**C)** Keep both instructions and ask Claude to choose the one that best fits each task\
+**D)** Remove project knowledge, since documents are likely causing the tone conflict
 
 <details>
 <summary>Show Answer</summary>
@@ -182,10 +182,10 @@ Project instructions say to use a formal tone in one paragraph and an informal t
 
 You want to give Claude access to customer names but NOT credit card numbers. How?
 
-**A)** Give Claude access to full customer database  
+**A)** Provide the full record but instruct Claude not to reveal payment information\
 **B)** Filter data before providing to Claude—only include necessary fields  
-**C)** Don't use Claude for customer data  
-**D)** This is impossible  
+**C)** Mask card numbers but keep unrelated sensitive fields available\
+**D)** Use customer names only and assume no other fields can be inferred or exposed
 
 <details>
 <summary>Show Answer</summary>
@@ -204,10 +204,10 @@ You want to give Claude access to customer names but NOT credit card numbers. Ho
 
 Your team revises Project instructions for customer support. How can the owner make changes easier to review and reverse?
 
-**A)** Replace instructions without recording the previous version\
+**A)** Keep a screenshot of the current instructions but not the reason for the change\
 **B)** Keep approved versions and a short record of changes in the team's chosen system\
-**C)** Let each team member make undocumented changes\
-**D)** Assume every revision improves quality
+**C)** Record the change request but overwrite the approved instructions\
+**D)** Keep every draft version without identifying which one is active
 
 <details>
 <summary>Show Answer</summary>
@@ -226,10 +226,10 @@ Your team revises Project instructions for customer support. How can the owner m
 
 You update a Project's instructions to make responses more concise. How do you verify they still work?
 
-**A)** Deploy immediately  
+**A)** Review a few outputs from the revised instructions after rollout\
 **B)** Test new prompt on representative samples before deploying  
-**C)** Testing isn't necessary  
-**D)** Assume the new prompt works because it is shorter\
+**C)** Compare one typical output against the previous version and deploy if it is shorter\
+**D)** Test only short requests, since the instruction change affects response length
 
 <details>
 <summary>Show Answer</summary>
@@ -248,10 +248,10 @@ You update a Project's instructions to make responses more concise. How do you v
 
 Your Project uses an approved connector to reference team documents. A document has changed, but Claude's answer appears to use an old version. What should you do?
 
-**A)** Publish the answer because the connector must always be current\
+**A)** Refresh the connector and assume the answer now reflects the latest source\
 **B)** Check the source, connector access, and update behavior; verify the answer against the current document\
-**C)** Assume Claude has changed the source document\
-**D)** Ignore the discrepancy if the response is fluent
+**C)** Ask Claude to retry and accept the response if it cites the updated document\
+**D)** Replace the connected source with an uploaded copy without checking which version is authoritative
 
 <details>
 <summary>Show Answer</summary>

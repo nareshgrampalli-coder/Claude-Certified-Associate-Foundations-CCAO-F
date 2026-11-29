@@ -6,10 +6,10 @@
 
 You ask Claude: "Write something about our product." Claude provides generic marketing copy.
 
-**A)** Claude didn't try hard enough  
+**A)** Ask Claude to produce three variations without specifying which customer or placement each serves\
 **B)** Your instruction lacked specificity; clarify audience, tone, length, purpose  
-**C)** Claude doesn't understand writing  
-**D)** This is perfect output  
+**C)** Provide more product features but leave the audience and purpose unspecified\
+**D)** Keep the prompt broad and edit the generic copy after each generation
 
 <details>
 <summary>Show Answer</summary>
@@ -33,10 +33,10 @@ You ask Claude to generate customer support responses, but don't provide:
 
 What's the result?
 
-**A)** Claude will figure it out  
+**A)** Provide the product information but expect Claude to infer the company's voice\
 **B)** Outputs might not match your style/standards  
-**C)** Context doesn't matter  
-**D)** Claude always gets tone right  
+**C)** Provide a tone label only, assuming it captures support standards and escalation language\
+**D)** Include examples from several brands and assume Claude will select the relevant style
 
 <details>
 <summary>Show Answer</summary>
@@ -55,10 +55,10 @@ What's the result?
 
 You ask Claude: "Analyze our Q3 sales data and tell me what matters." Claude provides surface-level observations.
 
-**A)** Claude didn't analyze properly  
+**A)** Ask for more observations without defining what decision the analysis should support\
 **B)** Your request is ambiguous; specify what you're looking for  
-**C)** Sales analysis should be obvious  
-**D)** Claude should have asked for clarification  
+**C)** Request a list of unusual numbers, then infer which ones matter\
+**D)** Re-run the same request with the data in a different format
 
 <details>
 <summary>Show Answer</summary>
@@ -77,10 +77,10 @@ You ask Claude: "Analyze our Q3 sales data and tell me what matters." Claude pro
 
 You need Claude to generate ideas from multiple viewpoints but ask in a generic way.
 
-**A)** Claude will naturally provide multiple perspectives  
+**A)** Ask for a balanced response without naming the stakeholders or their priorities\
 **B)** Assign Claude a role: "You're the VP of Sales. What would you prioritize?"  
-**C)** Perspectives aren't important  
-**D)** Claude can't do this  
+**C)** Ask one executive to review the ideas and infer the other teams' views\
+**D)** Assign Claude a single role, then treat the answer as representative of all viewpoints
 
 <details>
 <summary>Show Answer</summary>
@@ -101,10 +101,10 @@ You ask Claude for a marketing strategy, get a first draft, then ask: "Better?" 
 
 What happens?
 
-**A)** Claude will improve it automatically  
+**A)** Ask "Better?" again, expecting the earlier draft to identify its own weaknesses\
 **B)** Specific feedback is more likely to guide a useful revision\
-**C)** This is an effective refinement process  
-**D)** Iteration is unnecessary  
+**C)** Ask for a more persuasive version without identifying what was unsatisfactory\
+**D)** Start a new conversation and request a full rewrite without carrying over the useful parts
 
 <details>
 <summary>Show Answer</summary>
@@ -123,10 +123,10 @@ What happens?
 
 You ask Claude to "write email content" with no constraints. Claude produces 2000-word email.
 
-**A)** Claude didn't follow instructions  
+**A)** Ask Claude to shorten the email after generation, without specifying the intended length or purpose\
 **B)** You need to specify: length (100-150 words), tone, call-to-action  
-**C)** This is a perfect email  
-**D)** Length doesn't matter  
+**C)** Provide a sample email but leave the desired audience and action unspecified\
+**D)** Ask for a "concise" email and assume that means the same length to every reader
 
 <details>
 <summary>Show Answer</summary>
@@ -145,10 +145,10 @@ You ask Claude to "write email content" with no constraints. Claude produces 200
 
 You need Claude to generate 10 different product taglines. What approach works?
 
-**A)** Ask for just one tagline and assume it covers every approach\
+**A)** Request ten taglines with the same benefit-led wording and choose the strongest\
 **B)** Ask for ten options with distinct approaches, such as benefit-led and emotional\
-**C)** Ask repeatedly without specifying what should differ\
-**D)** Claude can't do this  
+**C)** Ask for ten options, then select the first ten Claude generates\
+**D)** Request a tagline and ask Claude to change one adjective for each version
 
 <details>
 <summary>Show Answer</summary>
@@ -167,10 +167,10 @@ You need Claude to generate 10 different product taglines. What approach works?
 
 You ask Claude for facts about a competitor. Claude might hallucinate. How can you reduce that risk?
 
-**A)** There's no way  
+**A)** Ask for confidence ratings and use high-confidence claims without checking them\
 **B)** Ask Claude to cite sources; provide documents with correct information  
-**C)** Claude never hallucinates  
-**D)** Don't use Claude for facts  
+**C)** Ask Claude to avoid speculation, without supplying evidence or verifying its claims\
+**D)** Provide a competitor's marketing page and treat all extracted claims as independently confirmed
 
 <details>
 <summary>Show Answer</summary>
@@ -189,10 +189,10 @@ You ask Claude for facts about a competitor. Claude might hallucinate. How can y
 
 You ask Claude for analysis in "clear format" but don't specify structure. Claude uses narrative paragraphs.
 
-**A)** This is clear  
+**A)** Ask for more detail in the same narrative format, then reorganize it manually\
 **B)** Request specific format: bullet points, table, numbered list  
-**C)** Claude should know the right format  
-**D)** Format doesn't matter  
+**C)** Specify the headings but not how findings should be grouped or compared\
+**D)** Request a table for all content, including points that need explanation or nuance
 
 <details>
 <summary>Show Answer</summary>
@@ -211,10 +211,10 @@ You ask Claude for analysis in "clear format" but don't specify structure. Claud
 
 You ask Claude: "Should we hire this candidate?" Claude responds: "Yes" with minimal explanation.
 
-**A)** This is sufficient  
+**A)** Ask Claude to rank candidates, then use its ranking as a hiring recommendation\
 **B)** Ask for a comparison against job-related criteria with evidence, then have a human decide\
-**C)** Yes/no is perfect  
-**D)** Reasoning doesn't matter  
+**C)** Request evidence for the recommendation but let Claude make the final selection\
+**D)** Ask the candidate to respond to Claude's conclusion before deciding
 
 <details>
 <summary>Show Answer</summary>
@@ -235,10 +235,10 @@ Your prompt works perfectly for 95% of cases but fails on edge cases (unusual fo
 
 What's the solution?
 
-**A)** Accept the failures  
+**A)** Increase detail in the general instructions without including examples of unusual inputs\
 **B)** Add edge case examples to your prompt  
-**C)** Edge cases are impossible  
-**D)** Use a different AI  
+**C)** Route every uncommon input to a human without tracking what causes the failures\
+**D)** Tune the prompt against the common cases only, since they account for most volume
 
 <details>
 <summary>Show Answer</summary>
@@ -257,10 +257,10 @@ What's the solution?
 
 You write a prompt to auto-generate customer emails, test it once, then deploy to all customers.
 
-**A)** One test is sufficient  
+**A)** Test a second typical request and use it as evidence the prompt generalizes\
 **B)** Test with diverse inputs: edge cases, different customer types, various scenarios  
-**C)** Testing wastes time  
-**D)** Deploy and see what happens  
+**C)** Ask reviewers to inspect the prompt but not outputs from varied inputs\
+**D)** Deploy to one customer segment and treat the absence of complaints as validation
 
 <details>
 <summary>Show Answer</summary>
@@ -279,10 +279,10 @@ You write a prompt to auto-generate customer emails, test it once, then deploy t
 
 A team repeatedly drafts meeting summaries with the same style, but each meeting has different notes. How should they provide the instructions?
 
-**A)** Expect Claude to infer both the style and the meeting notes\
+**A)** Put both the style instructions and meeting-specific notes in project instructions\
 **B)** Put reusable style guidance in project instructions and provide each meeting's notes with the task\
-**C)** Put unrelated meeting notes in the Project title\
-**D)** Omit the notes and trust Claude to invent them
+**C)** Save one meeting's notes as project knowledge and ask Claude to reuse them for future meetings\
+**D)** Provide the notes each time but rely on conversation history for consistent style
 
 <details>
 <summary>Show Answer</summary>
@@ -301,10 +301,10 @@ A team repeatedly drafts meeting summaries with the same style, but each meeting
 
 You have two versions of a prompt. How do you know which works better?
 
-**A)** Guess which one is better  
+**A)** Compare one output from each prompt and choose the one that reads more smoothly\
 **B)** Define metrics: quality score, accuracy, speed, user satisfaction  
-**C)** Either works  
-**D)** You can't measure this  
+**C)** Ask the prompt author which version they prefer without independent review\
+**D)** Measure only completion time because quality is subjective
 
 <details>
 <summary>Show Answer</summary>

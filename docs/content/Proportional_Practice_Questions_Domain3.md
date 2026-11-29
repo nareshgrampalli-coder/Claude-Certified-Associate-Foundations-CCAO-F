@@ -6,10 +6,10 @@
 
 Your company wants to use Claude to automatically generate performance reviews for employees. What's the ethical concern?
 
-**A)** This is an efficient automation  
+**A)** Let Claude draft the reviews and have managers approve only the final ratings\
 **B)** Removes human judgment from consequential decisions affecting people's careers  
-**C)** Reviews are objective anyway  
-**D)** No ethical concerns  
+**C)** Use Claude's summaries as the primary evidence, with managers reviewing only disputed cases\
+**D)** Ask employees to consent to automated reviews before removing manager involvement
 
 <details>
 <summary>Show Answer</summary>
@@ -30,10 +30,10 @@ Your company wants to use Claude to automatically generate performance reviews f
 
 Claude generates a job description that emphasizes "energetic," "youthful," "digital native." An HR lawyer flags potential age discrimination bias.
 
-**A)** The description is fine  
+**A)** Keep the language because it describes a high-energy workplace\
 **B)** The language might discourage older applicants (bias)  
-**C)** These are objective qualifications  
-**D)** Bias isn't possible in job descriptions  
+**C)** Replace "youthful" with "recent graduate" while retaining "digital native"\
+**D)** Add an equal-opportunity statement without changing the potentially exclusionary wording
 
 <details>
 <summary>Show Answer</summary>
@@ -52,10 +52,10 @@ Claude generates a job description that emphasizes "energetic," "youthful," "dig
 
 Your company uses Claude to write customer emails. Should customers know AI was involved?
 
-**A)** No, never disclose  
+**A)** Disclose only when the customer directly asks whether AI was used\
 **B)** Yes, disclose when it affects customer trust or autonomy  
-**C)** It doesn't matter  
-**D)** Only disclose if specifically asked  
+**C)** Disclose in every email, even when AI only corrected punctuation\
+**D)** Decide based on whether disclosure is legally required, without considering user expectations
 
 <details>
 <summary>Show Answer</summary>
@@ -74,10 +74,10 @@ Your company uses Claude to write customer emails. Should customers know AI was 
 
 Claude is asked to generate a "balanced" post about a controversial health topic. Claude produces content that emphasizes discredited theories equally with scientific consensus.
 
-**A)** The balance is good  
+**A)** Keep both positions equally prominent so the post appears neutral\
 **B)** "Balanced" shouldn't mean equal weight to false claims  
-**C)** This is fair journalism  
-**D)** Health claims don't need verification  
+**C)** Mention the consensus briefly, then give the discredited theory equal space\
+**D)** Remove the disputed claims but present the consensus without checking authoritative evidence
 
 <details>
 <summary>Show Answer</summary>
@@ -98,10 +98,10 @@ Your company wants to use Claude to analyze confidential employee survey respons
 
 What's the concern?
 
-**A)** This is fine—Claude can help  
+**A)** Upload responses as-is if the survey was described as confidential rather than anonymous\
 **B)** Sending personal survey data to Claude = privacy risk  
-**C)** Surveys are anonymous anyway  
-**D)** Privacy only matters for financial data  
+**C)** Remove names but retain distinctive job titles and exact quotes\
+**D)** Use the responses if Claude is asked not to retain or repeat personal details
 
 <details>
 <summary>Show Answer</summary>
@@ -122,10 +122,10 @@ Claude recommends denying a loan application based on credit analysis. The appli
 
 Who's responsible for explaining the decision?
 
-**A)** Claude should explain  
+**A)** Ask Claude to generate a rationale that the company can send to the applicant\
 **B)** Your company is responsible for explaining (Claude's just a tool)  
-**C)** No explanation needed  
-**D)** It doesn't matter  
+**C)** Explain that the model produced the result, without describing the decision process\
+**D)** Provide an explanation only if the applicant challenges the decision formally
 
 <details>
 <summary>Show Answer</summary>
@@ -144,10 +144,10 @@ Who's responsible for explaining the decision?
 
 Claude categorizes job applicants as "likely to succeed" vs "unlikely." When analyzed, the system rejects women at 2x the rate of men, despite identical qualifications.
 
-**A)** The algorithm is working as designed  
+**A)** Check whether the overall rejection rate is acceptable before investigating group differences\
 **B)** This is unfair and needs investigation/fixing  
-**C)** This is just statistics  
-**D)** There's no problem here  
+**C)** Adjust the threshold until group rejection rates match, without reviewing the criteria\
+**D)** Exclude gender from the input and assume the disparity is resolved
 
 <details>
 <summary>Show Answer</summary>
@@ -168,10 +168,10 @@ Claude categorizes job applicants as "likely to succeed" vs "unlikely." When ana
 
 Claude processes customer support conversations. These conversations contain personal information. How long should you keep them?
 
-**A)** Forever—more data is better  
+**A)** Retain all records until the next audit to ensure evidence is available\
 **B)** Follow applicable retention policy and legal obligations, then delete when permitted\
-**C)** Doesn't matter  
-**D)** Keep indefinitely for legal protection  
+**C)** Keep records for a fixed period regardless of purpose or legal requirements\
+**D)** Delete immediately after analysis, even if a legal hold or policy requires retention
 
 <details>
 <summary>Show Answer</summary>
@@ -190,10 +190,10 @@ Claude processes customer support conversations. These conversations contain per
 
 Your company wants to use Claude to counsel teenagers on mental health issues via chat. Any concerns?
 
-**A)** Claude is good at this  
+**A)** Offer Claude as the first-line counselor and provide a professional referral link\
 **B)** Yes—teenagers are vulnerable; this needs licensed professional involvement  
-**C)** AI is better than humans at counseling  
-**D)** No concerns  
+**C)** Restrict Claude to general advice and let it decide when a crisis is occurring\
+**D)** Launch a small unsupervised pilot to see whether teenagers find it helpful
 
 <details>
 <summary>Show Answer</summary>
@@ -214,10 +214,10 @@ Your company makes money if Claude recommends product X in customer interactions
 
 What's the governance issue?
 
-**A)** No issue—profit is good  
+**A)** Disclose the company's incentive but keep the recommendation criteria unchanged\
 **B)** Conflict of interest—Claude might bias recommendations  
-**C)** This is normal business  
-**D)** No governance needed  
+**C)** Allow the recommendation if the product meets minimum requirements, without independent review\
+**D)** Remove the incentive from the prompt while leaving the business objective unchanged
 
 <details>
 <summary>Show Answer</summary>
@@ -236,10 +236,10 @@ What's the governance issue?
 
 Your team proposes using Claude for a new customer-facing workflow. Your organization's AI policy has restrictions on this use, and you are unsure whether the deployment is permitted. What should you do?
 
-**A)** Deploy first and check the policy later\
+**A)** Run a limited live pilot while the policy owner reviews the use case\
 **B)** Review applicable Anthropic and organizational policies and seek approval before deployment\
-**C)** Assume customer-facing use is always permitted\
-**D)** Ignore the policy if the pilot performs well\
+**C)** Ask the team lead to interpret the restriction without involving the policy owner\
+**D)** Proceed if the proposed use is permitted by the product terms, regardless of internal policy
 
 <details>
 <summary>Show Answer</summary>
@@ -258,10 +258,10 @@ Your team proposes using Claude for a new customer-facing workflow. Your organiz
 
 An associate is preparing a shared Project containing internal documents. A colleague outside the project team asks for unrestricted access. What should the associate do?
 
-**A)** Share it with anyone who asks\
+**A)** Grant access to the colleague's manager and let them decide who else needs it\
 **B)** Check the colleague's need and organizational policy before granting appropriate access\
-**C)** Publish all documents publicly\
-**D)** Share an account password instead of managing access
+**C)** Share the Project but remove only documents labeled highly confidential\
+**D)** Provide temporary unrestricted access and review it at the next quarterly audit
 
 <details>
 <summary>Show Answer</summary>
@@ -280,10 +280,10 @@ An associate is preparing a shared Project containing internal documents. A coll
 
 Your healthcare company wants to use Claude for patient intake assessment. What governance step is critical?
 
-**A)** Just implement it  
+**A)** Run a small pilot with de-identified data before asking compliance to review\
 **B)** Consult legal/compliance about HIPAA requirements before deploying  
-**C)** Compliance doesn't apply to AI  
-**D)** Health care regulation is optional  
+**C)** Confirm that the vendor has security certifications and treat that as sufficient approval\
+**D)** Have clinicians review the recommendations, without assessing data-handling obligations
 
 <details>
 <summary>Show Answer</summary>
@@ -302,10 +302,10 @@ Your healthcare company wants to use Claude for patient intake assessment. What 
 
 Your app uses Claude in the background without telling users. Users don't know AI generated their recommendations.
 
-**A)** This is fine  
+**A)** Disclose only if the recommendation differs from what a human would have suggested\
 **B)** Users deserve to know when AI makes their recommendations  
-**C)** Disclosure is unnecessary  
-**D)** Hidden use is better  
+**C)** Add AI disclosure to lengthy terms of service without drawing attention to it\
+**D)** Disclose the use internally but not to users, since staff remain accountable
 
 <details>
 <summary>Show Answer</summary>
@@ -324,10 +324,10 @@ Your app uses Claude in the background without telling users. Users don't know A
 
 Your company deploys Claude to critical business workflows. Who should oversee its use?
 
-**A)** Just engineers  
+**A)** Assign oversight to engineering, with other teams consulted only after incidents\
 **B)** Governance needs: legal, ethics, security, operations oversight  
-**C)** No oversight needed  
-**D)** Only executives  
+**C)** Assign a single executive sponsor to approve risks across every function\
+**D)** Divide oversight between legal and security, excluding operational owners
 
 <details>
 <summary>Show Answer</summary>

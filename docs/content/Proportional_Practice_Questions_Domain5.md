@@ -6,10 +6,10 @@
 
 An operations associate needs a quick draft agenda for a one-time internal meeting. No shared documents or integrations are needed. Which starting point is most appropriate?
 
-**A)** Build a custom integration first\
+**A)** Create a Project in case the agenda is needed again\
 **B)** Use a Claude chat with the meeting purpose and audience\
-**C)** Create a separate Project for every agenda item\
-**D)** Ask Claude to publish the agenda without review
+**C)** Use research mode to look for public examples of similar agendas\
+**D)** Ask Claude to create and distribute the agenda without checking attendees' needs
 
 <details>
 <summary>Show Answer</summary>
@@ -28,10 +28,10 @@ An operations associate needs a quick draft agenda for a one-time internal meeti
 
 Your team needs to reference shared documentation across conversations in one recurring project. Your plan supports project sharing. What's ideal?
 
-**A)** Re-upload the same documents in every conversation\
+**A)** Keep one shared chat open and append every new project conversation to it\
 **B)** Use Claude Projects—persistent context across team, conversations  
-**C)** Share access to Claude.ai  
-**D)** Don't collaborate  
+**C)** Ask each team member to create a Project from the same documents independently\
+**D)** Store the documents in one person's chat and share screenshots of relevant answers
 
 <details>
 <summary>Show Answer</summary>
@@ -52,10 +52,10 @@ You need to choose among available Claude models for a task with quality, latenc
 
 Which should you pick?
 
-**A)** Always use Opus  
+**A)** Choose the highest-capability model for every task to minimize review effort\
 **B)** It depends on task complexity and budget  
-**C)** Always use Sonnet  
-**D)** Use Haiku  
+**C)** Choose the fastest model first, then accept its output if it completes the task\
+**D)** Use the same model for all work so results remain consistent
 
 <details>
 <summary>Show Answer</summary>
@@ -74,10 +74,10 @@ Which should you pick?
 
 A consultant needs a briefing on recent public announcements and wants to inspect the supporting sources. Which available Claude capability best fits?
 
-**A)** Rely only on the model's existing knowledge and skip verification\
+**A)** Ask chat for a summary of likely announcements, then verify only unfamiliar names\
 **B)** Use research or web search if available, then check the cited sources\
-**C)** Upload unrelated internal notes instead\
-**D)** Assume a polished response proves the claims
+**C)** Search the web independently, then ask Claude to synthesize results without preserving source links\
+**D)** Use Claude's existing knowledge and add a date to make the briefing current
 
 <details>
 <summary>Show Answer</summary>
@@ -96,10 +96,10 @@ A consultant needs a briefing on recent public announcements and wants to inspec
 
 You have 100 product images and need to generate descriptions. Which Claude can do this?
 
-**A)** Claude can't process images  
+**A)** Select any available model and rely on the prompt to enable visual analysis\
 **B)** Select an available Claude model that supports image input\
-**C)** Every model necessarily supports image input\
-**D)** Need a different AI  
+**C)** Describe the images in text and assume the descriptions preserve all relevant visual details\
+**D)** Use a text-only model to infer product details from the filenames
 
 <details>
 <summary>Show Answer</summary>
@@ -118,10 +118,10 @@ You have 100 product images and need to generate descriptions. Which Claude can 
 
 Your task requires processing 150-page documents. Which Claude model should you pick?
 
-**A)** Any model works the same  
+**A)** Choose by the document's page count and assume the context allowance is sufficient\
 **B)** Check token count, the model's context window, and task quality before choosing\
-**C)** This is impossible  
-**D)** Use a different AI  
+**C)** Split the document into equal page ranges without checking cross-section references\
+**D)** Choose the largest context window available without testing retrieval quality
 
 <details>
 <summary>Show Answer</summary>
@@ -140,10 +140,10 @@ Your task requires processing 150-page documents. Which Claude model should you 
 
 A trainer wants an editable handout displayed separately from the chat so it can be refined during a conversation. Which feature is a good fit?
 
-**A)** Rely only on conversation memory\
+**A)** Ask Claude to keep the draft in the chat and scroll back to find each revision\
 **B)** Create an Artifact for the handout\
-**C)** Disable the conversation\
-**D)** Assume every response is already a shared project
+**C)** Put the handout in Project knowledge so it is treated as reference material\
+**D)** Export the first response and revise it outside Claude without further iteration
 
 <details>
 <summary>Show Answer</summary>
@@ -162,10 +162,10 @@ A trainer wants an editable handout displayed separately from the chat so it can
 
 A team drafts short internal status updates. Quality is acceptable with a faster, lower-cost model. What is the best model-selection approach?
 
-**A)** Always select the most expensive available model\
+**A)** Use the higher-cost model so the team has room to improve quality later\
 **B)** Use the faster model while checking that it meets the team's quality needs\
-**C)** Select a model without testing representative work\
-**D)** Avoid reviewing the drafts because the task is routine
+**C)** Keep the faster model because the current sample is acceptable, without measuring errors\
+**D)** Switch models based on one poor output rather than comparing representative tasks
 
 <details>
 <summary>Show Answer</summary>
@@ -184,10 +184,10 @@ A team drafts short internal status updates. Quality is acceptable with a faster
 
 A team wants shared Projects with appropriate administrative controls. How should the associate evaluate available Claude plans?
 
-**A)** Assume every plan includes identical sharing and administration features\
+**A)** Choose a plan based on the number of users, then verify controls after purchase\
 **B)** Compare current plan features and organizational requirements, including access controls\
-**C)** Choose solely by the product's name\
-**D)** Share one personal account among all team members
+**C)** Select the least expensive plan and manage missing controls through team guidance\
+**D)** Assume project sharing automatically includes the administration features the organization needs
 
 <details>
 <summary>Show Answer</summary>
@@ -206,10 +206,10 @@ A team wants shared Projects with appropriate administrative controls. How shoul
 
 A basic model gives incomplete comparisons for a complicated, high-stakes planning task. What should the associate do?
 
-**A)** Assume every model will perform identically\
+**A)** Re-prompt the basic model until the comparison is complete, without checking output quality\
 **B)** Test a more capable available model against the task's quality, speed, and cost needs\
-**C)** Publish the incomplete comparison as final\
-**D)** Choose only by model name without evaluating output
+**C)** Move immediately to the most capable model and assume its conclusions need less review\
+**D)** Break the task into smaller prompts without assessing whether synthesis remains accurate
 
 <details>
 <summary>Show Answer</summary>
@@ -228,10 +228,10 @@ A basic model gives incomplete comparisons for a complicated, high-stakes planni
 
 A marketer needs Claude to draft copy using a specific approved product brief for one task. What should they do?
 
-**A)** Ask Claude to guess the product's features\
+**A)** Give Claude a general product description and ask it to fill gaps from its own knowledge\
 **B)** Provide the approved brief in the conversation and ask Claude to use it\
-**C)** Assume an older conversation contains the current brief\
-**D)** Publish the first draft without comparing it to the brief
+**C)** Use a prior campaign that contains similar features as a substitute for the current brief\
+**D)** Provide the brief but review only tone, not whether claims match it
 
 <details>
 <summary>Show Answer</summary>
@@ -250,10 +250,10 @@ A marketer needs Claude to draft copy using a specific approved product brief fo
 
 A stakeholder wants a custom Claude integration with an internal application. The associate can identify the business need but is not qualified to design the integration. What is the best next step?
 
-**A)** Promise a production architecture without technical review\
+**A)** Recommend a familiar integration pattern and ask developers to validate it later\
 **B)** Document the requirements and involve the appropriate developer or architect\
-**C)** Share credentials in a chat so anyone can build it\
-**D)** Assume the requested integration needs no security review
+**C)** Approve a small production pilot before the technical team reviews access and risks\
+**D)** Describe the business outcome only and leave implementation risks undocumented
 
 <details>
 <summary>Show Answer</summary>

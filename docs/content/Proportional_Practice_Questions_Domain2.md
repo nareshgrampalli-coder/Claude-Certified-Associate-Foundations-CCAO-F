@@ -8,10 +8,10 @@ Your marketing team needs to create 50 customer case studies. Each requires: Cla
 
 Which workflow pattern fits?
 
-**A)** Draft-and-Refine Loop  
-**B)** Expert-Guided Workflow  
-**C)** Augmentation Workflow  
-**D)** Full automation  
+**A)** Draft-and-Refine Loop, with Claude producing successive versions until the writer approves\
+**B)** Expert-Guided Workflow\
+**C)** Augmentation Workflow, with Claude drafting and the customer, manager, and legal reviewer retaining their handoffs\
+**D)** Full automation after a one-time legal review of the prompt
 
 <details>
 <summary>Show Answer</summary>
@@ -32,10 +32,10 @@ You design a workflow where Claude categorizes incoming support tickets automati
 
 What's the primary risk?
 
-**A)** Claude will get tired  
-**B)** Errors accumulate if not caught  
-**C)** Customers will know AI was used  
-**D)** Process will be too slow  
+**A)** The team may have to correct individual labels, increasing handling time\
+**B)** Errors accumulate if not caught\
+**C)** The ticket categories may need occasional updates as support themes change\
+**D)** A correct categorization may still route a request to the wrong specialist
 
 <details>
 <summary>Show Answer</summary>
@@ -58,10 +58,10 @@ Your team uses Claude Chat (not Projects) for a 6-month project. Each conversati
 
 What's the problem?
 
-**A)** Chat is slower than Projects  
-**B)** Repeating context wastes time and increases errors  
-**C)** Chat can't handle long-term projects  
-**D)** This is normal and efficient  
+**A)** The team cannot reuse the same context consistently between separate chats\
+**B)** Repeating context wastes time and increases errors\
+**C)** A Project will automatically keep every conversation synchronized and current\
+**D)** The main issue is that the team has not standardized a context checklist
 
 <details>
 <summary>Show Answer</summary>
@@ -84,10 +84,10 @@ Your current workflow: Send document to Claude → Claude provides response → 
 
 Where's the optimization?
 
-**A)** Add unrelated background to the request\
+**A)** Create a reusable template outside Claude and continue reformatting each response\
 **B)** Ask Claude for the required structure and review the formatted result\
-**C)** Remove the team's formatting requirements\
-**D)** Skip reviewing the content
+**C)** Ask Claude for a shorter answer, then apply the team's formatting manually\
+**D)** Batch the emails before specifying the output format
 
 <details>
 <summary>Show Answer</summary>
@@ -108,10 +108,10 @@ You have 5 sequential workflow steps: Claude drafts → human reviews → Claude
 
 Where are the handoff risks?
 
-**A)** Handoffs are always safe  
-**B)** Information loss or misunderstanding at human-Claude transitions  
-**C)** Only the final step matters  
-**D)** Handoffs improve speed  
+**A)** The human review is the only handoff that needs written acceptance criteria\
+**B)** Information loss or misunderstanding at human-Claude transitions\
+**C)** The final approval can replace checks at earlier handoffs\
+**D)** A consistent template eliminates the need to verify handoff content
 
 <details>
 <summary>Show Answer</summary>
@@ -130,10 +130,10 @@ Where are the handoff risks?
 
 You want to add Claude to your existing CRM workflow. The CRM has customer data Claude shouldn't access (passwords, payment info).
 
-**A)** Give Claude read-only access to everything  
+**A)** Give read-only access to the CRM, then rely on the prompt to exclude sensitive records\
 **B)** Pass specific customer context to Claude, exclude sensitive data  
-**C)** Claude can't be integrated into CRMs  
-**D)** Don't worry about data security  
+**C)** Include the complete record but ask Claude not to repeat payment details\
+**D)** Let each CRM user decide which fields are safe to include
 
 <details>
 <summary>Show Answer</summary>
@@ -154,10 +154,10 @@ Your workflow processes 100 customer requests daily. Claude processes 95 success
 
 What's the right approach?
 
-**A)** Ignore failed requests  
+**A)** Retry all failed requests automatically without checking whether the same input caused the failure\
 **B)** Have humans handle failed requests and log error patterns  
-**C)** Adjust Claude to handle all 100  
-**D)** Stop the workflow  
+**C)** Send the failed requests through the same workflow again with no change\
+**D)** Pause the whole workflow until every failure type has been eliminated
 
 <details>
 <summary>Show Answer</summary>
@@ -176,10 +176,10 @@ What's the right approach?
 
 You write for Claude: "Categorize this customer feedback as positive or negative." Some feedback is neutral or mixed.
 
-**A)** Claude should figure it out  
+**A)** Keep two categories but add examples of neutral and mixed feedback to each\
 **B)** Workflow needs clearer specification with 3+ categories  
-**C)** This specification is perfect  
-**D)** Ambiguity helps Claude  
+**C)** Ask Claude to choose the closest category and omit uncertain cases\
+**D)** Let each support agent reinterpret the labels based on their experience
 
 <details>
 <summary>Show Answer</summary>
@@ -198,10 +198,10 @@ You write for Claude: "Categorize this customer feedback as positive or negative
 
 Several teams will start using a Claude-assisted document-review workflow. Some users are unsure when to review an output or ask for help. What should the associate do?
 
-**A)** Assume every user already understands the process\
+**A)** Rely on team leads to explain the process informally\
 **B)** Provide guidance and examples that explain review responsibilities and escalation paths\
-**C)** Tell users to accept every output automatically\
-**D)** Remove the workflow owner to avoid confusion
+**C)** Provide a short tool demonstration but leave review ownership unspecified\
+**D)** Require users to review every output identically, regardless of risk or task
 
 <details>
 <summary>Show Answer</summary>
@@ -220,10 +220,10 @@ Several teams will start using a Claude-assisted document-review workflow. Some 
 
 Your workflow handles customer support data. Local privacy regulations (GDPR, CCPA) restrict where data can be processed.
 
-**A)** Send all data to Claude without restrictions  
+**A)** Remove names but transmit all other fields before checking the region rules\
 **B)** Check Claude's data processing locations and compliance status  
-**C)** Privacy regulations don't apply to AI  
-**D)** Use any AI service  
+**C)** Rely on a generic privacy notice without reviewing the particular processing setup\
+**D)** Avoid all AI use, without assessing whether an approved configuration is available
 
 <details>
 <summary>Show Answer</summary>
@@ -242,10 +242,10 @@ Your workflow handles customer support data. Local privacy regulations (GDPR, CC
 
 You implement a workflow but don't track metrics. After 3 months, you don't know if it's working.
 
-**A)** Metrics aren't necessary  
+**A)** Track adoption counts only, since more use indicates greater value\
 **B)** Track output quality, processing time, error rates, and cost  
-**C)** Only success matters  
-**D)** Monitoring slows workflows  
+**C)** Track average response time but not quality or failure patterns\
+**D)** Collect user comments informally without defining success criteria
 
 <details>
 <summary>Show Answer</summary>
@@ -266,10 +266,10 @@ Your workflow processes documents, some of which are 50 pages long. The chosen m
 
 Is this a problem?
 
-**A)** No, 50 pages fit  
+**A)** Estimate from page count alone and assume the model has sufficient room\
 **B)** Possibly—depends on how you're using context  
-**C)** Context limits don't apply  
-**D)** Split all documents  
+**C)** Include only the document and ignore instructions and conversation history\
+**D)** Split every document into equal page counts before testing retrieval quality
 
 <details>
 <summary>Show Answer</summary>
@@ -288,10 +288,10 @@ Is this a problem?
 
 Different team members use Claude different ways, leading to inconsistent outputs for the same task.
 
-**A)** Variation is good—shows flexibility  
+**A)** Let each member personalize outputs, then reconcile them only at the final stage\
 **B)** Standardize prompts and workflows across team  
-**C)** Each person should use Claude their own way  
-**D)** Consistency is impossible  
+**C)** Standardize the wording but allow team members to change input requirements\
+**D)** Compare outputs once, then leave the workflow unchanged
 
 <details>
 <summary>Show Answer</summary>
@@ -310,10 +310,10 @@ Different team members use Claude different ways, leading to inconsistent output
 
 Your workflow processes low-risk, non-consequential customer feedback. Review shows a low error rate, but checking every item takes 2 hours/day.
 
-**A)** This is necessary  
+**A)** Keep full review indefinitely because low current error rates prove the process is safe\
 **B)** Consider risk-based random sampling, with a plan to increase review if errors rise\
-**C)** Don't review at all  
-**D)** Use a different AI  
+**C)** Stop review because the task is currently classified as low risk\
+**D)** Review only the items that Claude flags as uncertain
 
 <details>
 <summary>Show Answer</summary>
@@ -332,10 +332,10 @@ Your workflow processes low-risk, non-consequential customer feedback. Review sh
 
 Your team needs Claude to reference approved customer-support documents stored in a supported connected source. What should the associate do?
 
-**A)** Assume every internal source is accessible without permission\
+**A)** Ask a source owner to enable access first, then confirm the connector respects individual permissions\
 **B)** Check whether an approved connector is available, review its access, and test with authorized content\
-**C)** Give everyone unrestricted access to customer data\
-**D)** Skip verifying information retrieved from the source
+**C)** Use an associate's existing access and assume it is appropriate for the whole team\
+**D)** Test the connector on real customer records before confirming approval
 
 <details>
 <summary>Show Answer</summary>
@@ -354,10 +354,10 @@ Your team needs Claude to reference approved customer-support documents stored i
 
 Your team tries using Claude but worries "won't it replace us?" What's the healthy approach?
 
-**A)** Claude will definitely replace humans  
+**A)** Automate routine responses first and decide later which decisions need human review\
 **B)** Humans and Claude work together—Claude handles routine tasks, humans handle judgment  
-**C)** Use Claude without telling the team  
-**D)** Don't use Claude  
+**C)** Keep humans involved only when a user complains about an output\
+**D)** Avoid the tool until every possible task can be automated safely
 
 <details>
 <summary>Show Answer</summary>
