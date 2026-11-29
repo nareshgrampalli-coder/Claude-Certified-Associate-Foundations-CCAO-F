@@ -1,4 +1,5 @@
 const examElement = document.getElementById('exam');
+const examIntro = document.getElementById('exam-intro');
 const storageWarning = document.getElementById('storage-warning');
 const storageKey = 'ccao-f-practice-exam-v2';
 const domainCounts = [21, 16, 15, 14, 12, 12, 10];
@@ -131,6 +132,7 @@ function button(text, handler, secondary = false) {
 }
 
 function render() {
+    examIntro.hidden = true;
     examElement.className = '';
     examElement.replaceChildren();
 
