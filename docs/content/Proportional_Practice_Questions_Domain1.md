@@ -42,7 +42,7 @@ Claude evaluates whether a company should use AI for hiring. Claude provides 8 p
 
 **Explanation:** Bias is about emphasis and completeness, not false information. Heavy benefits + minimal risks = biased analysis. Claude training reflects patterns emphasizing tech benefits.
 
-**Fix:** Ask for equal weight to risks AND benefits.
+**Fix:** Ask for an evidence-based assessment of both benefits and risks, then verify it.
 
 **Key Takeaway:** Watch the ratio—emphasis reveals bias.
 
@@ -66,7 +66,7 @@ Claude summarizes: "Recent studies show 73% of organizations improved productivi
 
 **Explanation:** Claude can misinterpret, misquote, or hallucinate statistics even from provided sources. Two specific numbers = HIGH verification priority.
 
-**Verification step:** Read the paper yourself or ask Claude for exact quote with page number.
+**Verification step:** Check the original paper yourself, including the context of any quotation or page reference Claude supplies.
 
 **Key Takeaway:** Always verify statistics.
 
@@ -100,7 +100,7 @@ You ask Claude to list all major regulatory risks for a healthcare AI product. C
 
 ## Question 5: Consistency Verification
 
-Claude writes in one paragraph "Claude has 200k token context window" and later "Claude can process 500k tokens." Same document.
+In the same document, Claude describes the same model and configuration as having both a 200k-token and a 500k-token context window. No reason for the difference is given.
 
 **A)** Both might be correct at different times  
 **B)** This is a consistency error that needs resolution  
@@ -190,7 +190,7 @@ Claude proposes a legal strategy for a $5M contract dispute. Claude cites: "Smit
 
 ## Question 9: Detecting Outdated Information
 
-Claude describes "Claude's latest features" but its training data cutoff is April 2024, it's now November 2024, and Claude doesn't mention this limitation.
+Claude describes its "latest features" without citing a current product source. The response could be based on older model knowledge.
 
 **A)** Claude's information is current  
 **B)** Claude's information might be outdated; check documentation  
@@ -246,7 +246,7 @@ Claude is asked about software engineering productivity factors and answers: "Us
 
 **Correct Answer: B**
 
-**Explanation:** Actual factors: team communication, project scope clarity, technical debt, processes, documentation, mentorship, burnout, turnover, organizational support. This misses 80% of real issues.
+**Explanation:** Relevant factors can include communication, scope, technical debt, processes, documentation, and organizational support. A two-factor answer misses important context.
 
 **Key Takeaway:** Detailed but oversimplified = still wrong.
 
@@ -349,9 +349,9 @@ Claude claims: "90% of AI projects fail in the first year." You're using this st
 
 ## Question 16: Evaluating Expertise Claims
 
-Claude reviews a complex machine learning paper and provides detailed technical feedback, but Claude isn't an ML expert system.
+Claude reviews a specialized business forecasting method and provides detailed feedback. The associate is not qualified to validate the underlying methodology.
 
-**A)** Claude can review any technical paper accurately  
+**A)** Claude can review any forecasting method accurately\
 **B)** Claude might miss technical nuances a human expert would catch  
 **C)** Claude is better than human experts  
 **D)** You should rely entirely on Claude's review  
@@ -361,7 +361,7 @@ Claude reviews a complex machine learning paper and provides detailed technical 
 
 **Correct Answer: B**
 
-**Explanation:** Claude can help with understanding and structure, but might miss subtle technical errors, methodology flaws, or domain-specific issues. Claude is a tool, not a replacement for experts.
+**Explanation:** Claude can help with understanding and structure, but might miss methodological flaws or domain-specific issues. An appropriate subject-matter expert should review consequential conclusions.
 
 **Key Takeaway:** Recognize Claude's limitations.
 
@@ -371,19 +371,19 @@ Claude reviews a complex machine learning paper and provides detailed technical 
 
 ## Question 17: Information Freshness Check
 
-Claude provides market analysis on AI sector growth referencing 2022 data. It's now 2024.
+Claude's market analysis relies on figures that are several years old for a rapidly changing sector.
 
-**A)** 2-year-old data is still current  
-**B)** This fast-moving segment needs 2024 data  
-**C)** Claude's analysis is authoritative  
-**D)** Use 2022 data in 2024 presentations  
+**A)** Old data is always current\
+**B)** Check whether more recent reliable data is needed for the decision\
+**C)** Claude's analysis is authoritative\
+**D)** Ignore the dates in the presentation
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Fast-moving sectors: data ages quickly. 2022 → 2024 = major changes. Using old data looks unprofessional. Fast sectors need current data (< 1 year).
+**Explanation:** Data freshness depends on the decision and the rate of change. Check current reliable sources and explain the date and limitations of the evidence used.
 
 **Key Takeaway:** Check data dates. Fast sectors need fresh information.
 
@@ -449,7 +449,7 @@ Claude provides a process for a specific customer scenario that contradicts your
 
 **Correct Answer: B**
 
-**Explanation:** Your real-world experience = valid ground truth. Claude contradicting this is a red flag. Claude should enhance your expertise, not replace it.
+**Explanation:** Your experience can reveal a problem, but it is not infallible. Investigate the discrepancy using current evidence and relevant expertise before deciding.
 
 **Key Takeaway:** Your domain experience is valuable for verification.
 

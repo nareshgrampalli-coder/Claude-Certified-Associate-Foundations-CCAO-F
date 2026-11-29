@@ -26,34 +26,34 @@ Claude is generating mediocre customer service responses. What do you check firs
 
 ---
 
-## Question 2: High API Costs
+## Question 2: Inefficient Repeated Work
 
-Your Claude API bill is unexpectedly high. How do you troubleshoot?
+Your team repeats the same background and style requirements in every conversation for a recurring task. What should you investigate?
 
-**A)** Just pay the bill  
-**B)** Analyze: which prompts cost most, which endpoints are expensive, can you use cheaper models/batch API  
-**C)** Costs are fixed  
-**D)** Stop using Claude  
+**A)** Add more unrelated background to every request\
+**B)** Consider a Project with focused instructions and approved reference material\
+**C)** Stop reviewing outputs\
+**D)** Assume repeating context has no effect on workflow time
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** High costs come from: using expensive models for simple tasks, long prompts, inefficient API usage. Use monitoring to identify problems. Optimize model choice and prompt length.
+**Explanation:** A Project can make recurring instructions and reference material available across conversations. Check that the configuration improves consistency and saves time.
 
-**Key Takeaway:** Monitor and optimize to reduce costs.
+**Key Takeaway:** Reuse appropriate context for recurring work.
 
 </details>
 
 ---
 
-## Question 3: Hallucination in Production
+## Question 3: Incorrect Customer-Facing Output
 
-Your Claude implementation is generating false information that reached customers. How do you fix this?
+An associate notices that an AI-assisted customer update contains an incorrect product claim. What should the team do?
 
 **A)** It's unavoidable  
-**B)** Add human review before customer-facing deployment, source verification steps, monitoring for quality issues  
+**B)** Correct the claim, verify against approved sources, and improve the review step\
 **C)** Don't use Claude  
 **D)** This is acceptable  
 
@@ -62,7 +62,7 @@ Your Claude implementation is generating false information that reached customer
 
 **Correct Answer: B**
 
-**Explanation:** Prevent hallucinations through: source-grounded prompts, human verification for high-stakes outputs, automated quality checks, monitoring for user complaints.
+**Explanation:** Correct the affected content and follow the organization's incident process if it was already sent. Use approved sources and an appropriate review step to reduce recurrence.
 
 **Key Takeaway:** Controls reduce hallucination risk but do not eliminate it.
 
@@ -70,23 +70,23 @@ Your Claude implementation is generating false information that reached customer
 
 ---
 
-## Question 4: Slow API Response
+## Question 4: Slow Drafting Workflow
 
-Claude API requests are taking 30 seconds, timing out your user requests. What could be wrong?
+An associate's drafting workflow is slower than expected. The task is simple, but every request includes long, unrelated background. What should they try first?
 
-**A)** Claude is always slow  
-**B)** Check: prompt length (longer = slower), model choice (Opus slower than Sonnet), network, rate limiting  
-**C)** This is normal  
-**D)** Change tools  
+**A)** Add more unrelated background\
+**B)** Remove irrelevant context and compare suitable models while checking output quality\
+**C)** Skip the quality check to save time\
+**D)** Assume the delay proves the content is accurate
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Longer prompts slow responses. Using Opus for simple tasks is wasteful. Use Sonnet for routine work. Network issues matter. Rate limiting can cause backlog.
+**Explanation:** Excess context can make a workflow inefficient. Test a focused prompt and a suitable available model, and compare the results against the task's quality requirements.
 
-**Key Takeaway:** Optimize prompt length and model choice for speed.
+**Key Takeaway:** Improve efficiency without abandoning quality checks.
 
 </details>
 
@@ -114,23 +114,23 @@ Claude sometimes gives answer A, sometimes B, for the same question. Why?
 
 ---
 
-## Question 6: API Integration Problems
+## Question 6: Missing Project Knowledge
 
-You're calling Claude API but getting 401 errors. What's most likely?
+A Project response ignores a policy document the associate expected Claude to use. What should they check first?
 
-**A)** Claude is down  
-**B)** API key issues: expired, wrong key, not in environment variables  
-**C)** This is normal  
-**D)** Use Claude.ai instead  
+**A)** Assume the policy is reflected in the answer\
+**B)** Check that the correct document is available in the Project and request support from it\
+**C)** Publish the answer without verification\
+**D)** Add an unrelated document to the Project
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** 401 = authentication error. Check: API key is correct, not expired, properly configured in environment variables, has necessary permissions.
+**Explanation:** Confirm that the correct, current source is available and that the request identifies what to use. Then compare the response against the policy.
 
-**Key Takeaway:** 401 errors = verify API key configuration.
+**Key Takeaway:** Troubleshoot missing context before trusting the output.
 
 </details>
 
@@ -138,19 +138,19 @@ You're calling Claude API but getting 401 errors. What's most likely?
 
 ## Question 7: Context Window Exceeded
 
-Your prompt + user input exceeds Claude's context window. What happens?
+An associate's long conversation no longer includes all the information needed for a new task. What is a practical next step?
 
-**A)** Claude processes it anyway  
-**B)** Request fails or gets truncated  
-**C)** No problem  
-**D)** Auto-extends the context  
+**A)** Assume the whole conversation is always available\
+**B)** Start a focused conversation with a checked summary and relevant source material\
+**C)** Remove the task instructions\
+**D)** Publish the next response without checking its context
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Exceeding context window causes failure or truncation. Solution: split large documents, use sampling, prioritize most important content, consider batch processing.
+**Explanation:** Context limits and conversation history can affect what is available. Carry forward verified essentials and provide the relevant source material again.
 
 **Key Takeaway:** Monitor and manage context usage.
 
@@ -182,10 +182,10 @@ Users say Claude outputs are unhelpful but other users are satisfied. What's hap
 
 ## Question 9: Prompt Engineering for Better Accuracy
 
-Your Claude implementation works but misses important details 15% of the time. How do you improve?
+An associate's recurring summary misses important details in several reviewed examples. How do they improve the workflow?
 
 **A)** Accept 15% error rate  
-**B)** Iterate: add examples, clarify requirements, ask Claude to show reasoning, verify outputs  
+**B)** Clarify requirements, add examples, request source references, and verify outputs\
 **C)** Replace Claude  
 **D)** This is unfixable  
 
@@ -194,7 +194,7 @@ Your Claude implementation works but misses important details 15% of the time. H
 
 **Correct Answer: B**
 
-**Explanation:** Iterative improvement: test changes on representative sample, measure accuracy improvement. Try: better instructions, more examples, chain-of-thought reasoning.
+**Explanation:** Test clearer instructions and examples on representative material and compare the summaries with their sources. Ask for supporting references where useful, but verify them independently.
 
 **Key Takeaway:** Iterative prompt improvement reduces errors.
 
@@ -202,23 +202,23 @@ Your Claude implementation works but misses important details 15% of the time. H
 
 ---
 
-## Question 10: Scaling Successfully
+## Question 10: Improving a Team Workflow
 
-You have a small Claude implementation (100 requests/day). How do you scale to 100,000/day while maintaining quality?
+A team has piloted a Claude-assisted meeting-summary workflow. Before recommending broader adoption, what should the associate do?
 
-**A)** Just scale the API calls  
-**B)** Plan scaling: monitoring setup, error handling, rate limit strategy, QA sampling, cost optimization  
-**C)** This is impossible  
-**D)** Use a different approach  
+**A)** Announce a time-saving benefit without measuring it\
+**B)** Compare quality and time saved, collect feedback, and define review and escalation steps\
+**C)** Remove human review regardless of the stakes\
+**D)** Assume a successful pilot eliminates all future risks
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Successful scaling requires: robust error handling at scale, monitoring dashboards, strategic QA sampling (can't review 100k/day manually), cost management, gradual rollout to catch issues.
+**Explanation:** Evaluate the pilot against its goals, identify recurring problems, and define appropriate ownership and review before expanding the workflow.
 
-**Key Takeaway:** Scaling requires operational readiness, not just API capacity.
+**Key Takeaway:** Use evidence and feedback to improve a workflow before wider adoption.
 
 </details>
 

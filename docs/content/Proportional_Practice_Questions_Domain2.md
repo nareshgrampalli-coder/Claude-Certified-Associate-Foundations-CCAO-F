@@ -80,21 +80,21 @@ What's the problem?
 
 ## Question 4: Detecting Workflow Optimization Opportunities
 
-Your current workflow: Send document to Claude → Claude provides response → Manually format response → Email to team (each cycle takes 20 min).
+Your current workflow: Send document to Claude → Claude provides response → Manually reformat response → Email to team. The repeated formatting takes most of the time.
 
 Where's the optimization?
 
-**A)** Increase Claude's processing speed  
-**B)** Automate formatting step  
-**C)** Use Claude Chat instead  
-**D)** No optimization possible  
+**A)** Add unrelated background to the request\
+**B)** Ask Claude for the required structure and review the formatted result\
+**C)** Remove the team's formatting requirements\
+**D)** Skip reviewing the content
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Manual formatting is the bottleneck you can automate. Script formatting + email distribution reduces 20-min cycle to 5 minutes.
+**Explanation:** Specify the desired format in the prompt to reduce repeated manual formatting. Check whether the result meets the team's requirements and actually saves time.
 
 **Key Takeaway:** Identify manual steps in workflows—these are optimization opportunities.
 
@@ -194,25 +194,23 @@ You write for Claude: "Categorize this customer feedback as positive or negative
 
 ---
 
-## Question 9: Workflow Scaling Considerations
+## Question 9: Preparing Users for a New Workflow
 
-Your Claude workflow works perfectly for 10 requests/day. You want to scale to 10,000 requests/day using an API.
+Several teams will start using a Claude-assisted document-review workflow. Some users are unsure when to review an output or ask for help. What should the associate do?
 
-What needs to change?
-
-**A)** Nothing changes  
-**B)** Error handling, monitoring, rate limits, and human review sampling  
-**C)** Just increase API calls  
-**D)** This scaling isn't possible  
+**A)** Assume every user already understands the process\
+**B)** Provide guidance and examples that explain review responsibilities and escalation paths\
+**C)** Tell users to accept every output automatically\
+**D)** Remove the workflow owner to avoid confusion
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** At 10,000/day scale, need: robust error handling, real-time monitoring, rate limit management, automated alerts for anomalies, strategic sampling of outputs for quality checks.
+**Explanation:** Clear instructions, examples, ownership, and escalation paths help users understand their responsibilities when adopting a new workflow.
 
-**Key Takeaway:** Scaling requires operational readiness, not just technical capacity.
+**Key Takeaway:** Support adoption with clear user guidance and responsibilities.
 
 </details>
 
@@ -264,7 +262,7 @@ You implement a workflow but don't track metrics. After 3 months, you don't know
 
 ## Question 12: Workflow Context Window Limits
 
-Your workflow processes documents. Some documents are 50 pages. Claude's context window is 200k tokens. 
+Your workflow processes documents, some of which are 50 pages long. The chosen model has a known context limit.
 
 Is this a problem?
 
@@ -330,23 +328,23 @@ Your workflow processes low-risk, non-consequential customer feedback. Review sh
 
 ---
 
-## Question 15: Workflow Tool Integration
+## Question 15: Workflow Connector Selection
 
-You need Claude to look up customer data from your internal database automatically.
+Your team needs Claude to reference approved customer-support documents stored in a supported connected source. What should the associate do?
 
-**A)** Claude can access databases directly  
-**B)** Use API integrations to fetch data, pass context to Claude  
-**C)** This isn't possible  
-**D)** Manual copy-paste only  
+**A)** Assume every internal source is accessible without permission\
+**B)** Check whether an approved connector is available, review its access, and test with authorized content\
+**C)** Give everyone unrestricted access to customer data\
+**D)** Skip verifying information retrieved from the source
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** An integration can fetch authorized customer data and provide only the necessary context to Claude. Supported connectors or tools can also provide access when configured and permitted.
+**Explanation:** Supported connectors can make authorized sources available. Check organizational policy and permissions, then verify important information against the source.
 
-**Key Takeaway:** Integrate Claude via APIs and context passing.
+**Key Takeaway:** Use approved connectors with appropriate access and review.
 
 </details>
 

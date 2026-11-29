@@ -2,23 +2,23 @@
 
 **Practice: 12 questions**
 
-## Question 1: Custom Instructions vs System Prompts
+## Question 1: Project Instructions vs Knowledge
 
-What's the difference between Claude.ai Custom Instructions and system prompts?
+A team wants consistent response formatting and access to a reference handbook across conversations in one Project. Where should each item go?
 
-**A)** They're the same thing  
-**B)** Custom instructions set reusable preferences; an API system prompt guides an application's requests\
-**C)** System prompts only  
-**D)** Neither matters  
+**A)** Put both in an unrelated conversation and expect every Project to use them\
+**B)** Put formatting guidance in project instructions and the handbook in project knowledge\
+**C)** Put the handbook only in the Project title\
+**D)** Omit both and expect Claude to know the team's requirements
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Custom instructions can provide reusable preferences in Claude.ai, while an API system prompt sets application-level guidance. Availability and scope depend on product settings.
+**Explanation:** Instructions guide how Claude should respond; project knowledge supplies reference material. Test whether the configuration produces useful, grounded responses.
 
-**Key Takeaway:** Use Custom Instructions for persistent preferences.
+**Key Takeaway:** Separate behavioral instructions from reference material.
 
 </details>
 
@@ -48,7 +48,7 @@ You have a set of product documentation PDFs within your plan's project limits. 
 
 ## Question 3: Managing Large Context Files
 
-You have a 200-page operations manual. What's the best way to give Claude access?
+Your team has a long operations manual within the Project's supported limits and needs to consult it across conversations. What is a suitable approach?
 
 **A)** Paste it all into the chat  
 **B)** Upload to Project knowledge base, ask Claude to reference specific sections  
@@ -60,7 +60,7 @@ You have a 200-page operations manual. What's the best way to give Claude access
 
 **Correct Answer: B**
 
-**Explanation:** Projects can handle large files. Claude can search within them and reference relevant sections. More efficient than pasting everything.
+**Explanation:** Project knowledge can provide reusable reference material, subject to feature and size limits. Ask for the relevant sections and verify important claims against the manual.
 
 **Key Takeaway:** Use Projects for large knowledge base management.
 
@@ -70,10 +70,10 @@ You have a 200-page operations manual. What's the best way to give Claude access
 
 ## Question 4: Configuring Claude for Specific Roles
 
-You want Claude to act as a code reviewer for your engineering team. How do you set this up?
+Your communications team wants Claude to draft consistent event announcements. How do you configure the Project?
 
-**A)** Ask every conversation "can you review code?"  
-**B)** Set up project instructions with code review guidelines in Claude Projects\
+**A)** Expect Claude to infer the team's style without guidance\
+**B)** Add project instructions describing the audience, tone, and required format\
 **C)** This isn't possible  
 **D)** Use a different tool  
 
@@ -82,7 +82,7 @@ You want Claude to act as a code reviewer for your engineering team. How do you 
 
 **Correct Answer: B**
 
-**Explanation:** Set up a Project with instructions defining the code reviewer role, knowledge containing coding standards, and examples of good reviews.
+**Explanation:** Focused project instructions and approved examples in project knowledge guide recurring work. Review each announcement before publication.
 
 **Key Takeaway:** Projects enable role-specific configurations.
 
@@ -92,7 +92,7 @@ You want Claude to act as a code reviewer for your engineering team. How do you 
 
 ## Question 5: Updating Knowledge Bases
 
-You update your product documentation. How do you keep Claude's knowledge base current?
+You update a product document that was uploaded as a static file to a Project. How do you keep the project knowledge current?
 
 **A)** Claude updates automatically  
 **B)** You need to manually update files in the Project  
@@ -104,7 +104,7 @@ You update your product documentation. How do you keep Claude's knowledge base c
 
 **Correct Answer: B**
 
-**Explanation:** Upload new versions to replace old files in the Project. Claude then uses updated docs. Manual process but ensures accuracy.
+**Explanation:** Replace or update the uploaded file and remove conflicting versions. Verify that responses use the current document; a correct upload does not guarantee a correct answer.
 
 **Key Takeaway:** Maintain knowledge bases actively.
 
@@ -114,7 +114,7 @@ You update your product documentation. How do you keep Claude's knowledge base c
 
 ## Question 6: Collaboration Settings in Projects
 
-Your team has 5 people. You need them all to access the same Project. How?
+Your team has five people, and your plan supports project sharing. You need authorized colleagues to use the same Project. How?
 
 **A)** Each person gets their own Project copy  
 **B)** Use Project sharing features to give team access  
@@ -126,7 +126,7 @@ Your team has 5 people. You need them all to access the same Project. How?
 
 **Correct Answer: B**
 
-**Explanation:** Projects have sharing/collaboration features. Create one Project, share with team, everyone accesses same knowledge base and configurations.
+**Explanation:** Use supported project sharing and check permissions for the knowledge, instructions, and individual conversations.
 
 **Key Takeaway:** Projects enable team collaboration.
 
@@ -134,45 +134,45 @@ Your team has 5 people. You need them all to access the same Project. How?
 
 ---
 
-## Question 7: API Configuration for Production
+## Question 7: Connector Permissions
 
-You're deploying Claude via API. What do you need to configure?
+An associate wants to connect a work document source to Claude for an approved task. What should they check first?
 
-**A)** Just call the API  
-**B)** API key management, rate limits, error handling, logging, authentication for your users  
-**C)** Configuration isn't needed  
-**D)** Use defaults  
+**A)** Connect every available source without reviewing access\
+**B)** Check organizational policy, connector permissions, and the data needed for the task\
+**C)** Share a colleague's credentials to save time\
+**D)** Assume connecting a source makes its contents public
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Production deployment needs: secure API key storage (environment variables), rate limit handling, error recovery, usage monitoring, user authentication.
+**Explanation:** Confirm that the connector is permitted and grant only appropriate access. Escalate unclear permissions or sensitive-data questions to the responsible team.
 
-**Key Takeaway:** Production requires careful configuration.
+**Key Takeaway:** Review connector access and policy before use.
 
 </details>
 
 ---
 
-## Question 8: Caching for Repeated Context
+## Question 8: Conflicting Project Instructions
 
-You make 100 API calls/day, each including the same 50kb knowledge base. What's inefficient?
+Project instructions say to use a formal tone in one paragraph and an informal tone throughout in another. What should the Project owner do?
 
-**A)** This is fine  
-**B)** You're sending 50kb x 100 times. Use prompt caching to cache the knowledge base  
-**C)** Caching isn't possible  
-**D)** Create 100 Projects  
+**A)** Add more contradictory instructions\
+**B)** Resolve the conflict and test the revised instructions on representative tasks\
+**C)** Assume Claude will always choose the intended instruction\
+**D)** Remove the Project's reference documents without reviewing the instructions
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Prompt caching: cache the knowledge base context. Claude reuses it across calls, saving tokens and cost. Essential for high-volume, repeated-context applications.
+**Explanation:** Conflicting instructions make expected behavior unclear. Replace them with one consistent tone requirement and test it.
 
-**Key Takeaway:** Use caching for high-volume repeated context.
+**Key Takeaway:** Keep project instructions consistent and testable.
 
 </details>
 
@@ -200,21 +200,21 @@ You want to give Claude access to customer names but NOT credit card numbers. Ho
 
 ---
 
-## Question 10: Version Control for Prompts
+## Question 10: Tracking Instruction Changes
 
-You have multiple versions of a customer service prompt. How do you manage this?
+Your team revises Project instructions for customer support. How can the owner make changes easier to review and reverse?
 
-**A)** Use text files  
-**B)** Version control in git + documentation of what changed  
-**C)** Don't track versions  
-**D)** One version only  
+**A)** Replace instructions without recording the previous version\
+**B)** Keep approved versions and a short record of changes in the team's chosen system\
+**C)** Let each team member make undocumented changes\
+**D)** Assume every revision improves quality
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Treat prompts like code: version control, track changes, document improvements. Allows rollback if new version performs worse.
+**Explanation:** Recording the previous instructions, the change, and its purpose makes review and rollback possible if results deteriorate.
 
 **Key Takeaway:** Version prompts systematically.
 
@@ -224,7 +224,7 @@ You have multiple versions of a customer service prompt. How do you manage this?
 
 ## Question 11: Testing Configuration Changes
 
-You update Claude's system prompt to be more concise. How do you verify it still works?
+You update a Project's instructions to make responses more concise. How do you verify they still work?
 
 **A)** Deploy immediately  
 **B)** Test new prompt on representative samples before deploying  
@@ -244,23 +244,23 @@ You update Claude's system prompt to be more concise. How do you verify it still
 
 ---
 
-## Question 12: Monitoring Claude in Production
+## Question 12: Reviewing Connector Freshness
 
-You deployed Claude to your app. What metrics should you monitor?
+Your Project uses an approved connector to reference team documents. A document has changed, but Claude's answer appears to use an old version. What should you do?
 
-**A)** No monitoring needed  
-**B)** API latency, error rates, cost/request, output quality, user satisfaction  
-**C)** Monitoring is optional  
-**D)** Only errors matter  
+**A)** Publish the answer because the connector must always be current\
+**B)** Check the source, connector access, and update behavior; verify the answer against the current document\
+**C)** Assume Claude has changed the source document\
+**D)** Ignore the discrepancy if the response is fluent
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Monitor: response time, failure rate, cost trending, quality metrics (via sampling), user satisfaction. Use data to identify problems and optimization opportunities.
+**Explanation:** Connected sources and uploaded files can have different update behavior. Confirm access and current source content, and resolve discrepancies before relying on the output.
 
-**Key Takeaway:** Comprehensive monitoring ensures production reliability.
+**Key Takeaway:** Verify source freshness rather than assuming it.
 
 </details>
 

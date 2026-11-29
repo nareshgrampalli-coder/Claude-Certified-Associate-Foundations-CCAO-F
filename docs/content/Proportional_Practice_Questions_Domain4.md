@@ -102,7 +102,7 @@ You ask Claude for a marketing strategy, get a first draft, then ask: "Better?" 
 What happens?
 
 **A)** Claude will improve it automatically  
-**B)** Claude can't improve without specific feedback  
+**B)** Specific feedback is more likely to guide a useful revision\
 **C)** This is an effective refinement process  
 **D)** Iteration is unnecessary  
 
@@ -145,7 +145,7 @@ You ask Claude to "write email content" with no constraints. Claude produces 200
 
 You need Claude to generate 10 different product taglines. What approach works?
 
-**A)** Ask once, Claude will generate 10 different ones  
+**A)** Ask for just one tagline and assume it covers every approach\
 **B)** Ask for ten options with distinct approaches, such as benefit-led and emotional\
 **C)** Ask repeatedly without specifying what should differ\
 **D)** Claude can't do this  
@@ -275,23 +275,23 @@ You write a prompt to auto-generate customer emails, test it once, then deploy t
 
 ---
 
-## Question 13: System Prompts vs User Prompts
+## Question 13: Persistent Instructions vs Task Requests
 
-What's the difference between a system prompt and user prompt, and when do you use each?
+A team repeatedly drafts meeting summaries with the same style, but each meeting has different notes. How should they provide the instructions?
 
-**A)** They're the same thing  
-**B)** System: sets AI personality/role (long-term). User: specific task for this conversation  
-**C)** System prompts aren't important  
-**D)** Only use user prompts  
+**A)** Expect Claude to infer both the style and the meeting notes\
+**B)** Put reusable style guidance in project instructions and provide each meeting's notes with the task\
+**C)** Put unrelated meeting notes in the Project title\
+**D)** Omit the notes and trust Claude to invent them
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** System prompt sets the character and guidelines (e.g., "You're a customer service rep trained in X"). User prompt is the specific task (e.g., "Help this customer with this issue").
+**Explanation:** Reusable instructions guide the recurring format, while the task request supplies the current meeting's content. Review each summary against the notes.
 
-**Key Takeaway:** Use system prompts for consistency, user prompts for specificity.
+**Key Takeaway:** Separate recurring guidance from task-specific context.
 
 </details>
 
@@ -311,7 +311,7 @@ You have two versions of a prompt. How do you know which works better?
 
 **Correct Answer: B**
 
-**Explanation:** Define what "better" means for your context. Test both versions on 100+ examples. Compare: accuracy scores, speed, cost, human reviewer satisfaction. Data wins.
+**Explanation:** Define what "better" means for your context. Test both versions on a representative set of examples and compare relevant criteria such as accuracy, speed, cost, and reviewer satisfaction.
 
 **Key Takeaway:** Measure prompt performance to optimize.
 

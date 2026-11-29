@@ -9,9 +9,20 @@ Welcome! This folder contains comprehensive study materials to help you prepare 
 This GitHub Pages site provides an interactive, beautifully formatted view of all study materials with easy navigation.
 
 The site's domain numbers are sorted by weight and do not match the ordering in
-Anthropic's exam guide. These are independent practice materials; consult the
-[official certification page and exam guide](https://anthropic-partners.skilljar.com/page/partner-certifications)
-for the current blueprint and exam details.
+Anthropic's exam guide. The 100 practice questions were reviewed against the
+Associate Foundations v1.0 blueprint. They are original, independent questions,
+not official or endorsed by Anthropic, and are not a guarantee of exam content.
+The blueprint may change; consult the [official certification page and exam guide](https://anthropic-partners.skilljar.com/page/partner-certifications)
+for the latest information.
+
+### 100-question practice exam
+
+[Take the practice exam](./docs/pages/exam.html) to answer all 100 questions in
+random order, with shuffled answer choices. Submit each answer to see the correct answer and explanation;
+your score appears after the final question. You can pause or close the page
+and resume in the same browser and device. Progress is stored locally, so it
+may be lost if browser storage is cleared or unavailable. The practice score is
+not an official certification score, and the exam is untimed.
 
 ---
 
@@ -90,9 +101,9 @@ for the current blueprint and exam details.
 |--------|---------|
 | **Exam Name** | Claude Certified Associate – Foundations (CCAO-F) |
 | **Format** | Multiple-choice and multiple-response questions |
-| **Number of Questions** | 60-70 (depending on version) |
+| **Number of Questions** | 60 in the v1.0 exam guide |
 | **Time Limit** | 120 minutes (2 hours) |
-| **Passing Score** | 720 out of 1000 |
+| **Passing Score** | 720 scaled score in the v1.0 exam guide |
 | **Target Audience** | Consultants, sellers, delivery leads, PMs using Claude |
 | **Proctored** | Yes, online proctored |
 
@@ -152,7 +163,7 @@ for the current blueprint and exam details.
    - Focus on decision-making, not memorization
 
 2. Take **1-2 full-length practice exams** (untimed first, then timed)
-   - Minimum 60-70 questions
+   - Use a practice set appropriate to your goals
    - 120 minutes time limit
    - Track your score
 
@@ -164,7 +175,7 @@ for the current blueprint and exam details.
 #### **Week 4: Final Preparation (2-3 hours)**
 1. Take **2-3 more full-length practice exams** under timed conditions
    - Track improvement
-   - Should consistently score 720+ or close
+   - Use your results to identify weak areas; independent practice scores do not predict the official scaled score
 
 2. Light review of [Quick_Reference_Cheat_Sheet.md](./docs/content/Quick_Reference_Cheat_Sheet.md)
    - Quick refresher on key concepts
@@ -190,12 +201,12 @@ for the current blueprint and exam details.
 - ✓ Identifying: hallucinations, bias, inconsistencies, format issues
 - ✓ When human review is required (legal, financial, medical, compliance)
 
-**Domain 4 Core Principle**:
+**Domain 3 Core Principle**:
 - ✓ Humans keep final authority on important decisions
 - ✓ Claude's role: generate, analyze, support
 - ✓ Human's role: judge, decide, take responsibility
 
-**Domain 2 Core Principle**:
+**Domain 4 Core Principle**:
 - ✓ Prompt structure: task + context + audience + format + constraints
 - ✓ Show examples rather than describe
 - ✓ Provide specific feedback for iteration
@@ -203,14 +214,12 @@ for the current blueprint and exam details.
 ### **Know These Comparisons**
 
 **Claude Products**:
-- Chat (stateless, general purpose)
-- Projects (stateful, persistent, team)
+- Chat (conversational, general purpose)
+- Projects (reusable instructions and knowledge; sharing depends on the plan)
 - Artifacts (formatted outputs)
 
 **Claude Models**:
-- Opus (most capable, slowest, most expensive)
-- Sonnet (balanced—best for most tasks)
-- Haiku (fastest, cheapest)
+- Compare the current available models for task quality, speed, and cost.
 
 **Data Sensitivity**:
 - Low: Ideas, brainstorms, drafts
@@ -239,7 +248,7 @@ for the current blueprint and exam details.
 - [ ] Can explain all 7 domains in plain English
 
 ### **Week Before Exam**
-- [ ] Score 720+ on practice exams (or very close)
+- [ ] Review weak areas identified by practice results
 - [ ] Know exam logistics (time, location, proctoring rules)
 - [ ] Have ID and login credentials ready
 - [ ] Light review only (no cramming)
@@ -268,13 +277,13 @@ A: This is normal! Practice exams show you what to study. Review every incorrect
 A: No. This exam tests judgment and decision-making, not memorization. Understand principles and patterns. Practice applying them to scenarios.
 
 ### **Q: What's the passing score?**
-A: 720 out of 1000. That's roughly 70-75% correct. Aim for 75-80%+ on practice exams to ensure you pass.
+A: The v1.0 guide specifies a scaled passing score of 720. A percentage on this independent practice exam cannot be converted to an official scaled score or guarantee a pass.
 
 ### **Q: Can I retake the exam if I fail?**
 A: Yes, typically you can retake after a waiting period. But prepare well—first attempt success is better!
 
 ### **Q: How current are these materials?**
-A: Updated November 2026 for CCAO-F v1.1. The 7 domains and core principles are stable; always check for updates closer to your exam date.
+A: The 100-question bank was reviewed against the Associate Foundations v1.0 guide. Check Anthropic's official page for updates before your exam.
 
 ### **Q: Are these materials official Anthropic study materials?**
 A: No, these are independent study materials created to help you prepare. They're based on the official CCAO-F exam guide and best practices. Use them alongside official materials.
@@ -297,7 +306,7 @@ A: No, these are independent study materials created to help you prepare. They'r
 ### **Practice Exams**
 - Free diagnostic exam (available from most exam platforms)
 - Multiple full-length practice exams (at least 3-4)
-- Minimum 60-70 questions each
+- Use current official exam details to choose an appropriate practice length
 - Timed to 120 minutes
 
 ---
@@ -355,22 +364,22 @@ Think like a **consultant making responsible recommendations**, not a technician
 - Practice identifying hallucinations in news/marketing claims
 - Read fact-checking articles to understand verification techniques
 
-**Prompting (Domain 2)**:
+**Prompting (Domain 4)**:
 - Experiment with Claude daily
 - Try prompts with and without context
 - Compare results to understand impact
 
-**Products & Models (Domain 3)**:
+**Products & Models (Domain 5)**:
 - Try Claude.ai, Projects feature, Research
 - Experiment with different models
 - Compare speed/quality/cost
 
-**Workflow Design (Domain 4)**:
+**Workflow Design (Domain 2)**:
 - Think about your own work
 - Where does Claude help? Where do you decide?
 - Design workflows for real problems you face
 
-**Governance (Domain 6)**:
+**Governance (Domain 3)**:
 - Research your company's AI policies
 - Understand data classification
 - Think about compliance/ethics in your industry

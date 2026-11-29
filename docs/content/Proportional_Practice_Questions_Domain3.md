@@ -169,7 +169,7 @@ Claude categorizes job applicants as "likely to succeed" vs "unlikely." When ana
 Claude processes customer support conversations. These conversations contain personal information. How long should you keep them?
 
 **A)** Forever—more data is better  
-**B)** Only as long as needed for business purpose, then delete  
+**B)** Follow applicable retention policy and legal obligations, then delete when permitted\
 **C)** Doesn't matter  
 **D)** Keep indefinitely for legal protection  
 
@@ -178,7 +178,7 @@ Claude processes customer support conversations. These conversations contain per
 
 **Correct Answer: B**
 
-**Explanation:** Data minimization principle: keep only what's needed, for as long as needed. Applies to: GDPR, CCPA, and responsible AI. Excess data = excess risk.
+**Explanation:** Follow the organization's approved retention schedule and applicable legal obligations, including any preservation requirements. Avoid keeping personal information longer than permitted or necessary.
 
 **Key Takeaway:** Retention ≠ indefinite. Practice data minimization.
 
@@ -200,7 +200,7 @@ Your company wants to use Claude to counsel teenagers on mental health issues vi
 
 **Correct Answer: B**
 
-**Explanation:** Mental health + minors = highest protection. Claude CAN'T provide therapy. If you deploy this: clearly state AI limitations, require licensed professional access, have crisis protocols, ensure parental consent.
+**Explanation:** Mental health support for minors is high-stakes. Do not rely on Claude as a substitute for professional care; escalate the proposed use for qualified clinical, legal, and policy review before considering deployment.
 
 **Key Takeaway:** Vulnerable populations need extra governance.
 
@@ -254,23 +254,23 @@ Your team proposes using Claude for a new customer-facing workflow. Your organiz
 
 ---
 
-## Question 12: Security in Claude Deployments
+## Question 12: Access to a Shared Project
 
-You deploy Claude via API but don't secure the API key (it's in public GitHub). Anyone can now use your API key/account.
+An associate is preparing a shared Project containing internal documents. A colleague outside the project team asks for unrestricted access. What should the associate do?
 
-**A)** No problem  
-**B)** This is a security breach—rotate keys immediately  
-**C)** It's fine in public  
-**D)** Keys don't matter  
+**A)** Share it with anyone who asks\
+**B)** Check the colleague's need and organizational policy before granting appropriate access\
+**C)** Publish all documents publicly\
+**D)** Share an account password instead of managing access
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Exposed API keys = anyone can call your API (security breach, financial risk). Governance: rotate keys immediately, use environment variables, never commit secrets to source control.
+**Explanation:** Access to internal content should follow policy and the recipient's legitimate need. Use supported sharing controls rather than account sharing.
 
-**Key Takeaway:** Security is part of governance. Protect API keys.
+**Key Takeaway:** Apply appropriate access controls to shared project knowledge.
 
 </details>
 
