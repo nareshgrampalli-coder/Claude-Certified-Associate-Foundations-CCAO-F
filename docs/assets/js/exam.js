@@ -2,6 +2,15 @@ const examElement = document.getElementById('exam');
 const storageWarning = document.getElementById('storage-warning');
 const storageKey = 'ccao-f-practice-exam-v2';
 const domainCounts = [21, 16, 15, 14, 12, 12, 10];
+const domainNames = [
+    'Output Evaluation & Validation',
+    'Workflow Integration',
+    'Governance & Risk',
+    'Prompting & Task Execution',
+    'Product & Model Selection',
+    'Configuration & Knowledge',
+    'Troubleshooting & Optimization'
+];
 const choices = ['A', 'B', 'C', 'D'];
 let questions = new Map();
 let fingerprint;
@@ -152,7 +161,7 @@ function renderQuestion() {
     const question = questions.get(state.order[state.index]);
     const submitted = state.answers[state.index] !== null;
     const progress = document.createElement('p');
-    progress.textContent = `Question ${state.index + 1} of 100 · Domain ${question.domain}`;
+    progress.textContent = `Question ${state.index + 1} of 100`;
     const heading = document.createElement('h2');
     heading.textContent = question.title;
     const prompt = document.createElement('div');
@@ -206,6 +215,9 @@ function renderQuestion() {
     if (submitted) {
         const feedback = document.createElement('section');
         feedback.className = 'feedback';
+        const topic = document.createElement('p');
+        topic.className = 'question-topic';
+        topic.textContent = `Domain ${question.domain}: ${domainNames[question.domain - 1]} · Topic: ${question.title}`;
         const result = document.createElement('h3');
         result.textContent = state.answers[state.index] === question.answer ? 'Correct' : 'Incorrect';
         const explanation = document.createElement('div');
@@ -213,7 +225,7 @@ function renderQuestion() {
         explanation.innerHTML = marked.parse(question.explanation.replace(
             `**Correct Answer: ${question.answer}**`, `**Correct Answer: ${displayedAnswer}**`
         ));
-        feedback.append(result, explanation);
+        feedback.append(topic, result, explanation);
         examElement.append(feedback, actions);
         actions.append(button(state.index === 99 ? 'Finish and see score' : 'Next question', () => {
             state.index++;
@@ -307,7 +319,9 @@ async function initializeExam() {
     } else {
         const message = document.createElement('p');
         message.textContent = 'Ready to begin? You can pause at any time.';
-        examElement.replaceChildren(message, button('Start exam', newExam));
+        const pattern = document.createElement('p');
+        pattern.textContent = 'This practice exam has 100 single-answer questions in random order. Answer one question at a time; each submission shows the correct answer and explanation. Your score appears after the final question.';
+        examElement.replaceChildren(pattern, message, button('Start exam', newExam));
     }
 }
 
