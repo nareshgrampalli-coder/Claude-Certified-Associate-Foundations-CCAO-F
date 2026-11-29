@@ -147,7 +147,7 @@ function render() {
             state.paused = false;
             saveProgress();
             render();
-        }), button('Start over', restartExam, true));
+        }), button('Reset exam', restartExam, true));
         examElement.append(heading, message, actions);
     } else {
         renderQuestion();
@@ -160,10 +160,8 @@ function render() {
 function renderQuestion() {
     const question = questions.get(state.order[state.index]);
     const submitted = state.answers[state.index] !== null;
-    const progress = document.createElement('p');
-    progress.textContent = `Question ${state.index + 1} of 100`;
     const heading = document.createElement('h2');
-    heading.textContent = question.title;
+    heading.textContent = `Question ${state.index + 1} of 100`;
     const prompt = document.createElement('div');
     prompt.innerHTML = marked.parse(question.prompt);
 
@@ -211,7 +209,7 @@ function renderQuestion() {
         render();
     });
 
-    examElement.append(progress, heading, prompt, form);
+    examElement.append(heading, prompt, form);
     if (submitted) {
         const feedback = document.createElement('section');
         feedback.className = 'feedback';
@@ -238,6 +236,7 @@ function renderQuestion() {
         saveProgress();
         render();
     }, true));
+    actions.append(button('Reset exam', restartExam, true));
 }
 
 function renderResults() {
@@ -274,7 +273,7 @@ function renderResults() {
     table.append(body);
     const actions = document.createElement('div');
     actions.className = 'actions';
-    actions.append(button('Start a new exam', restartExam));
+    actions.append(button('Reset exam', restartExam));
     examElement.append(heading, result, note, table, actions);
 }
 
