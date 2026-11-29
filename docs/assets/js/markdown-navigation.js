@@ -2,6 +2,8 @@ function linkRenderedMaterials(container) {
     const pages = {
         'README.md': 'overview.html',
         'exam.html': 'exam.html',
+        'QUICK_START.md': 'quick-start.html',
+        'GITHUB_PAGES_SETUP.md': '../GITHUB_PAGES_SETUP.md',
         'CCAO-F_Study_Guide.md': 'study-guide.html',
         'Practice_Questions_Domain_1.md': 'domain1-practice.html',
         'Practice_Questions_All_Domains.md': 'all-domains-practice.html',
