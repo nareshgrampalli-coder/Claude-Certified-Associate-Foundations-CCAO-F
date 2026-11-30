@@ -89,12 +89,10 @@ of work?
 **A)** Have Claude draft responses from approved information and route refund
 decisions to the responsible manager.
 
-**B)** Let Claude decide all refunds using past examples.
-
-**C)** Have a manager approve the prompt once, then send all drafts without
-review.
-
-**D)** Avoid defining handoffs so Claude can decide when to escalate.
+**B)** Let Claude approve refunds based on past cases and have managers audit decisions after they are sent.
+**C)** Have a manager approve the prompt once, then send later drafts without
+reviewing individual messages.
+**D)** Define a broad handoff rule but let Claude infer which refunds need manager approval from past examples.
 
 <details>
 <summary>Show Answer</summary>
@@ -109,14 +107,14 @@ while preserving human responsibility for refund decisions and their handoff.
 Claude produces a generic training summary that omits important actions.
 Which prompt revision is most appropriate?
 
-**A)** Ask Claude to make the answer more impressive without further context.
+**A)** Ask Claude to add detail and examples without supplying the omitted action information.
 
-**B)** Tell Claude to infer missing action owners from job titles.
+**B)** Ask Claude to infer likely owners from job titles and include them as assignments.
 
 **C)** Specify the audience, provide the source notes, and request decisions,
 action owners, and unresolved items in a defined format.
 
-**D)** Ask for a longer summary and assume length will ensure completeness.
+**D)** Request a longer summary but leave the required decisions and actions unspecified.
 
 <details>
 <summary>Show Answer</summary>
@@ -131,14 +129,14 @@ expected output. Missing information should be flagged rather than invented.
 Claude produces a polished report with citations and a claim that could
 influence a purchasing decision. What is the best next step?
 
-**A)** Accept the claim because the report includes citations.
+**A)** Check that each citation exists, then accept the claim without confirming what it supports.
 
 **B)** Verify the cited material supports the claim and review its relevance
 and limitations before use.
 
-**C)** Ask Claude whether it is confident, then accept the answer.
+**C)** Ask Claude to explain its confidence and use that explanation as the main validation.
 
-**D)** Keep the claim if it agrees with the team's existing preference.
+**D)** Retain the claim if it supports the team's preferred purchasing option.
 
 <details>
 <summary>Show Answer</summary>
@@ -154,11 +152,11 @@ A colleague wants to paste customer records into an AI tool to draft a
 newsletter. The records contain personal details not needed for the task.
 What is the most responsible next step?
 
-**A)** Paste everything and ask Claude not to repeat personal details.
+**A)** Paste the records and instruct Claude to omit personal details from its response.
 
-**B)** Use a personal account because it is convenient.
+**B)** Use a personal account and remove records from the chat after drafting.
 
-**C)** Let Claude decide whether the information is sensitive.
+**C)** Ask Claude to identify sensitive fields after providing the complete records.
 
 **D)** Remove unnecessary personal data and check that the service and
 remaining data use are authorized under organizational policy.
@@ -176,14 +174,14 @@ and human accountability for protecting information.
 A financial analyst needs to reconcile a set of figures and explain the
 results to a client. Which division of work is most appropriate?
 
-**A)** Let Claude calculate and approve the final figures without review.
+**A)** Have Claude calculate and explain the figures, then approve them after checking that totals reconcile but not their inputs.
 
-**B)** Have Claude choose the figures that best support the client's position.
+**B)** Ask Claude to select the interpretation that best supports the client's position when figures are ambiguous.
 
 **C)** Use a reliable calculation tool for the arithmetic, let Claude help
 draft an explanation, and have the analyst verify and approve it.
 
-**D)** Ask Claude to estimate any missing numbers and send the report.
+**D)** Ask Claude to estimate missing numbers, label them as estimates, and send the report.
 
 <details>
 <summary>Show Answer</summary>
@@ -201,11 +199,11 @@ take first when deciding what to delegate?
 **A)** Break the workflow into tasks and assess their risks, required expertise,
 and review needs.
 
-**B)** Automate every step that Claude can perform.
+**B)** Start with tasks that seem repetitive and decide review needs after observing early outputs.
 
-**C)** Remove human review to make the workflow consistent.
+**C)** Keep human review for cases users flag as unsatisfactory.
 
-**D)** Choose the fastest model before identifying the work.
+**D)** Select a model based on speed before defining the task and its review needs.
 
 <details>
 <summary>Show Answer</summary>
@@ -220,14 +218,14 @@ where human judgment or approval is necessary.
 A team needs Claude to extract fields from invoices, but some invoices may
 omit a purchase order number. Which instruction best handles the uncertainty?
 
-**A)** Infer the number from the supplier name.
+**A)** Infer a missing number from the supplier name and mark it as a likely match.
 
 **B)** Return the requested fields in the specified structure and mark the
 purchase order number as missing when it is absent.
 
-**C)** Skip invoices that appear incomplete without reporting them.
+**C)** Route incomplete-looking invoices to a separate queue without noting which fields are missing.
 
-**D)** Return a plausible number so the output is always complete.
+**D)** Provide a likely number and ask the reviewer to confirm it later.
 
 <details>
 <summary>Show Answer</summary>
@@ -242,13 +240,13 @@ explicit instructions for missing information, rather than inviting guesses.
 Claude's draft does not match the team's preferred tone. Which revision
 provides the most useful direction?
 
-**A)** Say only, "Try again."
+**A)** Ask Claude to revise the tone without specifying the audience or preferred style.
 
-**B)** Ask for a better answer without describing the audience.
+**B)** Describe the audience but leave tone and length open to interpretation.
 
 **C)** Provide an approved example and specify the audience, tone, and length.
 
-**D)** Ask Claude to choose the tone without any context.
+**D)** Ask Claude to choose a tone based on the content alone.
 
 <details>
 <summary>Show Answer</summary>
@@ -263,11 +261,11 @@ the desired result more clearly than vague feedback.
 A draft summary accurately quotes a policy but omits an exception that affects
 the intended reader. What should the reviewer do?
 
-**A)** Accept it because the quoted text is accurate.
+**A)** Accept the summary because its quoted sentence matches the policy.
 
-**B)** Remove the citation so the omission is less noticeable.
+**B)** Keep the quotation and move the citation to the end of the summary.
 
-**C)** Ask Claude to make the summary more persuasive.
+**C)** Ask Claude to shorten the summary without pointing out the missing exception.
 
 **D)** Compare the summary with the full policy, add the relevant exception,
 and verify the revision.
@@ -288,11 +286,11 @@ evidence contradicts it. Which response best addresses this failure?
 **A)** Ask for a source-grounded comparison of alternatives and independently
 check the conflicting evidence.
 
-**B)** Treat agreement with the manager as confirmation.
+**B)** Use the manager's interpretation as the deciding factor when sources conflict.
 
-**C)** Remove the conflicting evidence and regenerate the answer.
+**C)** Ask Claude to summarize supporting evidence while leaving contradictory evidence out of the comparison.
 
-**D)** Choose whichever answer sounds most confident.
+**D)** Compare the two interpretations by which one is expressed more consistently.
 
 <details>
 <summary>Show Answer</summary>
@@ -307,14 +305,14 @@ checking the evidence are key parts of Discernment.
 A team uses Claude to help prepare a consequential hiring recommendation.
 Which safeguard is most appropriate?
 
-**A)** Let Claude make the final decision if its explanation sounds reasonable.
+**A)** Let Claude make the final recommendation when its explanation cites job-related evidence.
 
 **B)** Keep an accountable human decision-maker and review the evidence and
 potentially unfair effects against job-related criteria.
 
-**C)** Hide the use of AI regardless of applicable disclosure requirements.
+**C)** Wait for an applicant to ask before mentioning AI involvement.
 
-**D)** Assess only whether the output uses a professional tone.
+**D)** Check the recommendation for professional tone and leave fairness review to the model.
 
 <details>
 <summary>Show Answer</summary>
@@ -329,14 +327,14 @@ fairness and consequences, especially for decisions affecting people.
 A shared Project contains an outdated policy and is still accessible to a
 former team member. What should the owner do?
 
-**A)** Keep the old document and rely on Claude to recognize it is outdated.
+**A)** Keep the old document alongside the new one and expect Claude to use the current policy.
 
-**B)** Update the document but leave access unchanged until the next project.
+**B)** Replace the policy but review former-member access at the next scheduled audit.
 
 **C)** Remove unauthorized access, replace the stale source with an approved
 current version, and test the updated Project.
 
-**D)** Add an instruction to ignore errors without checking the source.
+**D)** Add an instruction to prioritize recent policy language without checking which source is active.
 
 <details>
 <summary>Show Answer</summary>

@@ -55,9 +55,14 @@ Other requirements: [optional]
 1. Write the requested number of original, scenario-based questions, allocated
    approximately by domain weight using a documented rounding method. Ensure
    every domain is represented, the counts sum to the requested total, and
-   each question has an unambiguous answer and useful explanation. Explain
-   why plausible distractors are wrong where helpful; avoid predictable
-   answer patterns. Adapt complexity to the target audience.
+   each question has an unambiguous answer and useful explanation. Make
+   distractors plausible and scenario-specific, reflecting realistic
+   misconceptions or incomplete reasoning. Avoid absurd or obviously careless
+   options, giveaway absolutes, and making the correct option stand out through
+   extra detail or tone. Keep wrong options clearly wrong in context, with no
+   second defensible answer. Explain why plausible distractors are wrong where
+   helpful; avoid predictable answer patterns. Adapt complexity to the target
+   audience.
 2. Use verified official question formats where feasible. Clearly label any
    additional formats as supplementary, and distinguish practice scoring
    from official scoring. Never claim a practice percentage predicts an

@@ -13,10 +13,10 @@
 Your marketing team creates customer case studies from interview notes. Customers approve drafts, a manager edits for brand consistency, and legal reviews claims. Which TWO workflow choices demonstrate Delegation while preserving effective human oversight?
 
 **A)** Have Claude draft from approved notes, with the customer, manager, and legal reviewer retaining their review steps\
-**B)** Let Claude approve claims after legal reviews only the initial prompt\
+**B)** Have Claude prepare a claims checklist and let the manager treat it as the legal review\
 **C)** Define the handoff criteria for each reviewer and use their feedback to improve the workflow\
-**D)** Automate delivery after a manager checks a small sample of cases\
-**E)** Remove customer approval once the team has reviewed several earlier drafts
+**D)** Automate delivery after legal approves a representative sample, without checking each case's claims\
+**E)** Make customer approval optional for revisions that appear consistent with earlier approved drafts
 
 <details>
 <summary>Show Answer</summary>
@@ -45,7 +45,7 @@ Claude categorizes support tickets, and the team wants to improve the workflow a
 
 Which sequence is appropriate?
 
-**A)** 5 → 2 → 3 → 1 → 4\
+**A)** 3 → 1 → 5 → 2 → 4\
 **B)** 1 → 5 → 3 → 4 → 2\
 **C)** 3 → 5 → 1 → 2 → 4\
 **D)** 3 → 1 → 4 → 5 → 2\
@@ -73,10 +73,10 @@ Which sequence is appropriate?
 Your team repeatedly supplies the same background, goals, constraints, and policies in chats for a long-running project. Which TWO changes could improve consistency and reduce repetition?
 
 **A)** Evaluate a Claude Project for approved recurring context across conversations\
-**B)** Keep pasting the same background without standardizing or reviewing it\
-**C)** Assume a Project automatically synchronizes every document and policy update\
+**B)** Maintain separate copy-paste notes for each team member without checking them against a shared source\
+**C)** Assume a Project automatically reflects document and policy updates\
 **D)** Create a reviewed context checklist and assign an owner for keeping it current\
-**E)** Treat conversation history as a shared source of truth for the entire team
+**E)** Treat a shared conversation history as the canonical source across separate conversations
 
 <details>
 <summary>Show Answer</summary>
@@ -107,7 +107,7 @@ Your team spends most of its time reformatting Claude's responses. Arrange steps
 
 Which sequence is appropriate?
 
-**A)** 3 → 1 → 5 → 4 → 2\
+**A)** 1 → 3 → 2 → 5 → 4\
 **B)** 1 → 5 → 2 → 3 → 4\
 **C)** 3 → 5 → 1 → 2 → 4\
 **D)** 1 → 3 → 5 → 2 → 4\
@@ -132,10 +132,10 @@ Which sequence is appropriate?
 
 Your workflow passes a draft from Claude to a reviewer, then back to Claude for revision, then to an approver. Which TWO controls can reduce handoff risk?
 
-**A)** Rely on final approval to catch any issue from earlier handoffs\
+**A)** Rely on the approver to catch issues from earlier handoffs without confirming what each stage reviewed\
 **B)** Define clear acceptance criteria and required feedback at each transition\
-**C)** Assume a standard template prevents meaning from being lost\
-**D)** Skip checks when Claude passes work between stages\
+**C)** Use a standard template as the main control for preserving meaning between stages\
+**D)** Check the final deliverable rather than confirming what each stage reviewed\
 **E)** Preserve relevant context and confirm that revisions address the review feedback
 
 <details>
@@ -166,9 +166,9 @@ Your team plans to add Claude to a CRM workflow that contains sensitive fields. 
 Which sequence is appropriate?
 
 **A)** 5 → 2 → 1 → 3 → 4\
-**B)** 1 → 5 → 2 → 4 → 3\
+**B)** 1 → 2 → 5 → 4 → 3\
 **C)** 2 → 5 → 4 → 1 → 3\
-**D)** 1 → 2 → 3 → 5 → 4\
+**D)** 1 → 5 → 2 → 3 → 4\
 **E)** 5 → 1 → 2 → 4 → 3
 
 <details>
@@ -190,9 +190,9 @@ Your workflow processes 100 customer requests daily. Claude processes 95 success
 
 What's the right approach?
 
-**A)** Send the failed requests through the same workflow again with no change\
-**B)** Pause the whole workflow until every failure type has been eliminated\
-**C)** Retry all failed requests automatically without checking whether the same input caused the failure\
+**A)** Retry failed requests in the same workflow and close them as resolved without checking the output\
+**B)** Pause normal processing while investigating isolated, low-impact failures, even when unaffected requests could continue\
+**C)** Retry failed requests automatically without distinguishing transient errors from input-related errors\
 **D)** Have humans handle failed requests and log error patterns
 
 <details>
@@ -213,8 +213,8 @@ What's the right approach?
 You write for Claude: "Categorize this customer feedback as positive or negative." Some feedback is neutral or mixed.
 
 **A)** Workflow needs clearer specification with 3+ categories\
-**B)** Ask Claude to choose the closest category and omit uncertain cases\
-**C)** Keep two categories but add examples of neutral and mixed feedback to each\
+**B)** Add neutral and mixed examples to the two labels and ask Claude to select whichever is closer\
+**C)** Keep the binary labels and route low-confidence cases for review, leaving confidently mixed feedback in one of the two labels\
 **D)** Let each support agent reinterpret the labels based on their experience
 
 <details>
@@ -234,10 +234,10 @@ You write for Claude: "Categorize this customer feedback as positive or negative
 
 Several teams will start using a Claude-assisted document-review workflow. Some users are unsure when to review an output or ask for help. What should the associate do?
 
-**A)** Rely on team leads to explain the process informally\
+**A)** Ask team leads to explain review responsibilities verbally without a shared reference\
 **B)** Provide guidance and examples that explain review responsibilities and escalation paths\
-**C)** Require users to review every output identically, regardless of risk or task\
-**D)** Provide a short tool demonstration but leave review ownership unspecified
+**C)** Use the same review checklist for outputs with different risks and intended uses\
+**D)** Demonstrate the tool and leave teams to decide who owns output review
 
 <details>
 <summary>Show Answer</summary>
@@ -256,8 +256,8 @@ Several teams will start using a Claude-assisted document-review workflow. Some 
 
 Your workflow handles customer support data. Local privacy regulations (GDPR, CCPA) restrict where data can be processed.
 
-**A)** Avoid all AI use, without assessing whether an approved configuration is available\
-**B)** Remove names but transmit all other fields before checking the region rules\
+**A)** Ask the vendor for a general assurance about privacy without checking processing locations\
+**B)** Remove names but transmit remaining fields before checking the region rules\
 **C)** Check Claude's data processing locations and compliance status\
 **D)** Rely on a generic privacy notice without reviewing the particular processing setup
 
@@ -278,9 +278,9 @@ Your workflow handles customer support data. Local privacy regulations (GDPR, CC
 
 You implement a workflow but don't track metrics. After 3 months, you don't know if it's working.
 
-**A)** Track average response time but not quality or failure patterns\
-**B)** Collect user comments informally without defining success criteria\
-**C)** Track adoption counts only, since more use indicates greater value\
+**A)** Track average response time and compare it with the original workflow\
+**B)** Gather user comments and investigate recurring themes after launch, without setting success criteria\
+**C)** Track adoption and completion counts as the main indicators of workflow value\
 **D)** Track output quality, processing time, error rates, and cost
 
 <details>
@@ -303,9 +303,9 @@ Your workflow processes documents, some of which are 50 pages long. The chosen m
 Is this a problem?
 
 **A)** Possibly—depends on how you're using context\
-**B)** Split every document into equal page counts before testing retrieval quality\
+**B)** Split into equal page-count sections and assume the workflow can retrieve across them accurately\
 **C)** Estimate from page count alone and assume the model has sufficient room\
-**D)** Include only the document and ignore instructions and conversation history
+**D)** Budget context for the document while leaving instructions and conversation history unaccounted for
 
 <details>
 <summary>Show Answer</summary>
@@ -324,10 +324,10 @@ Is this a problem?
 
 Different team members use Claude different ways, leading to inconsistent outputs for the same task.
 
-**A)** Let each member personalize outputs, then reconcile them only at the final stage\
+**A)** Let members customize prompts for their preferences, then reconcile differences at the final stage\
 **B)** Standardize prompts and workflows across team\
-**C)** Compare outputs once, then leave the workflow unchanged\
-**D)** Standardize the wording but allow team members to change input requirements
+**C)** Compare a small set of outputs once and retain the current process if no major issue appears\
+**D)** Standardize prompt wording while allowing members to vary the information they supply
 
 <details>
 <summary>Show Answer</summary>
@@ -346,10 +346,10 @@ Different team members use Claude different ways, leading to inconsistent output
 
 Your workflow processes low-risk, non-consequential customer feedback. Review shows a low error rate, but checking every item takes 2 hours/day.
 
-**A)** Keep full review indefinitely because low current error rates prove the process is safe\
-**B)** Stop review because the task is currently classified as low risk\
+**A)** Continue full review because low error rates offer no basis for a sampling plan\
+**B)** Stop review once the workflow is categorized as low risk, regardless of later changes\
 **C)** Consider risk-based random sampling, with a plan to increase review if errors rise\
-**D)** Review only the items that Claude flags as uncertain
+**D)** Use Claude's uncertainty flags as the basis for deciding which items to review
 
 <details>
 <summary>Show Answer</summary>
@@ -368,9 +368,9 @@ Your workflow processes low-risk, non-consequential customer feedback. Review sh
 
 Your team needs Claude to reference approved customer-support documents stored in a supported connected source. What should the associate do?
 
-**A)** Test the connector on real customer records before confirming approval\
-**B)** Use an associate's existing access and assume it is appropriate for the whole team\
-**C)** Ask a source owner to enable access first, then confirm the connector respects individual permissions\
+**A)** Test the connector with customer records while organizational approval is still pending\
+**B)** Use an associate's source access and extend it to the team without checking each person's authorization\
+**C)** Ask the source owner to enable team-wide access and assume individual permissions are enforced
 **D)** Check whether an approved connector is available, review its access, and test with authorized content
 
 <details>
@@ -391,9 +391,9 @@ Your team needs Claude to reference approved customer-support documents stored i
 Your team tries using Claude but worries "won't it replace us?" What's the healthy approach?
 
 **A)** Humans and Claude work together—Claude handles routine tasks, humans handle judgment\
-**B)** Avoid the tool until every possible task can be automated safely\
-**C)** Keep humans involved only when a user complains about an output\
-**D)** Automate routine responses first and decide later which decisions need human review
+**B)** Delay a limited pilot until the team has documented a detailed exception catalog, including cases outside the pilot's scope\
+**C)** Keep human review for outputs that users flag as unsatisfactory\
+**D)** Automate routine responses first, then decide which cases need review from early feedback
 
 <details>
 <summary>Show Answer</summary>
@@ -412,10 +412,10 @@ Your team tries using Claude but worries "won't it replace us?" What's the healt
 
 Users say Claude outputs are unhelpful but other users are satisfied. What's happening?
 
-**A)** Standardize the prompt immediately, before checking whether complaints share a cause\
+**A)** Tighten the shared prompt before checking whether complaints cluster by task or user\
 **B)** Likely: different user contexts, expectations, or use cases. Analyze complaint patterns
-**C)** Interview only the satisfied users to learn which features are working\
-**D)** Roll back the workflow for all users before identifying what differs
+**C)** Interview satisfied users about what works, then generalize their needs to other groups\
+**D)** Roll back the workflow across teams before comparing the reported issues
 
 <details>
 <summary>Show Answer</summary>
@@ -434,10 +434,10 @@ Users say Claude outputs are unhelpful but other users are satisfied. What's hap
 
 A team has piloted a Claude-assisted meeting-summary workflow. Before recommending broader adoption, what should the associate do?
 
-**A)** Set a scale-up date based on the pilot's best-performing week\
-**B)** Expand to the most enthusiastic users and collect informal feedback\
+**A)** Set a scale-up date based on one week when quality and speed met the pilot targets, without checking variance\
+**B)** Expand to enthusiastic users first and use their informal feedback as the main scale-up signal\
 **C)** Compare quality and time saved, collect feedback, and define review and escalation steps\
-**D)** Compare average completion time but leave output quality and responsibility unchanged
+**D)** Compare average completion time and retain the pilot's existing quality checks without defining ownership for exceptions
 
 <details>
 <summary>Show Answer</summary>

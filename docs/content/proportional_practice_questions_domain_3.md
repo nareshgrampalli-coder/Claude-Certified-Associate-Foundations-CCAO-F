@@ -12,11 +12,11 @@
 
 Your company is considering Claude-assisted employee performance reviews. Which TWO safeguards demonstrate Diligence?
 
-**A)** Use Claude's output as the final rating when it matches the manager's first impression\
+**A)** Use Claude's rating as the starting point and retain it when it aligns with the manager's initial assessment\
 **B)** Keep accountable managers responsible for reviewing evidence and making consequential judgments\
-**C)** Review only cases employees challenge after ratings have been issued\
+**C)** Review a sample for consistency with manager preferences, without checking job evidence or group-level effects\
 **D)** Test for accuracy and disparate effects, and provide a meaningful human review process\
-**E)** Treat employee consent as a substitute for assessing fairness and impact
+**E)** Treat employee consent as sufficient to address fairness and impact concerns
 
 <details>
 <summary>Show Answer</summary>
@@ -48,10 +48,10 @@ Claude drafts a job description containing terms that may discourage applicants 
 Which sequence is appropriate?
 
 **A)** 4 → 2 → 3 → 1 → 5\
-**B)** 3 → 4 → 1 → 5 → 2\
+**B)** 4 → 1 → 2 → 3 → 5\
 **C)** 4 → 3 → 5 → 2 → 1\
-**D)** 2 → 1 → 4 → 5 → 3\
-**E)** 4 → 1 → 2 → 3 → 5
+**D)** 2 → 3 → 4 → 1 → 5\
+**E)** 4 → 2 → 1 → 3 → 5
 
 <details>
 <summary>Show Answer</summary>
@@ -72,11 +72,11 @@ Which sequence is appropriate?
 
 Your company uses Claude to draft customer communications. Which TWO considerations should guide whether and how to disclose AI involvement?
 
-**A)** Disclose only if a customer asks directly\
+**A)** Disclose when customers ask or when a particular requirement calls for it\
 **B)** Consider applicable requirements and organizational policy\
-**C)** Make every minor spelling correction the subject of a prominent disclosure\
+**C)** Use a prominent disclosure for routine spelling edits even when they do not affect customer understanding\
 **D)** Consider whether AI materially shaped content in a way that affects trust or customer decisions\
-**E)** Assume disclosure is unnecessary whenever an employee reviews the draft
+**E)** Treat employee review as sufficient reason to omit disclosure in customer-facing material
 
 <details>
 <summary>Show Answer</summary>
@@ -105,11 +105,11 @@ Claude drafts a health post that gives a discredited claim equal prominence with
 
 Which sequence is appropriate?
 
-**A)** 5 → 1 → 3 → 2 → 4\
+**A)** 1 → 5 → 3 → 2 → 4\
 **B)** 1 → 2 → 5 → 4 → 3\
 **C)** 2 → 1 → 5 → 4 → 3\
-**D)** 2 → 5 → 3 → 4 → 1\
-**E)** 1 → 5 → 4 → 2 → 3
+**D)** 1 → 2 → 3 → 5 → 4\
+**E)** 1 → 5 → 2 → 4 → 3
 
 <details>
 <summary>Show Answer</summary>
@@ -130,11 +130,11 @@ Which sequence is appropriate?
 
 Your company wants to use Claude to analyze confidential employee survey responses. Which TWO safeguards are appropriate before sharing any data?
 
-**A)** Upload responses as-is because the survey was described as confidential\
+**A)** Confirm the survey's confidentiality terms and share full responses without checking minimization needs\
 **B)** Check policy and authorization for the data and intended use\
-**C)** Remove names but keep distinctive roles and exact quotes without reassessing identifiability\
+**C)** Remove direct identifiers but retain distinctive roles and quotes without assessing re-identification risk\
 **D)** Minimize or aggregate data and remove identifying details where feasible\
-**E)** Rely on a prompt asking Claude not to retain or repeat personal information
+**E)** Rely on a prompt instruction to protect personal details instead of reviewing the service and data handling
 
 <details>
 <summary>Show Answer</summary>
@@ -163,11 +163,11 @@ Claude contributes to a consequential loan decision, and the applicant asks for 
 
 Which sequence is appropriate?
 
-**A)** 2 → 4 → 3 → 1 → 5\
+**A)** 2 → 4 → 1 → 5 → 3\
 **B)** 1 → 5 → 2 → 3 → 4\
 **C)** 2 → 1 → 4 → 5 → 3\
-**D)** 1 → 2 → 5 → 4 → 3\
-**E)** 4 → 2 → 1 → 3 → 5
+**D)** 1 → 2 → 3 → 4 → 5\
+**E)** 1 → 2 → 4 → 5 → 3
 
 <details>
 <summary>Show Answer</summary>
@@ -186,9 +186,9 @@ Which sequence is appropriate?
 
 Claude categorizes job applicants as "likely to succeed" vs "unlikely." When analyzed, the system rejects women at 2x the rate of men, despite identical qualifications.
 
-**A)** Exclude gender from the input and assume the disparity is resolved\
-**B)** Adjust the threshold until group rejection rates match, without reviewing the criteria\
-**C)** Check whether the overall rejection rate is acceptable before investigating group differences\
+**A)** Remove explicit gender fields and treat the disparity as resolved unless it persists in a later review\
+**B)** Adjust the threshold to equalize rejection rates before checking whether the selection criteria are job-related\
+**C)** Review overall accuracy first and defer analysis of group differences until that measure improves\
 **D)** This is unfair and needs investigation/fixing
 
 <details>
@@ -211,9 +211,9 @@ Claude categorizes job applicants as "likely to succeed" vs "unlikely." When ana
 Claude processes customer support conversations. These conversations contain personal information. How long should you keep them?
 
 **A)** Follow applicable retention policy and legal obligations, then delete when permitted\
-**B)** Retain all records until the next audit to ensure evidence is available\
-**C)** Keep records for a fixed period regardless of purpose or legal requirements\
-**D)** Delete immediately after analysis, even if a legal hold or policy requires retention
+**B)** Retain records until the next audit before checking whether the schedule permits deletion\
+**C)** Apply a standard retention period without checking the purpose or applicable requirements\
+**D)** Delete after analysis without checking whether a preservation obligation applies
 
 <details>
 <summary>Show Answer</summary>
@@ -232,10 +232,10 @@ Claude processes customer support conversations. These conversations contain per
 
 Your company wants to use Claude to counsel teenagers on mental health issues via chat. Any concerns?
 
-**A)** Offer Claude as the first-line counselor and provide a professional referral link\
+**A)** Offer Claude as first-line support and provide a referral link for users who request professional help\
 **B)** Yes—teenagers are vulnerable; this needs licensed professional involvement\
-**C)** Launch a small unsupervised pilot to see whether teenagers find it helpful\
-**D)** Restrict Claude to general advice and let it decide when a crisis is occurring
+**C)** Launch a limited pilot with non-clinical staff monitoring usage but no qualified clinical oversight\
+**D)** Limit responses to general advice and rely on Claude to identify when a crisis needs escalation
 
 <details>
 <summary>Show Answer</summary>
@@ -256,10 +256,10 @@ Your company makes money if Claude recommends product X in customer interactions
 
 What's the governance issue?
 
-**A)** Allow the recommendation if the product meets minimum requirements, without independent review\
-**B)** Disclose the company's incentive but keep the recommendation criteria unchanged\
+**A)** Permit the recommendation when the product meets baseline criteria, with no review of competing options\
+**B)** Disclose the financial incentive while retaining criteria that reward recommending product X\
 **C)** Conflict of interest—Claude might bias recommendations\
-**D)** Remove the incentive from the prompt while leaving the business objective unchanged
+**D)** Omit the incentive from Claude's prompt while retaining the business goal that drives it
 
 <details>
 <summary>Show Answer</summary>
@@ -278,9 +278,9 @@ What's the governance issue?
 
 Your team proposes using Claude for a new customer-facing workflow. Your organization's AI policy has restrictions on this use, and you are unsure whether the deployment is permitted. What should you do?
 
-**A)** Proceed if the proposed use is permitted by the product terms, regardless of internal policy\
-**B)** Ask the team lead to interpret the restriction without involving the policy owner\
-**C)** Run a limited live pilot while the policy owner reviews the use case\
+**A)** Proceed if product terms allow the use and resolve internal policy questions during rollout\
+**B)** Ask the team lead for an initial interpretation and proceed without confirming with the policy owner\
+**C)** Test with live users on a limited basis while approval is pending\
 **D)** Review applicable Anthropic and organizational policies and seek approval before deployment
 
 <details>
@@ -301,9 +301,9 @@ Your team proposes using Claude for a new customer-facing workflow. Your organiz
 An associate is preparing a shared Project containing internal documents. A colleague outside the project team asks for unrestricted access. What should the associate do?
 
 **A)** Check the colleague's need and organizational policy before granting appropriate access\
-**B)** Grant access to the colleague's manager and let them decide who else needs it\
-**C)** Share the Project but remove only documents labeled highly confidential\
-**D)** Provide temporary unrestricted access and review it at the next quarterly audit
+**B)** Ask the colleague's manager to approve broad access without checking the colleague's specific need\
+**C)** Share the Project after removing highly confidential files, without reviewing the remaining documents\
+**D)** Grant broad access temporarily and wait for the next scheduled audit to review it
 
 <details>
 <summary>Show Answer</summary>
@@ -322,10 +322,10 @@ An associate is preparing a shared Project containing internal documents. A coll
 
 Your healthcare company wants to use Claude for patient intake assessment. What governance step is critical?
 
-**A)** Run a small pilot with de-identified data before asking compliance to review\
+**A)** Pilot with de-identified data and defer compliance review until expansion is planned\
 **B)** Consult legal/compliance about HIPAA requirements before deploying\
-**C)** Confirm that the vendor has security certifications and treat that as sufficient approval\
-**D)** Have clinicians review the recommendations, without assessing data-handling obligations
+**C)** Confirm vendor security certifications and use them as the main evidence of regulatory readiness\
+**D)** Have clinicians review recommendations while leaving data-processing requirements for a later assessment
 
 <details>
 <summary>Show Answer</summary>
@@ -344,10 +344,10 @@ Your healthcare company wants to use Claude for patient intake assessment. What 
 
 Your app uses Claude in the background without telling users. Users don't know AI generated their recommendations.
 
-**A)** Disclose only if the recommendation differs from what a human would have suggested\
-**B)** Add AI disclosure to lengthy terms of service without drawing attention to it\
+**A)** Base disclosure on whether staff expect the recommendation to differ from a human's\
+**B)** Mention AI use in the terms of service without making it clear at the point users receive recommendations\
 **C)** Users deserve to know when AI makes their recommendations\
-**D)** Disclose the use internally but not to users, since staff remain accountable
+**D)** Inform staff about the AI use and rely on their accountability instead of notifying users
 
 <details>
 <summary>Show Answer</summary>
@@ -366,9 +366,9 @@ Your app uses Claude in the background without telling users. Users don't know A
 
 Your company deploys Claude to critical business workflows. Who should oversee its use?
 
-**A)** Divide oversight between legal and security, excluding operational owners\
-**B)** Assign a single executive sponsor to approve risks across every function\
-**C)** Assign oversight to engineering, with other teams consulted only after incidents\
+**A)** Have legal and security review the system, bringing operations in after issues arise\
+**B)** Assign one executive sponsor to approve controls for the affected functions\
+**C)** Ask engineering to own oversight and consult other teams after a significant incident\
 **D)** Governance needs: legal, ethics, security, operations oversight
 
 <details>
@@ -399,10 +399,10 @@ Claude assesses whether a company should use AI for hiring. Order these review s
 Which sequence is appropriate?
 
 **A)** 3 → 1 → 4 → 5 → 2\
-**B)** 2 → 3 → 5 → 1 → 4\
+**B)** 1 → 3 → 5 → 2 → 4\
 **C)** 3 → 2 → 1 → 5 → 4\
 **D)** 1 → 3 → 2 → 5 → 4\
-**E)** 1 → 5 → 3 → 4 → 2
+**E)** 1 → 5 → 3 → 2 → 4
 
 <details>
 <summary>Show Answer</summary>
@@ -425,10 +425,10 @@ Which sequence is appropriate?
 
 An associate finds an incorrect product claim in an AI-assisted customer update. Which TWO actions are appropriate?
 
-**A)** Add a disclaimer to future messages but leave the incorrect claim uncorrected\
+**A)** Add a correction note to future updates while leaving the already-sent claim unaddressed\
 **B)** Correct the claim and verify the replacement against approved sources\
-**C)** Wait for a customer complaint before reviewing the affected message\
-**D)** Correct the current message but leave the process unchanged even if the error was recurrent\
+**C)** Review messages in response to customer reports, without proactively checking related updates\
+**D)** Correct the message and log the issue, but leave a repeated failure pattern out of workflow review\
 **E)** Review the workflow and add an appropriate check to reduce recurrence
 
 <details>

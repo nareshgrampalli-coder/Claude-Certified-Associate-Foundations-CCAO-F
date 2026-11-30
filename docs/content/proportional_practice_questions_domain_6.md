@@ -12,11 +12,11 @@
 
 A team wants consistent response formatting and access to a reference handbook across conversations in one Project. Which TWO configuration choices apply Description and Diligence?
 
-**A)** Put the handbook in project knowledge and assume it will enforce a response format\
+**A)** Add the handbook to Project knowledge and expect it to standardize responses without separate instructions\
 **B)** Put formatting guidance in project instructions\
-**C)** Put both in a conversation title so they persist across the Project\
+**C)** Put both the handbook and formatting rules in a conversation title for future Project conversations\
 **D)** Put the approved, current handbook in project knowledge as source material\
-**E)** Replace the handbook with a short instruction to rely on Claude's general knowledge
+**E)** Replace the handbook with instructions to answer from Claude's general product knowledge
 
 <details>
 <summary>Show Answer</summary>
@@ -70,10 +70,10 @@ Which sequence is appropriate?
 
 Your team needs to consult a long operations manual across conversations, and it fits within current Project limits. Which TWO practices are useful?
 
-**A)** Paste the entire manual into every new conversation\
+**A)** Paste the full manual into a conversation for a question about a single section\
 **B)** Add the approved manual to Project knowledge and ask about relevant sections\
-**C)** Ask broad questions without identifying the needed information\
-**D)** Split the manual arbitrarily and assume every answer will combine the parts\
+**C)** Ask open-ended questions about the manual and use the first response as a complete summary\
+**D)** Split the manual into arbitrary sections and assume the workflow will connect related requirements\
 **E)** Verify important responses against the cited passages in the manual
 
 <details>
@@ -103,11 +103,11 @@ Your communications team is configuring a Project to draft consistent event anno
 
 Which sequence is appropriate?
 
-**A)** 5 → 1 → 3 → 2 → 4\
+**A)** 1 → 5 → 3 → 2 → 4\
 **B)** 1 → 5 → 2 → 4 → 3\
 **C)** 2 → 1 → 5 → 3 → 4\
 **D)** 2 → 5 → 4 → 1 → 3\
-**E)** 1 → 2 → 5 → 3 → 4
+**E)** 1 → 2 → 5 → 4 → 3
 
 <details>
 <summary>Show Answer</summary>
@@ -128,10 +128,10 @@ Which sequence is appropriate?
 
 You update a product document that was uploaded as a static file to a Project. Which TWO actions help keep the knowledge current and reliable?
 
-**A)** Upload the new file with the same name and assume the old version is replaced\
+**A)** Upload the new file with the same name and assume Claude will prefer the latest upload\
 **B)** Replace or update the uploaded source and remove conflicting versions\
-**C)** Keep both versions and tell Claude to guess which is newer\
-**D)** Describe changes in the instructions without updating the source\
+**C)** Keep both versions and rely on Claude to infer which one governs each question\
+**D)** Summarize the changes in the instructions while leaving the referenced source unchanged\
 **E)** Test important questions against the updated material
 
 <details>
@@ -161,7 +161,7 @@ Your team needs authorized colleagues to use a shared Project. Arrange these col
 
 Which sequence is appropriate?
 
-**A)** 1 → 3 → 2 → 5 → 4\
+**A)** 1 → 2 → 5 → 3 → 4\
 **B)** 1 → 2 → 4 → 5 → 3\
 **C)** 2 → 1 → 5 → 3 → 4\
 **D)** 3 → 1 → 2 → 5 → 4\
@@ -185,9 +185,9 @@ Which sequence is appropriate?
 An associate wants to connect a work document source to Claude for an approved task. What should they check first?
 
 **A)** Check organizational policy, connector permissions, and the data needed for the task\
-**B)** Connect the source and rely on the prompt to limit which records Claude uses\
-**C)** Connect the broadest source first, then remove access if sensitive material appears\
-**D)** Use the associate's existing source permissions and assume they apply to the connector
+**B)** Connect the source and rely on retrieval instructions instead of reviewing connector permissions\
+**C)** Start with broad access to assess usefulness, then narrow it if sensitive material appears\
+**D)** Use the associate's existing permissions and assume they authorize the connector's requested scope
 
 <details>
 <summary>Show Answer</summary>
@@ -206,10 +206,10 @@ An associate wants to connect a work document source to Claude for an approved t
 
 Project instructions say to use a formal tone in one paragraph and an informal tone throughout in another. What should the Project owner do?
 
-**A)** Remove project knowledge, since documents are likely causing the tone conflict\
+**A)** Remove Project knowledge first, since source documents are the likely cause of conflicting tone guidance\
 **B)** Resolve the conflict and test the revised instructions on representative tasks\
-**C)** Keep both instructions and ask Claude to choose the one that best fits each task\
-**D)** Place the more important tone instruction later so Claude is more likely to follow it
+**C)** Keep both instructions and ask Claude to infer which tone fits without defining a priority\
+**D)** Repeat the preferred tone instruction at the end and leave the conflicting instruction in place
 
 <details>
 <summary>Show Answer</summary>
@@ -228,10 +228,10 @@ Project instructions say to use a formal tone in one paragraph and an informal t
 
 You want to give Claude access to customer names but NOT credit card numbers. How?
 
-**A)** Use customer names only and assume no other fields can be inferred or exposed\
-**B)** Provide the full record but instruct Claude not to reveal payment information\
+**A)** Include names and omit card numbers, assuming the remaining fields cannot identify account details\
+**B)** Provide complete records with an instruction not to use or repeat payment information\
 **C)** Filter data before providing to Claude—only include necessary fields\
-**D)** Mask card numbers but keep unrelated sensitive fields available
+**D)** Mask payment numbers while leaving other sensitive fields available without checking task need
 
 <details>
 <summary>Show Answer</summary>
@@ -250,9 +250,9 @@ You want to give Claude access to customer names but NOT credit card numbers. Ho
 
 Your team revises Project instructions for customer support. How can the owner make changes easier to review and reverse?
 
-**A)** Record the change request but overwrite the approved instructions\
-**B)** Keep a screenshot of the current instructions but not the reason for the change\
-**C)** Keep every draft version without identifying which one is active\
+**A)** Record the change request and overwrite the prior approved instructions\
+**B)** Save a screenshot, overwrite the editable approved instructions, and omit the change rationale\
+**C)** Keep draft versions together without marking which one is approved and active\
 **D)** Keep approved versions and a short record of changes in the team's chosen system
 
 <details>
@@ -273,9 +273,9 @@ Your team revises Project instructions for customer support. How can the owner m
 You update a Project's instructions to make responses more concise. How do you verify they still work?
 
 **A)** Test new prompt on representative samples before deploying\
-**B)** Review a few outputs from the revised instructions after rollout\
-**C)** Compare one typical output against the previous version and deploy if it is shorter\
-**D)** Test only short requests, since the instruction change affects response length
+**B)** Review a few outputs after rollout and wait for user reports before investigating recurring errors\
+**C)** Compare one typical output with the previous version and deploy if it is shorter\
+**D)** Test short requests because the instruction change concerns response length
 
 <details>
 <summary>Show Answer</summary>
@@ -294,10 +294,10 @@ You update a Project's instructions to make responses more concise. How do you v
 
 Your Project uses an approved connector to reference team documents. A document has changed, but Claude's answer appears to use an old version. What should you do?
 
-**A)** Refresh the connector and assume the answer now reflects the latest source\
+**A)** Refresh the connector and rely on the next answer without checking the source version\
 **B)** Check the source, connector access, and update behavior; verify the answer against the current document\
-**C)** Ask Claude to retry and accept the response if it cites the updated document\
-**D)** Replace the connected source with an uploaded copy without checking which version is authoritative
+**C)** Ask Claude to retry and rely on a citation to establish the answer is current\
+**D)** Replace the connected source with an uploaded copy before confirming which version is authoritative
 
 <details>
 <summary>Show Answer</summary>
@@ -351,10 +351,10 @@ Which sequence is appropriate?
 
 Claude gives inconsistent responses to similar requests. Which TWO actions can help improve consistency?
 
-**A)** Treat any variation as proof the model is unsuitable\
+**A)** Treat differences between responses as evidence that the model cannot support the task\
 **B)** Clarify instructions and define the expected output criteria\
-**C)** Make the prompt longer while leaving the task open-ended\
-**D)** Pick a preferred answer and assume future responses will match it\
+**C)** Add more general context while leaving the task and output criteria open-ended\
+**D)** Select a preferred answer and expect later responses to match it without revising instructions or examples
 **E)** Test representative cases and add approved examples where they clarify expectations
 
 <details>
@@ -385,8 +385,8 @@ A Project response ignores a policy document the associate expected Claude to us
 Which sequence is appropriate?
 
 **A)** 1 → 2 → 4 → 3 → 5\
-**B)** 4 → 2 → 3 → 1 → 5\
-**C)** 2 → 1 → 4 → 3 → 5\
+**B)** 4 → 3 → 2 → 1 → 5\
+**C)** 2 → 4 → 5 → 1 → 3\
 **D)** 1 → 4 → 5 → 2 → 3\
 **E)** 2 → 4 → 1 → 5 → 3
 

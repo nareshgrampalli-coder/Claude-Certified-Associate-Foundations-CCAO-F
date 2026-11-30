@@ -12,11 +12,11 @@
 
 You ask Claude to analyze competitor pricing for five companies. It provides exact prices and source names, but you supplied no documents. Which TWO actions demonstrate Discernment before using the analysis?
 
-**A)** Treat agreement across multiple Claude responses as independent confirmation\
+**A)** Compare separate Claude responses and treat agreement as corroboration without checking the underlying sources\
 **B)** Verify each material price against a current, authoritative source\
-**C)** Use the figures if Claude includes dates and plausible citations\
+**C)** Accept a price when one cited source reports a similar figure, without checking its date or company\
 **D)** Record which claims could not be verified and exclude or qualify them\
-**E)** Assume the listed sources exist unless a reviewer finds a contradiction
+**E)** Use Claude's confidence ranking to prioritize claims for verification and leave the rest unchecked
 
 <details>
 <summary>Show Answer</summary>
@@ -41,9 +41,9 @@ Claude reports that "73% of organizations improved productivity by 40%" and cite
 
 **A)** Confirm the paper contains the quoted numbers and that Claude interpreted them accurately\
 **B)** Check the study population, definitions, and method behind the figures\
-**C)** Accept the statistic if the paper's conclusion sounds consistent with it\
+**C)** Check the paper's abstract and use the statistic if its conclusion is consistent, without examining the method\
 **D)** Verify the cited source and inspect the context and calculation for the claim\
-**E)** Use the figures if other Claude responses give similar results
+**E)** Confirm the paper is reputable, then use the figures as quoted without checking their context
 
 <details>
 <summary>Show Answer</summary>
@@ -75,10 +75,10 @@ Claude lists risks for a healthcare AI product. Arrange a review process that ad
 Which sequence is appropriate?
 
 **A)** 2 → 4 → 3 → 5 → 1\
-**B)** 4 → 3 → 1 → 2 → 5\
+**B)** 2 → 3 → 4 → 5 → 1\
 **C)** 2 → 3 → 5 → 4 → 1\
-**D)** 3 → 4 → 5 → 1 → 2\
-**E)** 3 → 2 → 4 → 5 → 1
+**D)** 3 → 4 → 5 → 2 → 1\
+**E)** 2 → 4 → 3 → 1 → 5
 
 <details>
 <summary>Show Answer</summary>
@@ -101,10 +101,10 @@ Which sequence is appropriate?
 
 In one document, Claude gives two different context-window figures for the same model and configuration. Which TWO actions are appropriate?
 
-**A)** Keep the larger number as a conservative assumption\
+**A)** Use the larger figure as a planning estimate while leaving the discrepancy unresolved\
 **B)** Check current authoritative documentation for the relevant model and configuration\
-**C)** Use whichever figure appears in the conclusion\
-**D)** Report both figures without explaining the discrepancy\
+**C)** Prefer the figure stated in the conclusion, since it is likely the final value\
+**D)** Report both figures with their locations and leave readers to decide which applies\
 **E)** Resolve the contradiction and clarify any version or configuration differences
 
 <details>
@@ -134,11 +134,11 @@ Claude's long technical specification is difficult to scan. Arrange a safe restr
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 4 → 5 → 3\
+**A)** 4 → 2 → 3 → 1 → 5\
 **B)** 4 → 2 → 1 → 3 → 5\
 **C)** 4 → 1 → 5 → 2 → 3\
-**D)** 2 → 4 → 1 → 3 → 5\
-**E)** 1 → 2 → 3 → 4 → 5
+**D)** 4 → 2 → 1 → 5 → 3\
+**E)** 2 → 4 → 3 → 1 → 5
 
 <details>
 <summary>Show Answer</summary>
@@ -158,9 +158,9 @@ Which sequence is appropriate?
 You're using Claude to brainstorm creative ideas for a company outing. Claude suggests renting a yacht from Monaco.
 
 **A)** This is low-risk brainstorming; use your judgment\
-**B)** Verify every suggested venue before deciding whether the ideas are useful\
-**C)** Reject all ideas that do not include current availability and confirmed pricing\
-**D)** Check likely feasibility and budget before sharing a shortlist
+**B)** Verify venue availability and pricing before deciding whether brainstorming ideas are useful\
+**C)** Exclude ideas that lack confirmed availability and pricing, even at the brainstorming stage\
+**D)** Shortlist venues by budget and location, then assume they are available without checking
 
 <details>
 <summary>Show Answer</summary>
@@ -179,10 +179,10 @@ You're using Claude to brainstorm creative ideas for a company outing. Claude su
 
 Claude proposes a legal strategy for a $5M contract dispute. Claude cites: "Smith v. Jones (2019) established NDAs cannot be enforced post-employment."
 
-**A)** Ask Claude to provide more case citations, then rely on the majority view\
+**A)** Ask another AI system to check Claude's citations, then use the strategy if both agree\
 **B)** Hire a lawyer to verify case law\
-**C)** Check whether the cited case exists, but rely on Claude's interpretation\
-**D)** Use the strategy as a starting point if the contract language appears to match
+**C)** Confirm that the case exists and appears relevant, then rely on Claude's interpretation\
+**D)** Use the strategy to frame negotiation positions and seek counsel if negotiations stall
 
 <details>
 <summary>Show Answer</summary>
@@ -203,10 +203,10 @@ Claude proposes a legal strategy for a $5M contract dispute. Claude cites: "Smit
 
 Claude describes its "latest features" without citing a current product source. The response could be based on older model knowledge.
 
-**A)** Use the response if it is consistent with a feature you remember\
-**B)** Discard all of Claude's product information, including stable background details\
+**A)** Compare the claim with product information saved from last year and assume it is current if unchanged there\
+**B)** Check a recent third-party feature roundup without confirming the claim in official documentation\
 **C)** Claude's information might be outdated; check documentation\
-**D)** Ask Claude whether its model knowledge includes recent releases
+**D)** Ask Claude how current its information is and use that answer to decide whether to search
 
 <details>
 <summary>Show Answer</summary>
@@ -225,9 +225,9 @@ Claude describes its "latest features" without citing a current product source. 
 
 Claude provides 15 specific competitor capability claims, but gives no verifiable sources. What is the best next step?
 
-**A)** Ask Claude to identify which claims it is least certain about and verify only those\
-**B)** Use the claims internally but omit the sources from the final report\
-**C)** Treat detailed claims as likely accurate unless they conflict with known facts\
+**A)** Use Claude's confidence flags to prioritize verification and defer checks on the remaining claims\
+**B)** Treat claims as an internal baseline and request sources during final report review\
+**C)** Check one representative claim and infer that the remaining detailed claims are similarly reliable\
 **D)** Request sources and independently verify the claims before using them
 
 <details>
@@ -248,7 +248,7 @@ Claude provides 15 specific competitor capability claims, but gives no verifiabl
 Claude is asked about software engineering productivity factors and answers: "Use better developers and tools. That's it."
 
 **A)** This answer oversimplifies complex dynamics\
-**B)** Replace the response with a longer list without checking which factors matter\
+**B)** Add several plausible factors to the list without checking which ones affect the question\
 **C)** Ask Claude to add examples while keeping the same two-factor conclusion\
 **D)** Accept the answer as a concise summary because the question was broad
 
@@ -272,9 +272,9 @@ Claude generates a customer FAQ with inconsistent formatting:
 - Questions 6-10: Plain text with 1-sentence answers
 - Questions 11-15: Italicized headings with medium answers
 
-**A)** Standardize the headings but leave answer depth inconsistent\
+**A)** Standardize headings and treat the differences in answer depth as an editorial choice\
 **B)** This is inconsistent and needs standardization\
-**C)** Rewrite every answer to the same length without checking whether key details are lost\
+**C)** Trim longer answers to match the shortest ones without checking whether key guidance is lost\
 **D)** Keep the variation because different answer lengths can help different readers
 
 <details>
@@ -294,10 +294,10 @@ Claude generates a customer FAQ with inconsistent formatting:
 
 You ask Claude about "our internal product roadmap priorities" without providing context, and no internal connector is enabled. What should you do?
 
-**A)** Provide an old roadmap and ask Claude to extrapolate current priorities\
-**B)** Use a plausible answer as a placeholder without clearly labeling it as unverified\
+**A)** Treat the last approved roadmap as current until someone confirms that priorities have changed\
+**B)** Use public launches to infer internal priority order without checking with the roadmap owner\
 **C)** Provide the relevant approved context or use an authorized connector\
-**D)** Ask Claude to infer likely priorities from public product announcements\
+**D)** Ask a colleague to infer internal priorities from public product announcements
 
 <details>
 <summary>Show Answer</summary>
@@ -318,9 +318,9 @@ You ask Claude about "our internal product roadmap priorities" without providing
 
 Claude is asked: "Should we use AI in our business?" Claude answers: "Yes, definitely. AI will solve all problems."
 
-**A)** Accept the conclusion if it is supported by one successful example\
-**B)** Ask Claude to make the recommendation more confident and concise\
-**C)** Focus on projected benefits and defer costs and risks until implementation\
+**A)** Recommend adoption if one successful example resembles the business, then evaluate broader fit during rollout\
+**B)** Ask Claude for a concise recommendation after listing benefits, leaving costs and risks for a later review\
+**C)** Compare projected benefits with implementation costs while deferring operational and fairness risks\
 **D)** This lacks nuance and is oversimplified
 
 <details>
@@ -341,9 +341,9 @@ Claude is asked: "Should we use AI in our business?" Claude answers: "Yes, defin
 Claude claims: "90% of AI projects fail in the first year." You're using this stat for a presentation.
 
 **A)** Find the original source for the 90% claim\
-**B)** Use the statistic if a second AI system produces the same figure\
-**C)** Cite Claude as the source and label the figure as an estimate\
-**D)** Replace the exact figure with "most projects" without checking the underlying claim
+**B)** Use a secondary article repeating the figure without tracing it to the original study\
+**C)** Cite the report where you encountered the figure and label it an industry estimate\
+**D)** Replace the percentage with "most projects" based on Claude's summary
 
 <details>
 <summary>Show Answer</summary>
@@ -362,10 +362,10 @@ Claude claims: "90% of AI projects fail in the first year." You're using this st
 
 Claude reviews a specialized business forecasting method and provides detailed feedback. The associate is not qualified to validate the underlying methodology.
 
-**A)** Ask Claude to critique its own review and rely on the revised version\
+**A)** Ask a second AI system to critique the review and rely on points where the systems agree\
 **B)** Claude might miss technical nuances a human expert would catch\
-**C)** Use the feedback for a low-stakes decision without consulting anyone\
-**D)** Treat the detailed review as reliable if its terminology matches the paper
+**C)** Apply feedback that aligns with familiar practice and set aside the rest without expert review\
+**D)** Check that the terminology appears in the paper and treat the methodological assessment as reliable
 
 <details>
 <summary>Show Answer</summary>
@@ -384,10 +384,10 @@ Claude reviews a specialized business forecasting method and provides detailed f
 
 Claude's market analysis relies on figures that are several years old for a rapidly changing sector.
 
-**A)** Keep the figures if they are from a reputable source, regardless of age\
-**B)** Remove all historical data rather than explain its relevance\
+**A)** Retain a reputable historical benchmark as current if recent years showed a similar trend\
+**B)** Replace the old figures with the latest available point without checking whether the data are comparable\
 **C)** Check whether more recent reliable data is needed for the decision\
-**D)** Update only the headline figure and retain the older comparison data
+**D)** Update the headline figure but retain older comparisons without dates or explanation
 
 <details>
 <summary>Show Answer</summary>
@@ -406,9 +406,9 @@ Claude's market analysis relies on figures that are several years old for a rapi
 
 Claude proposes a customer support solution assuming "all customers have internet and read English." You operate in a multilingual, low-bandwidth region.
 
-**A)** Pilot the solution in the best-connected, English-speaking customer segment first\
-**B)** Assume customers can use a family member's connection or translation\
-**C)** Add a note about translation while retaining the internet-only service design\
+**A)** Pilot the online English service with the best-connected segment and treat the results as representative\
+**B)** Offer translated instructions while assuming customers can reliably access the online service\
+**C)** Add language support but expect low-bandwidth customers to access the same online service\
 **D)** The solution ignores important constraints
 
 <details>
@@ -429,9 +429,9 @@ Claude proposes a customer support solution assuming "all customers have interne
 Claude provides one recommendation for handling a customer complaint. You need a decision but only have one perspective.
 
 **A)** Ask Claude for alternative perspectives and tradeoffs\
-**B)** Ask a colleague to choose between Claude's recommendation and one opposing view\
-**C)** Ask Claude to defend its recommendation before considering alternatives\
-**D)** Request three alternatives but compare them only on implementation cost
+**B)** Ask a colleague to choose between the recommendation and one opposing view without gathering other stakeholder needs\
+**C)** Request evidence for the recommendation first, then defer exploring alternatives\
+**D)** Request three alternatives and focus the comparison on implementation cost, leaving customer impact for later
 
 <details>
 <summary>Show Answer</summary>
@@ -450,10 +450,10 @@ Claude provides one recommendation for handling a customer complaint. You need a
 
 Claude provides a process for a specific customer scenario that contradicts your 5 years of real-world experience.
 
-**A)** Ask Claude to revise the process until it matches your usual practice\
+**A)** Ask Claude to revise the process toward your usual practice and adopt it if the wording is clear\
 **B)** Trust your domain experience; verify Claude's approach\
-**C)** Follow Claude's process if it is described clearly and consistently\
-**D)** Reject Claude's process because it conflicts with your past experience
+**C)** Check that Claude's process is internally consistent, then use it despite the discrepancy\
+**D)** Set aside Claude's process based on past experience without investigating the conflicting evidence
 
 <details>
 <summary>Show Answer</summary>
@@ -472,8 +472,8 @@ Claude provides a process for a specific customer scenario that contradicts your
 
 You receive Claude output that is detailed, well-formatted, comprehensive, well-written, and persuasive—but contains no sources.
 
-**A)** Verify only the central claim, since the rest is supporting detail\
-**B)** Use it for low-risk decisions because the writing is polished\
+**A)** Verify the central claim and assume supporting details follow from it\
+**B)** Use it for an internal recommendation because it will not be published externally\
 **C)** This output looks good but needs verification\
 **D)** Add a generic disclaimer and treat the content as sufficiently checked
 

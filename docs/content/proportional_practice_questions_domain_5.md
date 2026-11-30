@@ -13,10 +13,10 @@
 An operations associate needs a draft agenda for a one-time internal meeting. Which TWO actions demonstrate good Delegation and Description?
 
 **A)** Use a Claude chat to draft the agenda rather than setting up a reusable Project\
-**B)** Create a Project even though no reusable context or collaboration is needed\
-**C)** Ask Claude to distribute the agenda without checking attendees' needs\
+**B)** Set up a Project for a single draft, although no recurring context or collaboration is involved\
+**C)** Ask Claude to send the agenda based on a general meeting description without checking attendee needs\
 **D)** Describe the meeting purpose, audience, and desired agenda format\
-**E)** Use research mode to find public agendas and assume they fit the organization
+**E)** Search for public agendas and adapt one without first establishing the meeting's own objectives
 
 <details>
 <summary>Show Answer</summary>
@@ -46,10 +46,10 @@ Your team wants authorized members to use shared reference documents across recu
 Which sequence is appropriate?
 
 **A)** 2 → 3 → 5 → 4 → 1\
-**B)** 3 → 4 → 5 → 1 → 2\
+**B)** 3 → 2 → 5 → 1 → 4\
 **C)** 3 → 2 → 4 → 1 → 5\
-**D)** 2 → 4 → 3 → 5 → 1\
-**E)** 4 → 3 → 1 → 2 → 5
+**D)** 2 → 4 → 3 → 1 → 5\
+**E)** 2 → 3 → 4 → 5 → 1
 
 <details>
 <summary>Show Answer</summary>
@@ -70,10 +70,10 @@ Which sequence is appropriate?
 
 Your team is choosing among available Claude models for a task with quality, latency, and budget constraints. Which TWO actions are appropriate?
 
-**A)** Select the most capable model for every task regardless of cost\
+**A)** Default to the most capable model even when a less costly option may meet the task requirements\
 **B)** Match model capabilities to task complexity, quality needs, latency, and budget\
-**C)** Choose the fastest model and skip quality review if it completes the task\
-**D)** Use one model for every task to avoid evaluating alternatives\
+**C)** Choose the fastest model and check format completion while leaving content quality untested\
+**D)** Standardize on a single model and revisit the choice after a task visibly fails\
 **E)** Test available candidates on representative tasks and review output quality
 
 <details>
@@ -103,11 +103,11 @@ A consultant needs a briefing on recent public announcements and wants to inspec
 
 Which sequence is appropriate?
 
-**A)** 1 → 2 → 5 → 3 → 4\
-**B)** 5 → 2 → 3 → 1 → 4\
-**C)** 5 → 1 → 2 → 4 → 3\
+**A)** 1 → 5 → 2 → 3 → 4\
+**B)** 1 → 5 → 4 → 2 → 3\
+**C)** 1 → 5 → 4 → 2 → 3\
 **D)** 1 → 5 → 2 → 4 → 3\
-**E)** 2 → 5 → 1 → 4 → 3
+**E)** 1 → 5 → 3 → 2 → 4
 
 <details>
 <summary>Show Answer</summary>
@@ -128,10 +128,10 @@ Which sequence is appropriate?
 
 Your team needs Claude to describe product images. Which TWO actions are appropriate?
 
-**A)** Use any model and rely on prompt wording to enable image input\
+**A)** Choose a model based on text performance and rely on prompt wording to enable image input\
 **B)** Check current model capabilities and select one that supports image input\
-**C)** Use filenames as a substitute for inspecting the images\
-**D)** Treat generated image descriptions as verified product specifications\
+**C)** Use filenames and product labels as a substitute for checking what the images show\
+**D)** Treat image descriptions as verified product specifications unless details appear ambiguous\
 **E)** Test representative images and review the descriptions for accuracy
 
 <details>
@@ -184,10 +184,10 @@ Which sequence is appropriate?
 
 A trainer wants an editable handout displayed separately from the chat so it can be refined during a conversation. Which feature is a good fit?
 
-**A)** Export the first response and revise it outside Claude without further iteration\
+**A)** Export the first response and revise it outside Claude when ongoing iteration in the conversation is important\
 **B)** Create an Artifact for the handout\
-**C)** Put the handout in Project knowledge so it is treated as reference material\
-**D)** Ask Claude to keep the draft in the chat and scroll back to find each revision
+**C)** Store the draft as Project knowledge even though it is a deliverable rather than recurring reference material\
+**D)** Keep each revision in the chat and locate the latest version by searching the conversation
 
 <details>
 <summary>Show Answer</summary>
@@ -206,10 +206,10 @@ A trainer wants an editable handout displayed separately from the chat so it can
 
 A team drafts short internal status updates. Quality is acceptable with a faster, lower-cost model. What is the best model-selection approach?
 
-**A)** Keep the faster model because the current sample is acceptable, without measuring errors\
-**B)** Switch models based on one poor output rather than comparing representative tasks\
+**A)** Keep the faster model based on the current sample and defer quality monitoring until users report issues\
+**B)** Switch models after one poor output without comparing representative tasks\
 **C)** Use the faster model while checking that it meets the team's quality needs\
-**D)** Use the higher-cost model so the team has room to improve quality later
+**D)** Use the higher-cost model to preserve headroom even though the current model meets the stated needs
 
 <details>
 <summary>Show Answer</summary>
@@ -228,9 +228,9 @@ A team drafts short internal status updates. Quality is acceptable with a faster
 
 A team wants shared Projects with appropriate administrative controls. How should the associate evaluate available Claude plans?
 
-**A)** Assume project sharing automatically includes the administration features the organization needs\
-**B)** Choose a plan based on the number of users, then verify controls after purchase\
-**C)** Select the least expensive plan and manage missing controls through team guidance\
+**A)** Assume shared Projects include the needed administrative controls based on the feature description\
+**B)** Choose based on team size and defer access-control checks until procurement\
+**C)** Select the least expensive plan and compensate for unavailable controls with written guidance\
 **D)** Compare current plan features and organizational requirements, including access controls
 
 <details>
@@ -251,9 +251,9 @@ A team wants shared Projects with appropriate administrative controls. How shoul
 A basic model gives incomplete comparisons for a complicated, high-stakes planning task. What should the associate do?
 
 **A)** Test a more capable available model against the task's quality, speed, and cost needs\
-**B)** Move immediately to the most capable model and assume its conclusions need less review\
-**C)** Break the task into smaller prompts without assessing whether synthesis remains accurate\
-**D)** Re-prompt the basic model until the comparison is complete, without checking output quality
+**B)** Move to the most capable model and reduce review because it is designed for complex analysis\
+**C)** Split the task into smaller prompts without checking whether the final synthesis preserves the comparisons\
+**D)** Re-prompt the basic model until the response looks complete, without comparing it with source material
 
 <details>
 <summary>Show Answer</summary>
@@ -272,10 +272,10 @@ A basic model gives incomplete comparisons for a complicated, high-stakes planni
 
 A marketer needs Claude to draft copy using a specific approved product brief for one task. What should they do?
 
-**A)** Give Claude a general product description and ask it to fill gaps from its own knowledge\
+**A)** Give Claude a general product description and let it supplement the brief with likely current details\
 **B)** Provide the approved brief in the conversation and ask Claude to use it\
-**C)** Use a prior campaign that contains similar features as a substitute for the current brief\
-**D)** Provide the brief but review only tone, not whether claims match it
+**C)** Use an earlier campaign with similar features as the source for this task\
+**D)** Provide the brief and review style, assuming that source inclusion ensures claims are accurate
 
 <details>
 <summary>Show Answer</summary>
@@ -294,10 +294,10 @@ A marketer needs Claude to draft copy using a specific approved product brief fo
 
 A stakeholder wants a custom Claude integration with an internal application. The associate can identify the business need but is not qualified to design the integration. What is the best next step?
 
-**A)** Recommend a familiar integration pattern and ask developers to validate it later\
-**B)** Approve a small production pilot before the technical team reviews access and risks\
+**A)** Draft a familiar integration pattern as a proposal and ask developers to validate it\
+**B)** Start a limited production pilot before technical review of access and risks\
 **C)** Document the requirements and involve the appropriate developer or architect\
-**D)** Describe the business outcome only and leave implementation risks undocumented
+**D)** Document the business outcome but leave data flows and implementation risks unspecified
 
 <details>
 <summary>Show Answer</summary>
@@ -319,8 +319,8 @@ A stakeholder wants a custom Claude integration with an internal application. Th
 Claude's customer-service responses are inconsistent. Which TWO first steps are useful before changing models?
 
 **A)** Review whether the prompt states the task, audience, and constraints\
-**B)** Switch to the most capable model without testing other causes\
-**C)** Add all available reference material whether relevant or not\
+**B)** Switch to the most capable model before checking whether the prompt or inputs cause the inconsistency\
+**C)** Add a broad set of reference material to increase context, including sources unrelated to the task\
 **D)** Compare failures with successful cases and look for missing context or examples\
 **E)** Manually fix each response while leaving the recurring process unchanged
 
@@ -354,9 +354,9 @@ An associate's simple drafting workflow is slow because each request includes le
 Which sequence is appropriate?
 
 **A)** 5 → 3 → 4 → 1 → 2\
-**B)** 5 → 4 → 3 → 2 → 1\
+**B)** 5 → 4 → 3 → 1 → 2\
 **C)** 3 → 5 → 4 → 1 → 2\
-**D)** 3 → 4 → 5 → 1 → 2\
+**D)** 5 → 3 → 4 → 2 → 1\
 **E)** 4 → 3 → 1 → 5 → 2
 
 <details>
@@ -376,8 +376,8 @@ Which sequence is appropriate?
 
 An associate's long conversation no longer includes all the information needed for a new task. What is a practical next step?
 
-**A)** Keep the same conversation but repeat only the latest request\
-**B)** Copy the entire conversation into a new chat, including unrelated material\
+**A)** Restate the latest request and assume earlier details remain available\
+**B)** Copy the whole conversation into a new chat, including details unrelated to the new task\
 **C)** Ask Claude to continue from its last response and rely on earlier context remaining available\
 **D)** Start a focused conversation with a checked summary and relevant source material
 

@@ -12,11 +12,11 @@
 
 You need product copy for a specific audience and placement. Which TWO prompt details best demonstrate Description?
 
-**A)** Ask for the strongest possible claim, even if supporting evidence is not provided\
+**A)** Ask for a compelling claim based on the product description, then check whether support is available later\
 **B)** Specify the intended audience and what they need to understand\
-**C)** Request a persuasive tone without describing the copy's purpose or constraints\
+**C)** Request a persuasive tone and rely on Claude to infer the placement and required details\
 **D)** State the placement, desired length, and required output structure\
-**E)** Ask Claude to infer missing product details from the company name
+**E)** Ask Claude to fill gaps in the product details using information associated with the company
 
 <details>
 <summary>Show Answer</summary>
@@ -45,9 +45,9 @@ Your support team wants reusable, on-brand responses grounded in current product
 
 Which sequence is appropriate?
 
-**A)** 5 → 4 → 1 → 2 → 3\
+**A)** 5 → 2 → 3 → 4 → 1\
 **B)** 2 → 4 → 5 → 1 → 3\
-**C)** 4 → 2 → 3 → 5 → 1\
+**C)** 5 → 4 → 2 → 1 → 3\
 **D)** 2 → 5 → 4 → 1 → 3\
 **E)** 5 → 2 → 4 → 3 → 1
 
@@ -70,10 +70,10 @@ Which sequence is appropriate?
 
 You ask Claude to analyze sales data and "tell me what matters." Which TWO changes would make the task clearer?
 
-**A)** Ask for a longer answer without changing the request\
+**A)** Ask for a more detailed answer while keeping the decision and evaluation criteria unspecified\
 **B)** State which business decision or question the analysis should support\
-**C)** Ask Claude to identify every unusual value without defining relevance\
-**D)** Reformat the same data and keep the prompt unchanged\
+**C)** Ask Claude to flag outliers and treat them as important without defining relevance\
+**D)** Reformat the same data and rely on the new layout to clarify the question\
 **E)** Specify the desired comparisons, output structure, and supporting evidence
 
 <details>
@@ -128,10 +128,10 @@ Which sequence is appropriate?
 
 Claude drafts a marketing strategy, but the first version misses key requirements. Which TWO kinds of feedback are most useful for a targeted revision?
 
-**A)** Ask Claude to make it better without naming a problem\
+**A)** Ask Claude to make it more persuasive without tying the revision to a defined goal\
 **B)** Identify what works and what specific requirement is missing\
-**C)** Request a more persuasive tone without saying what the strategy needs to achieve\
-**D)** Start over without preserving useful parts of the draft\
+**C)** Request a more persuasive tone and give an example, but leave the missed requirements unaddressed\
+**D)** Replace the draft with a new version before identifying which parts already meet the requirements\
 **E)** Give actionable changes tied to the audience, evidence, or constraints
 
 <details>
@@ -185,9 +185,9 @@ Which sequence is appropriate?
 You need Claude to generate 10 different product taglines. What approach works?
 
 **A)** Ask for ten options with distinct approaches, such as benefit-led and emotional\
-**B)** Request a tagline and ask Claude to change one adjective for each version\
-**C)** Request ten taglines with the same benefit-led wording and choose the strongest\
-**D)** Ask for ten options, then select the first ten Claude generates
+**B)** Request ten options around one central benefit, varying the wording slightly\
+**C)** Request several approaches but keep the wording close to an existing tagline\
+**D)** Ask for ten options and select them in generation order without comparing distinctiveness
 
 <details>
 <summary>Show Answer</summary>
@@ -206,10 +206,10 @@ You need Claude to generate 10 different product taglines. What approach works?
 
 You ask Claude for facts about a competitor. Claude might hallucinate. How can you reduce that risk?
 
-**A)** Ask for confidence ratings and use high-confidence claims without checking them\
+**A)** Ask for confidence ratings and prioritize high-confidence claims for use without source checks\
 **B)** Ask Claude to cite sources; provide documents with correct information\
-**C)** Ask Claude to avoid speculation, without supplying evidence or verifying its claims\
-**D)** Provide a competitor's marketing page and treat all extracted claims as independently confirmed
+**C)** Ask Claude to avoid speculation and treat that instruction as adequate evidence for factual claims\
+**D)** Provide a competitor's marketing page and treat its claims as independent confirmation of product capabilities
 
 <details>
 <summary>Show Answer</summary>
@@ -228,10 +228,10 @@ You ask Claude for facts about a competitor. Claude might hallucinate. How can y
 
 You ask Claude for analysis in "clear format" but don't specify structure. Claude uses narrative paragraphs.
 
-**A)** Ask for more detail in the same narrative format, then reorganize it manually\
-**B)** Specify the headings but not how findings should be grouped or compared\
+**A)** Ask for more detail in paragraphs, then rely on readers to locate the key comparisons\
+**B)** Specify headings but leave Claude to decide how findings should be grouped and compared\
 **C)** Request specific format: bullet points, table, numbered list\
-**D)** Request a table for all content, including points that need explanation or nuance
+**D)** Put nuanced findings in a table without room for qualifications or explanatory notes
 
 <details>
 <summary>Show Answer</summary>
@@ -250,9 +250,9 @@ You ask Claude for analysis in "clear format" but don't specify structure. Claud
 
 You ask Claude: "Should we hire this candidate?" Claude responds: "Yes" with minimal explanation.
 
-**A)** Ask Claude to rank candidates, then use its ranking as a hiring recommendation\
-**B)** Request evidence for the recommendation but let Claude make the final selection\
-**C)** Ask the candidate to respond to Claude's conclusion before deciding\
+**A)** Ask Claude to rank candidates against the job criteria and treat the ranking as a recommendation\
+**B)** Request evidence and comparisons, then let Claude select the candidate\
+**C)** Ask the candidate to respond to Claude's conclusion and treat that response as the main validation\
 **D)** Ask for a comparison against job-related criteria with evidence, then have a human decide
 
 <details>
@@ -275,9 +275,9 @@ Your prompt works perfectly for 95% of cases but fails on edge cases (unusual fo
 What's the solution?
 
 **A)** Add edge case examples to your prompt\
-**B)** Increase detail in the general instructions without including examples of unusual inputs\
-**C)** Tune the prompt against the common cases only, since they account for most volume\
-**D)** Route every uncommon input to a human without tracking what causes the failures
+**B)** Expand general instructions but do not test them against examples of unusual inputs\
+**C)** Optimize for common cases and leave the known edge-case failures unmeasured\
+**D)** Route uncommon inputs to a person without recording patterns that could improve the workflow
 
 <details>
 <summary>Show Answer</summary>
@@ -296,10 +296,10 @@ What's the solution?
 
 You write a prompt to auto-generate customer emails, test it once, then deploy to all customers.
 
-**A)** Test a second typical request and use it as evidence the prompt generalizes\
+**A)** Test another typical request and use the result to infer performance on less common cases\
 **B)** Test with diverse inputs: edge cases, different customer types, various scenarios\
-**C)** Ask reviewers to inspect the prompt but not outputs from varied inputs\
-**D)** Deploy to one customer segment and treat the absence of complaints as validation
+**C)** Have reviewers inspect the prompt and approve it without testing varied outputs\
+**D)** Pilot with one customer segment and treat a lack of complaints as evidence of general reliability
 
 <details>
 <summary>Show Answer</summary>
@@ -318,10 +318,10 @@ You write a prompt to auto-generate customer emails, test it once, then deploy t
 
 A team repeatedly drafts meeting summaries with the same style, but each meeting has different notes. How should they provide the instructions?
 
-**A)** Put both the style instructions and meeting-specific notes in project instructions\
-**B)** Provide the notes each time but rely on conversation history for consistent style\
+**A)** Put style guidance and each meeting's notes in project instructions, replacing the notes as needed\
+**B)** Supply the notes each time and rely on conversation history to preserve style across separate chats\
 **C)** Put reusable style guidance in project instructions and provide each meeting's notes with the task\
-**D)** Save one meeting's notes as project knowledge and ask Claude to reuse them for future meetings
+**D)** Save an earlier meeting's notes as Project knowledge and use them as a template for future summaries
 
 <details>
 <summary>Show Answer</summary>
@@ -340,9 +340,9 @@ A team repeatedly drafts meeting summaries with the same style, but each meeting
 
 You have two versions of a prompt. How do you know which works better?
 
-**A)** Measure only completion time because quality is subjective\
-**B)** Ask the prompt author which version they prefer without independent review\
-**C)** Compare one output from each prompt and choose the one that reads more smoothly\
+**A)** Measure completion time and use it as a proxy for quality\
+**B)** Ask the prompt author to select a preferred version before testing it with other reviewers\
+**C)** Compare one output from each prompt and select the smoother one without checking accuracy\
 **D)** Define metrics: quality score, accuracy, speed, user satisfaction
 
 <details>
@@ -363,9 +363,9 @@ You have two versions of a prompt. How do you know which works better?
 An associate's recurring summary misses important details in several reviewed examples. How do they improve the workflow?
 
 **A)** Clarify requirements, add examples, request source references, and verify outputs\
-**B)** Add more examples based only on the cases already handled correctly\
-**C)** Ask Claude to explain its reasoning and trust the explanation for missing details\
-**D)** Ask reviewers to flag omissions without defining what details are required
+**B)** Add examples from successful cases without specifying the details that were omitted\
+**C)** Ask Claude to explain its reasoning and treat the explanation as evidence that no details are missing\
+**D)** Ask reviewers to flag omissions without defining required content or checking against the source
 
 <details>
 <summary>Show Answer</summary>
