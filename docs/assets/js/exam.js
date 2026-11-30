@@ -2,15 +2,22 @@ const examElement = document.getElementById('exam');
 const examIntro = document.getElementById('exam-intro');
 const storageWarning = document.getElementById('storage-warning');
 const storageKey = 'ccao-f-practice-exam-v2';
-const domainCounts = [21, 16, 15, 14, 12, 12, 10];
+const domainCounts = [20, 18, 17, 15, 15, 15];
 const domainNames = [
-    'Output Evaluation & Validation',
-    'Workflow Integration',
-    'Governance & Risk',
-    'Prompting & Task Execution',
-    'Product & Model Selection',
-    'Configuration & Knowledge',
-    'Troubleshooting & Optimization'
+    'Output Evaluation and Quality Control',
+    'Workflow Design and Integration',
+    'Responsible Use, Data Protection, and Governance',
+    'Task Definition and Prompting',
+    'Capability, Model, and Context Selection',
+    'Configuration and Knowledge Management'
+];
+const domainFluency = [
+    'Discernment',
+    'Delegation',
+    'Diligence',
+    'Description',
+    'Delegation and Description',
+    'Description and Diligence'
 ];
 const choices = ['A', 'B', 'C', 'D', 'E'];
 let questions = new Map();
@@ -323,7 +330,7 @@ function renderQuestion() {
         feedback.className = 'feedback';
         const topic = document.createElement('p');
         topic.className = 'question-topic';
-        topic.textContent = `Domain ${question.domain}: ${domainNames[question.domain - 1]} · Topic: ${question.title}`;
+        topic.textContent = `Domain ${question.domain}: ${domainNames[question.domain - 1]} · AI Fluency: ${domainFluency[question.domain - 1]} · Topic: ${question.title}`;
         const points = scoreQuestion(question, state.answers[state.index]);
         const result = document.createElement('h3');
         result.textContent = points === 1 ? 'Correct' : points > 0 ? 'Partially correct' : 'Incorrect';

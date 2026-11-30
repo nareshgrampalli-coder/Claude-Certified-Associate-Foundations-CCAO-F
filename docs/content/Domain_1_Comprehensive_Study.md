@@ -1,8 +1,17 @@
-# Domain 1: Output Evaluation & Validation (21% of Exam)
+# Domain 1: Output Evaluation and Quality Control (20% of Exam)
+
+> **AI Fluency connection: Discernment.** Assess, verify, and improve Claude's output before deciding whether it is fit to use.
+
+## Version 1.1 Blueprint Focus
+
+- Separate plausibility and fluency from factual accuracy; guard against automation bias.
+- Ground claims in source material, check citations, and use human review gates.
+- Diagnose hallucinations, sycophancy, missed edge cases, and instruction drift.
+- Define acceptance rubrics and scale verification to the consequences of error.
 
 ## 🎯 Why This Matters: The Foundation of Safe Claude Use
 
-**Domain 1 is the most heavily weighted at 21% of the exam.** This isn't coincidental—it represents the core responsibility when working with AI: evaluating whether the output is correct before you act on it.
+**Domain 1 is the most heavily weighted at 20% of the Version 1.1 blueprint.** This reflects the core responsibility when working with AI: evaluating whether output is correct before acting on it.
 
 The fundamental truth: **Claude can state incorrect information fluently and confidently.** Fluency is NOT accuracy. Your job is to judge whether outputs are reliable, complete, and appropriate before using them.
 

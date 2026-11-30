@@ -8,28 +8,28 @@ Independent study materials and practice for the Claude Certified Associate – 
 - [Review Anthropic's official certification page, exam guide, and prep courses](https://anthropic-partners.skilljar.com/page/partner-certifications)
 - [Take the practice exam](docs/pages/exam.html)
 - [Read the quick-start guide](docs/content/QUICK_START.md)
+- [Study the AI Fluency 4D Framework](docs/content/AI_Fluency_4D_Framework.md)
 
 The site lists domains by weight; its domain numbers do not follow the numbering in Anthropic's guide. The study pages linked from the home page are the current domain materials.
 
 ## Practice exam
 
-The independent practice exam lets you choose 5–100 questions in increments of five. It includes single-answer, select-two, and sequence-order practice items. Select-two items award partial credit for each correct selection. Submit an answer to see its explanation and domain/topic; the exam reports overall and per-domain scores. Progress is saved in local browser storage and can be paused, resumed, or reset on the same browser and device.
+The independent practice exam lets you choose 5–100 questions in increments of five from a 100-question bank aligned to the upcoming six-domain blueprint. It includes single-answer, select-two, and sequence-order practice items. Select-two items award partial credit for each correct selection. Submit an answer to see its explanation and domain/topic; the exam reports overall and per-domain scores. Progress is saved in local browser storage and can be paused, resumed, or reset on the same browser and device.
 
-The practice questions are not official or endorsed by Anthropic, and do not guarantee exam coverage or a passing result. Sequence-order items are supplementary practice and are not listed in the official exam guide's question formats. The practice exam is untimed, and its percentage is not comparable to the official scaled score. Use Anthropic's current exam guide for the official format and requirements.
+The practice questions are not official or endorsed by Anthropic, and do not guarantee exam coverage or a passing result. The practice exam is untimed, and its percentage is not comparable to the official scaled score. Version 1.1 of the official guide takes effect December 7, 2026; consult Anthropic's guide for the current format and requirements.
 
 ## Exam reference
 
-The currently linked exam guide describes multiple-choice and multiple-response questions, with each item stating how many responses to select. Check the [official certification page](https://anthropic-partners.skilljar.com/page/partner-certifications) for current timing, question count, and other requirements.
+The Version 1.1 guide takes effect December 7, 2026, and describes 70 items (60 scored, 10 unscored) in 120 minutes, with a passing scaled score of 720. Exams before that date use the Version 1.0 guide. Check the [official certification page](https://anthropic-partners.skilljar.com/page/partner-certifications) for updates.
 
 | Site domain | Focus | Weight |
 |---|---|---:|
-| 1 | Output Evaluation & Validation | 21% |
-| 2 | Workflow Integration | 16% |
-| 3 | Governance & Risk | 15% |
-| 4 | Prompting & Task Execution | 14% |
-| 5 | Product & Model Selection | 12% |
-| 6 | Configuration & Knowledge | 12% |
-| 7 | Troubleshooting & Optimization | 10% |
+| 1 | Output Evaluation and Quality Control | 20% |
+| 2 | Workflow Design and Integration | 18% |
+| 3 | Responsible Use, Data Protection, and Governance | 17% |
+| 4 | Task Definition and Prompting | 15% |
+| 5 | Capability, Model, and Context Selection | 15% |
+| 6 | Configuration and Knowledge Management | 15% |
 
 ## Project layout
 
@@ -51,7 +51,7 @@ docs/
   GITHUB_PAGES_SETUP.md            Deployment and troubleshooting notes
 ```
 
-The home page and practice exam use the seven `Domain_N_Comprehensive_Study.md` files and the seven proportional question banks. Other standalone documents are supplementary; some older collections overlap and are not the source for the randomized exam. Historical notes are kept under `docs/archive/`.
+The home page and practice exam use six `Domain_N_Comprehensive_Study.md` files and six proportional question banks. Other standalone documents are supplementary; some older collections use the previous seven-domain blueprint and are not the source for the randomized exam. Historical notes are kept under `docs/archive/`.
 
 ## GitHub Pages
 

@@ -1,4 +1,13 @@
-# Domain 5: Product & Model Selection (12% of Exam)
+# Domain 5: Capability, Model, and Context Selection (15% of Exam)
+
+> **AI Fluency connection: Delegation and Description.** Match the task to a suitable capability, model, and context, then give Claude what it needs to succeed.
+
+## Version 1.1 Blueprint Focus
+
+- Select Claude features and model tiers based on task complexity, quality, latency, and cost.
+- Decide when higher effort or extended thinking is justified; confirm current availability and limits.
+- Manage context budgets, prioritize relevant sources, and avoid burying critical information in long contexts.
+- Use deterministic tools such as calculators, databases, or code execution when they are better suited than generated text.
 
 ## 🎯 Why This Matters: Choosing the Right Tool
 

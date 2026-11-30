@@ -1,12 +1,16 @@
-﻿# Domain 2: Workflow Integration (16% of Exam)
+# Domain 2: Workflow Design and Integration (18% of Exam)
 
-**Practice: 16 questions**
+**Practice: 18 questions**
+
+**AI Fluency connection:** Delegation: decide what Claude should do, what people should do, and how work passes between them.
+
+---
 
 ## Question 1: Choosing Workflow Pattern
 
 **Format: Select two**
 
-Your marketing team creates customer case studies from interview notes. Customers approve drafts, a manager edits for brand consistency, and legal reviews claims. Which TWO workflow choices preserve effective human oversight?
+Your marketing team creates customer case studies from interview notes. Customers approve drafts, a manager edits for brand consistency, and legal reviews claims. Which TWO workflow choices demonstrate Delegation while preserving effective human oversight?
 
 **A)** Have Claude draft from approved notes, with the customer, manager, and legal reviewer retaining their review steps\
 **B)** Let Claude approve claims after legal reviews only the initial prompt\
@@ -19,7 +23,7 @@ Your marketing team creates customer case studies from interview notes. Customer
 
 **Correct Answers: A, C**
 
-**Explanation:** Claude can assist with drafting while people remain responsible for customer approval, brand consistency, and claims review. This is augmentation, not end-to-end automation.
+**Explanation:** Delegation assigns Claude the drafting work while people retain customer approval, brand consistency, and claims review. This is augmentation, not end-to-end automation.
 
 **Key Takeaway:** Augmentation = Claude handles routine parts, humans maintain control.
 
@@ -403,3 +407,45 @@ Your team tries using Claude but worries "won't it replace us?" What's the healt
 </details>
 
 ---
+
+## Question 17: User Complaints About Outputs
+
+Users say Claude outputs are unhelpful but other users are satisfied. What's happening?
+
+**A)** Roll back the workflow for all users before identifying what differs\
+**B)** Likely: different user contexts, expectations, or use cases. Analyze complaint patterns
+**C)** Interview only the satisfied users to learn which features are working\
+**D)** Standardize the prompt immediately, before checking whether complaints share a cause
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answer: B**
+
+**Explanation:** Categorize complaints: edge cases? Specific user groups? Particular input types? Use data to target improvements rather than broad changes.
+
+**Key Takeaway:** Analyze complaint patterns before making changes.
+
+</details>
+
+---
+
+## Question 18: Improving a Team Workflow
+
+A team has piloted a Claude-assisted meeting-summary workflow. Before recommending broader adoption, what should the associate do?
+
+**A)** Expand to the most enthusiastic users and collect informal feedback\
+**B)** Compare quality and time saved, collect feedback, and define review and escalation steps\
+**C)** Compare average completion time but leave output quality and responsibility unchanged\
+**D)** Set a scale-up date based on the pilot's best-performing week
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answer: B**
+
+**Explanation:** Evaluate the pilot against its goals, identify recurring problems, and define appropriate ownership and review before expanding the workflow.
+
+**Key Takeaway:** Use evidence and feedback to improve a workflow before wider adoption.
+
+</details>

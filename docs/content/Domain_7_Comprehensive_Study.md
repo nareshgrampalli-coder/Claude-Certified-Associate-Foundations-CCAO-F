@@ -1,5 +1,7 @@
 # Domain 7: Troubleshooting & Optimization (10% of Exam)
 
+> **Historical reference:** This guide belongs to the previous seven-domain blueprint. Its topics have been redistributed across the six current Version 1.1 domains; use the current guides linked from the [home page](../../index.html).
+
 ## 🎯 Why This Matters: When Claude Doesn't Work as Expected
 
 Domain 7 is about diagnosing and fixing problems when Claude isn't performing well. It's about understanding what went wrong and how to improve results.

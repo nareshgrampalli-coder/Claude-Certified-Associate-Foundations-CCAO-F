@@ -1,12 +1,16 @@
-﻿# Domain 6: Configuration & Knowledge (12% of Exam)
+# Domain 6: Configuration and Knowledge Management (15% of Exam)
 
-**Practice: 12 questions**
+**Practice: 15 questions**
+
+**AI Fluency connection:** Description and Diligence: configure reusable instructions and sources, then maintain and review them.
+
+---
 
 ## Question 1: Project Instructions vs Knowledge
 
 **Format: Select two**
 
-A team wants consistent response formatting and access to a reference handbook across conversations in one Project. Which TWO configuration choices fit those needs?
+A team wants consistent response formatting and access to a reference handbook across conversations in one Project. Which TWO configuration choices apply Description and Diligence?
 
 **A)** Put the handbook in project knowledge and assume it will enforce a response format\
 **B)** Put formatting guidance in project instructions\
@@ -19,7 +23,7 @@ A team wants consistent response formatting and access to a reference handbook a
 
 **Correct Answers: B, D**
 
-**Explanation:** Instructions guide behavior, while project knowledge supplies reference material. Test whether the configured responses actually follow the instructions and use the source appropriately.
+**Explanation:** Description makes the desired behavior explicit in instructions, while Diligence keeps reference material available and checks that it is used appropriately.
 
 **Key Takeaway:** Separate behavioral instructions from reference material.
 
@@ -307,3 +311,92 @@ Your Project uses an approved connector to reference team documents. A document 
 </details>
 
 ---
+
+## Question 13: Inefficient Repeated Work
+
+**Format: Sequence**
+
+Your team repeats the same context in a recurring workflow, and output quality varies. Arrange a practical improvement cycle:
+
+1. Measure the repeated effort and identify the causes of variation.
+2. Confirm which requirements and source materials are stable and approved.
+3. Configure reusable instructions and appropriate persistent context.
+4. Test the configuration on representative tasks, including edge cases.
+5. Monitor quality and update the configuration when requirements change.
+
+Which sequence is appropriate?
+
+**A)** 2 → 3 → 1 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 5 → 2 → 4\
+**D)** 3 → 2 → 4 → 5 → 1\
+**E)** 2 → 1 → 5 → 3 → 4
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answer: B**
+
+**Explanation:** Measure and stabilize requirements before configuring reuse; test the change and continue monitoring it. Automating an unstable process can make its problems harder to see.
+
+**Key Takeaway:** Reuse appropriate context for recurring work.
+
+</details>
+
+---
+
+## Question 14: Inconsistent Outputs
+
+**Format: Select two**
+
+Claude gives inconsistent responses to similar requests. Which TWO actions can help improve consistency?
+
+**A)** Treat any variation as proof the model is unsuitable\
+**B)** Clarify instructions and define the expected output criteria\
+**C)** Make the prompt longer while leaving the task open-ended\
+**D)** Pick a preferred answer and assume future responses will match it\
+**E)** Test representative cases and add approved examples where they clarify expectations
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answers: B, E**
+
+**Explanation:** Clear criteria and representative examples can reduce unwanted variation. Test them across relevant cases; some variability may remain and should be handled through review.
+
+**Key Takeaway:** Reduce variability through clearer specifications.
+
+</details>
+
+---
+
+## Question 15: Missing Project Knowledge
+
+**Format: Sequence**
+
+A Project response ignores a policy document the associate expected Claude to use. Arrange the troubleshooting steps:
+
+1. Confirm the current, approved policy is in the Project knowledge.
+2. Check whether the request clearly identifies the relevant policy or section.
+3. Ask a focused question and request source references if available.
+4. Compare the response with the actual policy and identify the gap.
+5. Update the source or instructions if needed, then retest.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 5 → 2 → 4\
+**D)** 3 → 2 → 4 → 1 → 5\
+**E)** 2 → 3 → 1 → 5 → 4
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answer: B**
+
+**Explanation:** Verify the source is available and relevant, ask a targeted question, compare the response with the source, then correct and retest the configuration. Repeated rephrasing cannot establish that the answer is grounded.
+
+**Key Takeaway:** Troubleshoot missing context before trusting the output.
+
+</details>

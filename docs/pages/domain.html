@@ -52,7 +52,7 @@
             const type = params.get('type');
             const content = document.getElementById('content');
 
-            if (!/^[1-7]$/.test(domain || '') || !['study', 'practice'].includes(type)) {
+            if (!/^[1-6]$/.test(domain || '') || !['study', 'practice'].includes(type)) {
                 content.textContent = 'Invalid domain or material type. Return home and select a domain.';
                 return;
             }

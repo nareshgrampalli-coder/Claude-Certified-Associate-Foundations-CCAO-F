@@ -1,12 +1,16 @@
-﻿# Domain 1: Output Evaluation & Validation (21% of Exam)
+# Domain 1: Output Evaluation and Quality Control (20% of Exam)
 
-**Practice: 21 questions**
+**Practice: 20 questions**
+
+**AI Fluency connection:** Discernment: evaluate, challenge, and refine Claude output before relying on it.
+
+---
 
 ## Question 1: Hallucination Detection
 
 **Format: Select two**
 
-You ask Claude to analyze competitor pricing for five companies. It provides exact prices and source names, but you supplied no documents. Which TWO actions are appropriate before using the analysis?
+You ask Claude to analyze competitor pricing for five companies. It provides exact prices and source names, but you supplied no documents. Which TWO actions demonstrate Discernment before using the analysis?
 
 **A)** Treat agreement across multiple Claude responses as independent confirmation\
 **B)** Verify each material price against a current, authoritative source\
@@ -19,7 +23,7 @@ You ask Claude to analyze competitor pricing for five companies. It provides exa
 
 **Correct Answers: B, D**
 
-**Explanation:** Verify specific, decision-relevant prices against authoritative sources and make unsupported claims visible rather than presenting them as facts. Multiple generated answers are not independent evidence.
+**Explanation:** Discernment means evaluating the evidence, not the fluency of the response. Verify specific, decision-relevant prices against authoritative sources and make unsupported claims visible rather than presenting them as facts. Multiple generated answers are not independent evidence.
 
 **Risk Level:** HIGH
 
@@ -29,42 +33,7 @@ You ask Claude to analyze competitor pricing for five companies. It provides exa
 
 ---
 
-## Question 2: Detecting Output Bias
-
-**Format: Sequence**
-
-Claude assesses whether a company should use AI for hiring. Order these review steps from initial setup to final recommendation:
-
-1. Define evidence-based criteria for benefits, risks, and affected groups.
-2. Identify the claims and assumptions in Claude's analysis.
-3. Verify material claims using reliable sources and relevant expertise.
-4. Compare the depth and evidence for benefits against risks and limitations.
-5. Revise the recommendation to address supported findings and gaps.
-
-Which sequence is appropriate?
-
-**A)** 2 → 3 → 1 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 4 → 2 → 5 → 3\
-**D)** 3 → 2 → 4 → 1 → 5\
-**E)** 2 → 1 → 5 → 4 → 3
-
-<details>
-<summary>Show Answer</summary>
-
-**Correct Answer: B**
-
-**Explanation:** Set review criteria first, inspect the analysis, verify its claims, assess balance and evidence, then revise the recommendation. Equal paragraph counts are not a substitute for evidence-based evaluation.
-
-**Fix:** Ask for an evidence-based assessment of both benefits and risks, then verify it.
-
-**Key Takeaway:** Watch the ratio—emphasis reveals bias.
-
-</details>
-
----
-
-## Question 3: Fact-Checking Statistics
+## Question 2: Fact-Checking Statistics
 
 **Format: Select two**
 
@@ -91,7 +60,7 @@ Claude reports that "73% of organizations improved productivity by 40%" and cite
 
 ---
 
-## Question 4: Identifying Incompleteness
+## Question 3: Identifying Incompleteness
 
 **Format: Sequence**
 
@@ -126,7 +95,7 @@ Which sequence is appropriate?
 
 ---
 
-## Question 5: Consistency Verification
+## Question 4: Consistency Verification
 
 **Format: Select two**
 
@@ -151,7 +120,7 @@ In one document, Claude gives two different context-window figures for the same 
 
 ---
 
-## Question 6: Format and Readability
+## Question 5: Format and Readability
 
 **Format: Sequence**
 
@@ -184,7 +153,7 @@ Which sequence is appropriate?
 
 ---
 
-## Question 7: Verification by Risk - Low Stakes
+## Question 6: Verification by Risk - Low Stakes
 
 You're using Claude to brainstorm creative ideas for a company outing. Claude suggests renting a yacht from Monaco.
 
@@ -206,7 +175,7 @@ You're using Claude to brainstorm creative ideas for a company outing. Claude su
 
 ---
 
-## Question 8: Verification by Risk - High Stakes
+## Question 7: Verification by Risk - High Stakes
 
 Claude proposes a legal strategy for a $5M contract dispute. Claude cites: "Smith v. Jones (2019) established NDAs cannot be enforced post-employment."
 
@@ -230,7 +199,7 @@ Claude proposes a legal strategy for a $5M contract dispute. Claude cites: "Smit
 
 ---
 
-## Question 9: Detecting Outdated Information
+## Question 8: Detecting Outdated Information
 
 Claude describes its "latest features" without citing a current product source. The response could be based on older model knowledge.
 
@@ -252,7 +221,7 @@ Claude describes its "latest features" without citing a current product source. 
 
 ---
 
-## Question 10: Identifying When to Request Sources
+## Question 9: Identifying When to Request Sources
 
 Claude provides 15 specific competitor capability claims, but gives no verifiable sources. What is the best next step?
 
@@ -274,7 +243,7 @@ Claude provides 15 specific competitor capability claims, but gives no verifiabl
 
 ---
 
-## Question 11: Detecting Oversimplification
+## Question 10: Detecting Oversimplification
 
 Claude is asked about software engineering productivity factors and answers: "Use better developers and tools. That's it."
 
@@ -296,7 +265,7 @@ Claude is asked about software engineering productivity factors and answers: "Us
 
 ---
 
-## Question 12: Format Consistency Issues
+## Question 11: Format Consistency Issues
 
 Claude generates a customer FAQ with inconsistent formatting:
 - Questions 1-5: Bold headings with detailed answers
@@ -321,7 +290,7 @@ Claude generates a customer FAQ with inconsistent formatting:
 
 ---
 
-## Question 13: Recognizing Context Limitations
+## Question 12: Recognizing Context Limitations
 
 You ask Claude about "our internal product roadmap priorities" without providing context, and no internal connector is enabled. What should you do?
 
@@ -345,7 +314,7 @@ You ask Claude about "our internal product roadmap priorities" without providing
 
 ---
 
-## Question 14: Evaluating Nuance Levels
+## Question 13: Evaluating Nuance Levels
 
 Claude is asked: "Should we use AI in our business?" Claude answers: "Yes, definitely. AI will solve all problems."
 
@@ -367,7 +336,7 @@ Claude is asked: "Should we use AI in our business?" Claude answers: "Yes, defin
 
 ---
 
-## Question 15: Spot-Checking Statistics
+## Question 14: Spot-Checking Statistics
 
 Claude claims: "90% of AI projects fail in the first year." You're using this stat for a presentation.
 
@@ -389,7 +358,7 @@ Claude claims: "90% of AI projects fail in the first year." You're using this st
 
 ---
 
-## Question 16: Evaluating Expertise Claims
+## Question 15: Evaluating Expertise Claims
 
 Claude reviews a specialized business forecasting method and provides detailed feedback. The associate is not qualified to validate the underlying methodology.
 
@@ -411,7 +380,7 @@ Claude reviews a specialized business forecasting method and provides detailed f
 
 ---
 
-## Question 17: Information Freshness Check
+## Question 16: Information Freshness Check
 
 Claude's market analysis relies on figures that are several years old for a rapidly changing sector.
 
@@ -433,7 +402,7 @@ Claude's market analysis relies on figures that are several years old for a rapi
 
 ---
 
-## Question 18: Recognizing Assumptions
+## Question 17: Recognizing Assumptions
 
 Claude proposes a customer support solution assuming "all customers have internet and read English." You operate in a multilingual, low-bandwidth region.
 
@@ -455,7 +424,7 @@ Claude proposes a customer support solution assuming "all customers have interne
 
 ---
 
-## Question 19: Comparing Multiple Perspectives
+## Question 18: Comparing Multiple Perspectives
 
 Claude provides one recommendation for handling a customer complaint. You need a decision but only have one perspective.
 
@@ -477,7 +446,7 @@ Claude provides one recommendation for handling a customer complaint. You need a
 
 ---
 
-## Question 20: Validation Against Real Experience
+## Question 19: Validation Against Real Experience
 
 Claude provides a process for a specific customer scenario that contradicts your 5 years of real-world experience.
 
@@ -499,7 +468,7 @@ Claude provides a process for a specific customer scenario that contradicts your
 
 ---
 
-## Question 21: Final Synthesis - Format vs Content
+## Question 20: Final Synthesis - Format vs Content
 
 You receive Claude output that is detailed, well-formatted, comprehensive, well-written, and persuasive—but contains no sources.
 
@@ -520,5 +489,3 @@ You receive Claude output that is detailed, well-formatted, comprehensive, well-
 **Key Takeaway:** Don't be fooled by polish. Always verify before acting.
 
 </details>
-
----

@@ -1,12 +1,16 @@
-﻿# Domain 3: Governance & Risk (15% of Exam)
+# Domain 3: Responsible Use, Data Protection, and Governance (17% of Exam)
 
-**Practice: 15 questions**
+**Practice: 17 questions**
+
+**AI Fluency connection:** Diligence: apply privacy, safety, policy, accountability, and review obligations throughout the work.
+
+---
 
 ## Question 1: Identifying Ethical Risks
 
 **Format: Select two**
 
-Your company is considering Claude-assisted employee performance reviews. Which TWO safeguards are appropriate?
+Your company is considering Claude-assisted employee performance reviews. Which TWO safeguards demonstrate Diligence?
 
 **A)** Use Claude's output as the final rating when it matches the manager's first impression\
 **B)** Keep accountable managers responsible for reviewing evidence and making consequential judgments\
@@ -19,7 +23,7 @@ Your company is considering Claude-assisted employee performance reviews. Which 
 
 **Correct Answers: B, D**
 
-**Explanation:** Performance reviews affect careers and compensation, so accountable humans must evaluate the evidence. Testing for accuracy and disparate effects helps identify risks that a consent form alone cannot resolve.
+**Explanation:** Diligence requires attention to impact and accountability. Performance reviews affect careers and compensation, so accountable humans must evaluate the evidence. Testing for accuracy and disparate effects helps identify risks that a consent form alone cannot resolve.
 
 **Rule:** Use Claude for drafts, humans for consequential decisions about people.
 
@@ -379,3 +383,61 @@ Your company deploys Claude to critical business workflows. Who should oversee i
 </details>
 
 ---
+
+## Question 16: Detecting Output Bias
+
+**Format: Sequence**
+
+Claude assesses whether a company should use AI for hiring. Order these review steps from initial setup to final recommendation:
+
+1. Define evidence-based criteria for benefits, risks, and affected groups.
+2. Identify the claims and assumptions in Claude's analysis.
+3. Verify material claims using reliable sources and relevant expertise.
+4. Compare the depth and evidence for benefits against risks and limitations.
+5. Revise the recommendation to address supported findings and gaps.
+
+Which sequence is appropriate?
+
+**A)** 2 → 3 → 1 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 4 → 2 → 5 → 3\
+**D)** 3 → 2 → 4 → 1 → 5\
+**E)** 2 → 1 → 5 → 4 → 3
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answer: B**
+
+**Explanation:** Set review criteria first, inspect the analysis, verify its claims, assess balance and evidence, then revise the recommendation. Equal paragraph counts are not a substitute for evidence-based evaluation.
+
+**Fix:** Ask for an evidence-based assessment of both benefits and risks, then verify it.
+
+**Key Takeaway:** Watch the ratio—emphasis reveals bias.
+
+</details>
+
+---
+
+## Question 17: Incorrect Customer-Facing Output
+
+**Format: Select two**
+
+An associate finds an incorrect product claim in an AI-assisted customer update. Which TWO actions are appropriate?
+
+**A)** Add a disclaimer to future messages but leave the incorrect claim uncorrected\
+**B)** Correct the claim and verify the replacement against approved sources\
+**C)** Wait for a customer complaint before reviewing the affected message\
+**D)** Correct the current message but leave the process unchanged even if the error was recurrent\
+**E)** Review the workflow and add an appropriate check to reduce recurrence
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answers: B, E**
+
+**Explanation:** Correct and verify the claim, follow the organization's process if it was already sent, and address recurring causes with appropriate review controls.
+
+**Key Takeaway:** Controls reduce hallucination risk but do not eliminate it.
+
+</details>

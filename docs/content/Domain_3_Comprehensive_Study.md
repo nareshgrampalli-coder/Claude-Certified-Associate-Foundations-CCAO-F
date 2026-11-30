@@ -1,4 +1,13 @@
-# Domain 3: Governance & Risk (15% of Exam)
+# Domain 3: Responsible Use, Data Protection, and Governance (17% of Exam)
+
+> **AI Fluency connection: Diligence.** Protect people and information, follow applicable rules, and retain responsibility for outcomes.
+
+## Version 1.1 Blueprint Focus
+
+- Classify data before use; protect PII, confidential information, and regulated data.
+- Align work with organizational guardrails, applicable copyright rules, and Anthropic's Acceptable Use Policy.
+- Keep humans accountable and disclose AI assistance where policy, law, or context requires it.
+- Apply stronger controls to consequential legal, financial, medical, and HR uses.
 
 ## 🎯 Why This Matters: Using Claude Responsibly
 

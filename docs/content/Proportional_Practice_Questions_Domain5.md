@@ -1,12 +1,16 @@
-﻿# Domain 5: Product & Model Selection (12% of Exam)
+# Domain 5: Capability, Model, and Context Selection (15% of Exam)
 
-**Practice: 12 questions**
+**Practice: 15 questions**
+
+**AI Fluency connection:** Delegation and Description: match tasks to Claude capabilities, models, tools, and available context.
+
+---
 
 ## Question 1: Selecting Chat for a One-Time Task
 
 **Format: Select two**
 
-An operations associate needs a draft agenda for a one-time internal meeting. Which TWO actions are appropriate?
+An operations associate needs a draft agenda for a one-time internal meeting. Which TWO actions demonstrate good Delegation and Description?
 
 **A)** Start with a Claude chat and provide the meeting purpose and audience\
 **B)** Create a Project even though no reusable context or collaboration is needed\
@@ -19,7 +23,7 @@ An operations associate needs a draft agenda for a one-time internal meeting. Wh
 
 **Correct Answers: A, D**
 
-**Explanation:** A chat is a proportionate starting point for a one-off draft. Give it relevant context, then review the result before sharing; extra product features do not replace that review.
+**Explanation:** Delegation matches the one-off draft to an appropriate capability; Description supplies the meeting context. Review the result before sharing—extra product features do not replace that review.
 
 **Key Takeaway:** Choose the simplest feature that fits the task.
 
@@ -307,3 +311,83 @@ A stakeholder wants a custom Claude integration with an internal application. Th
 </details>
 
 ---
+
+## Question 13: Poor Output Quality
+
+**Format: Select two**
+
+Claude's customer-service responses are inconsistent. Which TWO first steps are useful before changing models?
+
+**A)** Review whether the prompt states the task, audience, and constraints\
+**B)** Switch to the most capable model without testing other causes\
+**C)** Add all available reference material whether relevant or not\
+**D)** Compare failures with successful cases and look for missing context or examples\
+**E)** Manually fix each response while leaving the recurring process unchanged
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answers: A, D**
+
+**Explanation:** Diagnose the failure pattern and check whether instructions and context are adequate before changing models. Unfocused extra context or manual repair alone may not fix a repeatable root cause.
+
+**Diagnostic questions:** Are instructions specific? Do you provide examples? Is context complete?
+
+**Key Takeaway:** Improve prompts before changing tools.
+
+</details>
+
+---
+
+## Question 14: Slow Drafting Workflow
+
+**Format: Sequence**
+
+An associate's simple drafting workflow is slow because each request includes lengthy background. Arrange these optimization steps:
+
+1. Measure the current time and define the minimum quality requirements.
+2. Remove context unrelated to the task while preserving necessary information.
+3. Test suitable available models or workflow settings on representative tasks.
+4. Compare speed and output quality, including review effort.
+5. Adopt the change only if it meets requirements, then monitor results.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 2 → 5 → 4\
+**D)** 3 → 2 → 4 → 1 → 5\
+**E)** 2 → 3 → 1 → 4 → 5
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answer: B**
+
+**Explanation:** Establish a baseline, remove irrelevant context, test possible changes, compare both efficiency and quality, and monitor the result. Cutting necessary review criteria is not a safe optimization.
+
+**Key Takeaway:** Improve efficiency without abandoning quality checks.
+
+</details>
+
+---
+
+## Question 15: Context Window Exceeded
+
+An associate's long conversation no longer includes all the information needed for a new task. What is a practical next step?
+
+**A)** Ask Claude to continue from its last response and rely on earlier context remaining available\
+**B)** Start a focused conversation with a checked summary and relevant source material\
+**C)** Keep the same conversation but repeat only the latest request\
+**D)** Copy the entire conversation into a new chat, including unrelated material
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answer: B**
+
+**Explanation:** Context limits and conversation history can affect what is available. Carry forward verified essentials and provide the relevant source material again.
+
+**Key Takeaway:** Monitor and manage context usage.
+
+</details>

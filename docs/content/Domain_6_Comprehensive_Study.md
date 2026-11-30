@@ -1,4 +1,13 @@
-# Domain 6: Configuration & Knowledge (12% of Exam)
+# Domain 6: Configuration and Knowledge Management (15% of Exam)
+
+> **AI Fluency connection: Description and Diligence.** Configure reusable behavior and maintain the accuracy, authorization, and freshness of its sources.
+
+## Version 1.1 Blueprint Focus
+
+- Set up Projects, custom instructions, shared knowledge, and connector access for a defined use case.
+- Use Skills to package repeatable instructions and Artifacts for structured deliverables where appropriate.
+- Maintain source ownership, versioning, permissions, and a review schedule.
+- Detect stale or conflicting knowledge and configuration sprawl; test changes and monitor for drift.
 
 ## 🎯 Why This Matters: Setting Claude Up Right
 

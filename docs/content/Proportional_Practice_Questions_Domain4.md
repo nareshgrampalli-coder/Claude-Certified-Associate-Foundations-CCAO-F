@@ -1,12 +1,16 @@
-﻿# Domain 4: Prompting & Task Execution (14% of Exam)
+# Domain 4: Task Definition and Prompting (15% of Exam)
 
-**Practice: 14 questions**
+**Practice: 15 questions**
+
+**AI Fluency connection:** Description: clearly communicate the task, context, constraints, and desired output.
+
+---
 
 ## Question 1: Clarity in Instructions
 
 **Format: Select two**
 
-You need product copy for a specific audience and placement. Which TWO prompt details are most useful to add?
+You need product copy for a specific audience and placement. Which TWO prompt details best demonstrate Description?
 
 **A)** Ask for the strongest possible claim, even if supporting evidence is not provided\
 **B)** Specify the intended audience and what they need to understand\
@@ -19,7 +23,7 @@ You need product copy for a specific audience and placement. Which TWO prompt de
 
 **Correct Answers: B, D**
 
-**Explanation:** The audience and intended placement help Claude tailor the content and format. Keep factual claims grounded in supplied or verified evidence rather than asking Claude to invent missing product details.
+**Explanation:** Description makes the audience, intended placement, and expected format clear so Claude can tailor the content. Keep factual claims grounded in supplied or verified evidence rather than asking Claude to invent missing product details.
 
 **Key Takeaway:** Specific instructions → better outputs.
 
@@ -353,3 +357,23 @@ You have two versions of a prompt. How do you know which works better?
 </details>
 
 ---
+
+## Question 15: Prompt Engineering for Better Accuracy
+
+An associate's recurring summary misses important details in several reviewed examples. How do they improve the workflow?
+
+**A)** Add more examples based only on the cases already handled correctly\
+**B)** Clarify requirements, add examples, request source references, and verify outputs\
+**C)** Ask Claude to explain its reasoning and trust the explanation for missing details\
+**D)** Ask reviewers to flag omissions without defining what details are required
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Answer: B**
+
+**Explanation:** Test clearer instructions and examples on representative material and compare the summaries with their sources. Ask for supporting references where useful, but verify them independently.
+
+**Key Takeaway:** Iterative prompt improvement reduces errors.
+
+</details>

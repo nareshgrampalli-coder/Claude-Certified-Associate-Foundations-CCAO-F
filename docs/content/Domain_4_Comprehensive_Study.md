@@ -1,4 +1,13 @@
-# Domain 4: Prompting & Task Execution (14% of Exam)
+# Domain 4: Task Definition and Prompting (15% of Exam)
+
+> **AI Fluency connection: Description.** Explain the task, context, constraints, and desired outcome so Claude can respond appropriately.
+
+## Version 1.1 Blueprint Focus
+
+- Structure prompts with roles, objectives, context, steps, and explicit constraints.
+- Use XML tags, schemas, and examples when they make instructions easier to follow.
+- Diagnose ambiguity and refine prompts based on specific output failures.
+- State what Claude should do when information is missing or uncertain, including when to say "I don't know."
 
 ## 🎯 Why This Matters: Getting Better Results From Claude
 

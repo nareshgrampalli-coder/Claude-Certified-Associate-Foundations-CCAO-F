@@ -1,6 +1,6 @@
 # CCAO-F study quick start
 
-Use this guide alongside Anthropic's official material. The [home page](../../index.html) links to the seven domain study guides, their proportional practice questions, and the 100-question practice exam.
+Use this guide alongside Anthropic's official material. The [home page](../../index.html) links to the six domain study guides, their proportional practice questions, the AI Fluency 4D Framework guide, and the 100-question practice exam.
 
 ## 1. Check the official requirements
 
@@ -8,19 +8,19 @@ Start with Anthropic's [certification page and current exam guide](https://anthr
 
 ## 2. Study by the site's weighted domain list
 
-The site numbers domains by exam weight, not by the numbering in Anthropic's guide. Use the names and percentages below to find each domain on the home page.
+This site orders the Version 1.1 domains by weight. The new guide takes effect December 7, 2026; use Anthropic's official guide if sitting an exam before then.
+The [AI Fluency 4D Framework](AI_Fluency_4D_Framework.md) guide explains Delegation, Description, Discernment, and Diligence and how they connect to the domains.
 
 | Site domain | Focus | Weight |
 |---|---|---:|
-| 1 | Output Evaluation & Validation | 21% |
-| 2 | Workflow Integration | 16% |
-| 3 | Governance & Risk | 15% |
-| 4 | Prompting & Task Execution | 14% |
-| 5 | Product & Model Selection | 12% |
-| 6 | Configuration & Knowledge | 12% |
-| 7 | Troubleshooting & Optimization | 10% |
+| 1 | Output Evaluation and Quality Control | 20% |
+| 2 | Workflow Design and Integration | 18% |
+| 3 | Responsible Use, Data Protection, and Governance | 17% |
+| 4 | Task Definition and Prompting | 15% |
+| 5 | Capability, Model, and Context Selection | 15% |
+| 6 | Configuration and Knowledge Management | 15% |
 
-For each domain, read its comprehensive study guide, attempt its practice questions before revealing answers, and review the explanations. Pay extra attention to higher-weight domains, while covering all seven.
+For each domain, read its comprehensive study guide, attempt its practice questions before revealing answers, and review the explanations. Pay extra attention to higher-weight domains, while covering all six.
 
 ## 3. Use a repeatable study loop
 
@@ -32,7 +32,7 @@ For each domain, read its comprehensive study guide, attempt its practice questi
 
 ## 4. Take the randomized practice exam
 
-Choose an exam length from 5 to 100 questions in multiples of five. The practice exam includes single-answer, select-two, and sequence-order items. Select-two items award partial credit for each correct selection. Sequence-order items are supplementary practice; the official exam guide currently describes multiple-choice and multiple-response questions. After each submission, the practice exam shows an explanation and the question's domain/topic, then reports an overall score and domain breakdown. You can pause, resume, or reset it; saved progress remains in local browser storage on that device.
+Choose an exam length from 5 to 100 questions in multiples of five (the default is 5). The practice bank includes single-answer, select-two, and sequence-order items; select-two items award partial credit for each correct selection. The sequence-order items are additional practice, and the actual exam formats are determined by Anthropic's current guide. After each submission, the practice exam shows an explanation and the question's domain/topic and AI Fluency connection, then reports an overall score and domain breakdown. You can pause, resume, or reset it; saved progress remains in local browser storage on that device.
 
 Treat the result as a learning signal, not a pass prediction. The practice exam is untimed and its score does not convert to Anthropic's scaled passing score. Review the current official guide and prep courses for the actual format.
 

@@ -1,4 +1,13 @@
-# Domain 2: Workflow Integration (16% of Exam)
+# Domain 2: Workflow Design and Integration (18% of Exam)
+
+> **AI Fluency connection: Delegation.** Decide which steps Claude can perform, which need collaboration, and which require human judgment.
+
+## Version 1.1 Blueprint Focus
+
+- Decompose complex work into sequenced tasks, prompts, and review points.
+- Choose appropriate automation or human-AI collaboration for each step.
+- Build repeatable templates, Projects, and clear handoffs for team consistency.
+- Use feedback loops to diagnose degraded outputs and changing requirements.
 
 ## 🎯 Why This Matters: Building Claude Into Your Work
 
