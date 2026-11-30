@@ -167,3 +167,178 @@ remaining data use are authorized under organizational policy.
 and human accountability for protecting information.
 
 </details>
+
+### Question 5: Delegation
+
+A financial analyst needs to reconcile a set of figures and explain the
+results to a client. Which division of work is most appropriate?
+
+**A)** Let Claude calculate and approve the final figures without review.
+
+**B)** Have Claude choose the figures that best support the client's position.
+
+**C)** Use a reliable calculation tool for the arithmetic, let Claude help
+draft an explanation, and have the analyst verify and approve it.
+
+**D)** Ask Claude to estimate any missing numbers and send the report.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: C.** Delegation matches each step to an appropriate tool or
+person and retains human ownership of the final result.
+
+</details>
+
+### Question 6: Delegation
+
+A team is designing an AI-assisted support workflow. Which step should it
+take first when deciding what to delegate?
+
+**A)** Break the workflow into tasks and assess their risks, required expertise,
+and review needs.
+
+**B)** Automate every step that Claude can perform.
+
+**C)** Remove human review to make the workflow consistent.
+
+**D)** Choose the fastest model before identifying the work.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: A.** Decomposition helps identify suitable AI tasks and
+where human judgment or approval is necessary.
+
+</details>
+
+### Question 7: Description
+
+A team needs Claude to extract fields from invoices, but some invoices may
+omit a purchase order number. Which instruction best handles the uncertainty?
+
+**A)** Infer the number from the supplier name.
+
+**B)** Return the requested fields in the specified structure and mark the
+purchase order number as missing when it is absent.
+
+**C)** Skip invoices that appear incomplete without reporting them.
+
+**D)** Return a plausible number so the output is always complete.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: B.** Description includes the desired structure and
+explicit instructions for missing information, rather than inviting guesses.
+
+</details>
+
+### Question 8: Description
+
+Claude's draft does not match the team's preferred tone. Which revision
+provides the most useful direction?
+
+**A)** Say only, "Try again."
+
+**B)** Ask for a better answer without describing the audience.
+
+**C)** Provide an approved example and specify the audience, tone, and length.
+
+**D)** Ask Claude to choose the tone without any context.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: C.** Concrete constraints and a relevant example communicate
+the desired result more clearly than vague feedback.
+
+</details>
+
+### Question 9: Discernment
+
+A draft summary accurately quotes a policy but omits an exception that affects
+the intended reader. What should the reviewer do?
+
+**A)** Accept it because the quoted text is accurate.
+
+**B)** Remove the citation so the omission is less noticeable.
+
+**C)** Ask Claude to make the summary more persuasive.
+
+**D)** Compare the summary with the full policy, add the relevant exception,
+and verify the revision.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: D.** Discernment checks completeness and relevance as well
+as factual accuracy.
+
+</details>
+
+### Question 10: Discernment
+
+Claude agrees with a manager's preferred interpretation even though supplied
+evidence contradicts it. Which response best addresses this failure?
+
+**A)** Ask for a source-grounded comparison of alternatives and independently
+check the conflicting evidence.
+
+**B)** Treat agreement with the manager as confirmation.
+
+**C)** Remove the conflicting evidence and regenerate the answer.
+
+**D)** Choose whichever answer sounds most confident.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: A.** Challenging a potentially sycophantic response and
+checking the evidence are key parts of Discernment.
+
+</details>
+
+### Question 11: Diligence
+
+A team uses Claude to help prepare a consequential hiring recommendation.
+Which safeguard best demonstrates Diligence?
+
+**A)** Let Claude make the final decision if its explanation sounds reasonable.
+
+**B)** Keep an accountable human decision-maker and review the evidence and
+potentially unfair effects against job-related criteria.
+
+**C)** Hide the use of AI regardless of applicable disclosure requirements.
+
+**D)** Assess only whether the output uses a professional tone.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: B.** Diligence requires accountability and attention to
+fairness and consequences, especially for decisions affecting people.
+
+</details>
+
+### Question 12: Diligence
+
+A shared Project contains an outdated policy and is still accessible to a
+former team member. What should the owner do?
+
+**A)** Keep the old document and rely on Claude to recognize it is outdated.
+
+**B)** Update the document but leave access unchanged until the next project.
+
+**C)** Remove unauthorized access, replace the stale source with an approved
+current version, and test the updated Project.
+
+**D)** Add an instruction to ignore errors without checking the source.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: C.** Diligence includes managing access and maintaining
+authorized, current knowledge throughout its lifecycle.
+
+</details>
