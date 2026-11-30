@@ -28,13 +28,20 @@
         h1, h2 { color: #667eea; }
         h2 { border-bottom: 2px solid #667eea; padding-bottom: 10px; }
         h3 { color: #764ba2; }
+        a { color: #4055b2; }
         pre { background: #f4f4f4; padding: 12px; overflow-x: auto; }
         table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
         th, td { padding: 8px; border: 1px solid #ddd; }
+        th { background: #f0f3ff; text-align: left; }
+        blockquote { margin: 20px 0; padding: 1px 18px; border-left: 4px solid #667eea; background: #f6f7ff; }
         details { margin: 15px 0; padding: 15px; background: #fff9e6; border: 1px solid #ffe6cc; border-radius: 5px; }
         summary { cursor: pointer; font-weight: bold; color: #805500; }
+        .practice-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; padding: 0; list-style: none; }
+        .practice-links a { display: block; height: 100%; padding: 14px; border: 1px solid #d5daee; border-radius: 8px; background: #f6f7ff; font-weight: bold; }
+        .practice-links span { display: block; font-size: 0.9em; font-weight: normal; color: #444; }
         .related { margin-top: 30px; }
         .related a { color: #4055b2; font-weight: bold; }
+        [hidden] { display: none !important; }
         @media (max-width: 768px) { main { margin: 10px; padding: 20px; } }
     </style>
 </head>
@@ -43,6 +50,19 @@
     <main>
         <p>This independent guide numbers domains by weight, not by the order in Anthropic's <a href="https://anthropic-partners.skilljar.com/page/partner-certifications">official exam guide</a>. Confirm the current blueprint before studying.</p>
         <div id="content" aria-live="polite">Loading content...</div>
+        <section id="fluency-practice" hidden>
+            <h2>Practice the 4D Framework</h2>
+            <p>Each linked domain starts with a question explicitly applying its 4D competency. The remaining questions also practice related skills. The randomized exam draws from all six domains and may not include every competency in a short session.</p>
+            <ul class="practice-links">
+                <li><a href="domain.html?domain=2&amp;type=practice">Delegation <span>Domain 2: workflow and human handoffs</span></a></li>
+                <li><a href="domain.html?domain=4&amp;type=practice">Description <span>Domain 4: clear task instructions</span></a></li>
+                <li><a href="domain.html?domain=1&amp;type=practice">Discernment <span>Domain 1: evaluating and verifying output</span></a></li>
+                <li><a href="domain.html?domain=3&amp;type=practice">Diligence <span>Domain 3: responsible use and safeguards</span></a></li>
+                <li><a href="domain.html?domain=5&amp;type=practice">Delegation + Description <span>Domain 5: choosing capabilities and context</span></a></li>
+                <li><a href="domain.html?domain=6&amp;type=practice">Description + Diligence <span>Domain 6: instructions and knowledge</span></a></li>
+            </ul>
+            <p><a href="exam.html">Take the randomized practice exam →</a></p>
+        </section>
         <p class="related"><a id="related-link" hidden></a></p>
     </main>
     <script>
@@ -51,16 +71,18 @@
             const domain = params.get('domain');
             const type = params.get('type');
             const content = document.getElementById('content');
+            const isFluency = type === 'fluency' && !params.has('domain');
 
-            if (!/^[1-6]$/.test(domain || '') || !['study', 'practice'].includes(type)) {
+            if (!isFluency && (!/^[1-6]$/.test(domain || '') || !['study', 'practice'].includes(type))) {
                 content.textContent = 'Invalid domain or material type. Return home and select a domain.';
                 return;
             }
 
-            const filename = type === 'study'
+            const filename = isFluency ? 'AI_Fluency_4D_Framework.md' : type === 'study'
                 ? `Domain_${domain}_Comprehensive_Study.md`
                 : `Proportional_Practice_Questions_Domain${domain}.md`;
-            document.title = `Domain ${domain} ${type === 'study' ? 'Study' : 'Questions'} - CCAO-F`;
+            document.title = isFluency ? 'AI Fluency 4D Framework - CCAO-F' :
+                `Domain ${domain} ${type === 'study' ? 'Study' : 'Questions'} - CCAO-F`;
 
             try {
                 const response = await fetch(`../content/${filename}`);
@@ -68,10 +90,14 @@
                 if (typeof marked === 'undefined') throw new Error('Markdown renderer unavailable');
                 content.innerHTML = marked.parse(await response.text());
 
-                const related = document.getElementById('related-link');
-                related.href = `domain.html?domain=${domain}&type=${type === 'study' ? 'practice' : 'study'}`;
-                related.textContent = type === 'study' ? 'Practice questions for this domain →' : 'Study material for this domain →';
-                related.hidden = false;
+                if (isFluency) {
+                    document.getElementById('fluency-practice').hidden = false;
+                } else {
+                    const related = document.getElementById('related-link');
+                    related.href = `domain.html?domain=${domain}&type=${type === 'study' ? 'practice' : 'study'}`;
+                    related.textContent = type === 'study' ? 'Practice questions for this domain →' : 'Study material for this domain →';
+                    related.hidden = false;
+                }
             } catch (error) {
                 console.error('Unable to load domain material:', error);
                 content.textContent = 'Unable to load this material. Please check your connection and try again.';

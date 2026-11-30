@@ -3,6 +3,7 @@ function linkRenderedMaterials(container) {
         'README.md': 'overview.html',
         'exam.html': 'exam.html',
         'QUICK_START.md': 'quick-start.html',
+        'AI_Fluency_4D_Framework.md': 'domain.html?type=fluency',
         'GITHUB_PAGES_SETUP.md': '../GITHUB_PAGES_SETUP.md',
         'CCAO-F_Study_Guide.md': 'study-guide.html',
         'Practice_Questions_Domain_1.md': 'domain1-practice.html',

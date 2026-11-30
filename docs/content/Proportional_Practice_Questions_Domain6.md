@@ -15,7 +15,7 @@ A team wants consistent response formatting and access to a reference handbook a
 **A)** Put the handbook in project knowledge and assume it will enforce a response format\
 **B)** Put formatting guidance in project instructions\
 **C)** Put both in a conversation title so they persist across the Project\
-**D)** Put the handbook in project knowledge as source material\
+**D)** Put the approved, current handbook in project knowledge as source material\
 **E)** Replace the handbook with a short instruction to rely on Claude's general knowledge
 
 <details>
@@ -23,7 +23,7 @@ A team wants consistent response formatting and access to a reference handbook a
 
 **Correct Answers: B, D**
 
-**Explanation:** Description makes the desired behavior explicit in instructions, while Diligence keeps reference material available and checks that it is used appropriately.
+**Explanation:** Description makes the desired behavior explicit in instructions, while Diligence uses an approved, current source and checks that it is used appropriately.
 
 **Key Takeaway:** Separate behavioral instructions from reference material.
 

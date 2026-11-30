@@ -14,7 +14,7 @@ Your marketing team creates customer case studies from interview notes. Customer
 
 **A)** Have Claude draft from approved notes, with the customer, manager, and legal reviewer retaining their review steps\
 **B)** Let Claude approve claims after legal reviews only the initial prompt\
-**C)** Use Claude to draft and route the work through the existing human approval handoffs\
+**C)** Define the handoff criteria for each reviewer and use their feedback to improve the workflow\
 **D)** Automate delivery after a manager checks a small sample of cases\
 **E)** Remove customer approval once the team has reviewed several earlier drafts
 
@@ -23,7 +23,7 @@ Your marketing team creates customer case studies from interview notes. Customer
 
 **Correct Answers: A, C**
 
-**Explanation:** Delegation assigns Claude the drafting work while people retain customer approval, brand consistency, and claims review. This is augmentation, not end-to-end automation.
+**Explanation:** Delegation assigns Claude the drafting work while people retain customer approval, brand consistency, and claims review. Clear handoffs and reviewer feedback support a reliable workflow. This is augmentation, not end-to-end automation.
 
 **Key Takeaway:** Augmentation = Claude handles routine parts, humans maintain control.
 

@@ -12,10 +12,10 @@
 
 An operations associate needs a draft agenda for a one-time internal meeting. Which TWO actions demonstrate good Delegation and Description?
 
-**A)** Start with a Claude chat and provide the meeting purpose and audience\
+**A)** Use a Claude chat to draft the agenda rather than setting up a reusable Project\
 **B)** Create a Project even though no reusable context or collaboration is needed\
 **C)** Ask Claude to distribute the agenda without checking attendees' needs\
-**D)** Review the draft for missing topics and fit with the meeting objective\
+**D)** Describe the meeting purpose, audience, and desired agenda format\
 **E)** Use research mode to find public agendas and assume they fit the organization
 
 <details>
@@ -23,7 +23,7 @@ An operations associate needs a draft agenda for a one-time internal meeting. Wh
 
 **Correct Answers: A, D**
 
-**Explanation:** Delegation matches the one-off draft to an appropriate capability; Description supplies the meeting context. Review the result before sharing—extra product features do not replace that review.
+**Explanation:** Delegation matches the one-off draft to an appropriate capability; Description supplies the meeting context and desired format. Review the result before sharing—extra product features do not replace that review.
 
 **Key Takeaway:** Choose the simplest feature that fits the task.
 
