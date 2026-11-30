@@ -1,6 +1,6 @@
 # CCAO-F study quick start
 
-Use this guide alongside Anthropic's official material. The [home page](../../index.html) links to the six domain study guides, their proportional practice questions, the AI Fluency 4D Framework guide, and the 100-question practice exam.
+Use this guide alongside Anthropic's official material. The [home page](../../index.html) links to the six domain study guides, their practice questions, the AI Fluency 4D Framework guide, and the practice exam.
 
 ## 1. Check the official requirements
 
@@ -32,7 +32,7 @@ For each domain, read its comprehensive study guide, attempt its practice questi
 
 ## 4. Take the randomized practice exam
 
-Choose an exam length from 5 to 100 questions in multiples of five (the default is 5). The practice bank includes single-answer, select-two, and sequence-order items; select-two items award partial credit for each correct selection. The sequence-order items are additional practice, and the actual exam formats are determined by Anthropic's current guide. After each submission, the practice exam shows an explanation and the question's domain/topic and AI Fluency connection, then reports an overall score and domain breakdown. You can pause, resume, or reset it; saved progress remains in local browser storage on that device.
+Choose an exam length from 5 to 105 questions in multiples of five (the default is 5). The 106-question practice bank includes single-select, multiple-response, ordering, and matching items. Multiple-response items award partial credit per correct selection; ordering and matching award partial credit per correct position or pair. These are independent practice formats; consult Anthropic's current guide for the actual exam format. After each submission, the practice exam shows an explanation and the question's domain/topic and AI Fluency connection, then reports an overall score and domain breakdown. You can pause, resume, or reset it; saved progress remains in local browser storage on that device.
 
 Treat the result as a learning signal, not a pass prediction. The practice exam is untimed and its score does not convert to Anthropic's scaled passing score. Review the current official guide and prep courses for the actual format.
 

@@ -1,6 +1,6 @@
 # Domain 3: Responsible Use, Data Protection, and Governance (17% of Exam)
 
-**Practice: 17 questions**
+**Practice: 18 questions**
 
 **AI Fluency connection:** Diligence: apply privacy, safety, policy, accountability, and review obligations throughout the work.
 
@@ -439,5 +439,32 @@ An associate finds an incorrect product claim in an AI-assisted customer update.
 **Explanation:** Correct and verify the claim, follow the organization's process if it was already sent, and address recurring causes with appropriate review controls.
 
 **Key Takeaway:** Controls reduce hallucination risk but do not eliminate it.
+
+</details>
+
+---
+
+## Question 18: Matching Governance Controls
+
+**Format: Matching**
+
+A team reviews proposed AI uses. Match each concern to the most directly relevant control.
+
+1. Customer records contain unnecessary identifiers.
+2. A generated hiring recommendation may contain bias.
+3. A client deliverable requires disclosure of AI assistance.
+4. A shared Project contains confidential documents.
+
+**A)** Apply approved access restrictions\
+**B)** Review disparate effects and retain human oversight\
+**C)** Disclose assistance when required\
+**D)** Remove unnecessary identifiers
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Matches: 1-D, 2-B, 3-C, 4-A**
+
+**Explanation:** Data minimization, fairness review, transparency, and access controls address different governance risks.
 
 </details>

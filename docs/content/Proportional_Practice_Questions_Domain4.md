@@ -1,6 +1,6 @@
 # Domain 4: Task Definition and Prompting (15% of Exam)
 
-**Practice: 15 questions**
+**Practice: 16 questions**
 
 **AI Fluency connection:** Description: clearly communicate the task, context, constraints, and desired output.
 
@@ -375,5 +375,32 @@ An associate's recurring summary misses important details in several reviewed ex
 **Explanation:** Test clearer instructions and examples on representative material and compare the summaries with their sources. Ask for supporting references where useful, but verify them independently.
 
 **Key Takeaway:** Iterative prompt improvement reduces errors.
+
+</details>
+
+---
+
+## Question 16: Matching Prompt Improvements
+
+**Format: Matching**
+
+A team diagnoses recurring prompt failures. Match each problem to the most direct improvement.
+
+1. Responses omit a required section.
+2. Claude invents missing product facts.
+3. The tone varies between drafts.
+4. Sensitive data is included unnecessarily in prompts.
+
+**A)** Supply approved examples showing the desired voice\
+**B)** Remove unnecessary sensitive data before prompting\
+**C)** Specify the required output structure\
+**D)** Supply approved facts and instruct Claude to flag unknowns
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Matches: 1-C, 2-D, 3-A, 4-B**
+
+**Explanation:** Match the fix to the failure: define structure, ground facts, demonstrate tone, and minimize sensitive inputs.
 
 </details>

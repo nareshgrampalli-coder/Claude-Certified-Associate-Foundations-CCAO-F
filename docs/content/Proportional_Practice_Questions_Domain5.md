@@ -1,6 +1,6 @@
 # Domain 5: Capability, Model, and Context Selection (15% of Exam)
 
-**Practice: 15 questions**
+**Practice: 16 questions**
 
 **AI Fluency connection:** Delegation and Description: match tasks to Claude capabilities, models, tools, and available context.
 
@@ -389,5 +389,32 @@ An associate's long conversation no longer includes all the information needed f
 **Explanation:** Context limits and conversation history can affect what is available. Carry forward verified essentials and provide the relevant source material again.
 
 **Key Takeaway:** Monitor and manage context usage.
+
+</details>
+
+---
+
+## Question 16: Matching Capabilities to Needs
+
+**Format: Matching**
+
+A team is selecting capabilities for different tasks. Match each need to the best starting point.
+
+1. Produce a one-off meeting agenda.
+2. Perform an exact arithmetic calculation.
+3. Work repeatedly with approved shared references.
+4. Find and inspect recent public sources.
+
+**A)** An approved calculator or deterministic tool\
+**B)** A Project with authorized, current knowledge\
+**C)** A chat with the meeting purpose and audience\
+**D)** An available research or web-search capability
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Matches: 1-C, 2-A, 3-B, 4-D**
+
+**Explanation:** Choose the simplest capability suited to the task, and verify sources and outputs where appropriate.
 
 </details>

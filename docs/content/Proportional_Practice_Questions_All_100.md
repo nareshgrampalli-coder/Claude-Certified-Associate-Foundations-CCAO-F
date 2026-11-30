@@ -1,33 +1,46 @@
-﻿# CCAO-F: 100 Proportional Practice Questions
+﻿# CCAO-F: 106 Practice Questions
 
-This independent practice collection follows the six-domain Version 1.1 blueprint, effective December 7, 2026. Domain counts follow the blueprint weights.
+This independent practice collection follows the six-domain Version 1.1 blueprint, effective December 7, 2026. The original 100 questions follow the blueprint weights; six additional matching questions give every domain matching practice.
 
 | Site domain | Focus | Weight | Questions | AI Fluency connection |
 |---|---|---:|---:|---|
-| 1 | Output Evaluation and Quality Control | 20% | 20 | Discernment |
-| 2 | Workflow Design and Integration | 18% | 18 | Delegation |
-| 3 | Responsible Use, Data Protection, and Governance | 17% | 17 | Diligence |
-| 4 | Task Definition and Prompting | 15% | 15 | Description |
-| 5 | Capability, Model, and Context Selection | 15% | 15 | Delegation and Description |
-| 6 | Configuration and Knowledge Management | 15% | 15 | Description and Diligence |
+| 1 | Output Evaluation and Quality Control | 20% | 21 | Discernment |
+| 2 | Workflow Design and Integration | 18% | 19 | Delegation |
+| 3 | Responsible Use, Data Protection, and Governance | 17% | 18 | Diligence |
+| 4 | Task Definition and Prompting | 15% | 16 | Description |
+| 5 | Capability, Model, and Context Selection | 15% | 16 | Delegation and Description |
+| 6 | Configuration and Knowledge Management | 15% | 16 | Description and Diligence |
 
 ## How to use the collection
 
 1. Read the corresponding [comprehensive study guide](Domain_1_Comprehensive_Study.md) and [AI Fluency 4D Framework](AI_Fluency_4D_Framework.md).
 2. Try each question before checking its answer and explanation.
 3. Review missed and uncertain answers by identifying the underlying concept and the relevant 4D competency.
-4. Use the randomized [practice exam](../pages/exam.html) to select 5–100 questions in increments of five.
+4. Use the randomized [practice exam](../pages/exam.html) to select 5–105 questions in increments of five.
 5. Confirm current requirements and question formats in Anthropic's official exam guide.
 
-The bank mixes single-answer, select-two, and sequence-order practice. Select-two items award partial credit for each correct selection. Sequence-order items are additional practice and should not be taken as a statement of the live exam format.
+The bank mixes single-select, multiple-response, ordering, and matching practice. Multiple-response items award partial credit per correct selection; ordering and matching award partial credit per correct position or pair. The interactive exam presents ordering and matching controls, while the domain pages show the source questions and answers. These independent practice formats are not a statement of the live exam format.
+
+## Scenario archetypes
+
+Each domain contains diagnosis, remediation, design, and governance scenarios. The following examples are entry points, not exclusive classifications:
+
+| Domain | Diagnosis | Remediation | Design | Governance |
+|---|---|---|---|---|
+| 1 | Question 21 | Question 9 | Question 5 | Question 21 |
+| 2 | Question 17 | Question 18 | Question 1 | Question 10 |
+| 3 | Question 2 | Question 17 | Question 15 | Question 5 |
+| 4 | Question 16 | Question 11 | Question 12 | Question 16 |
+| 5 | Question 13 | Question 14 | Question 2 | Question 2 |
+| 6 | Question 8 | Question 13 | Question 2 | Question 9 |
 
 ## Question sets
 
-- [Domain 1: Output Evaluation and Quality Control — 20 questions](Proportional_Practice_Questions_Domain1.md)
-- [Domain 2: Workflow Design and Integration — 18 questions](Proportional_Practice_Questions_Domain2.md)
-- [Domain 3: Responsible Use, Data Protection, and Governance — 17 questions](Proportional_Practice_Questions_Domain3.md)
-- [Domain 4: Task Definition and Prompting — 15 questions](Proportional_Practice_Questions_Domain4.md)
-- [Domain 5: Capability, Model, and Context Selection — 15 questions](Proportional_Practice_Questions_Domain5.md)
-- [Domain 6: Configuration and Knowledge Management — 15 questions](Proportional_Practice_Questions_Domain6.md)
+- [Domain 1: Output Evaluation and Quality Control — 21 questions](Proportional_Practice_Questions_Domain1.md)
+- [Domain 2: Workflow Design and Integration — 19 questions](Proportional_Practice_Questions_Domain2.md)
+- [Domain 3: Responsible Use, Data Protection, and Governance — 18 questions](Proportional_Practice_Questions_Domain3.md)
+- [Domain 4: Task Definition and Prompting — 16 questions](Proportional_Practice_Questions_Domain4.md)
+- [Domain 5: Capability, Model, and Context Selection — 16 questions](Proportional_Practice_Questions_Domain5.md)
+- [Domain 6: Configuration and Knowledge Management — 16 questions](Proportional_Practice_Questions_Domain6.md)
 
 The practice questions are original, independent study material. They are not official or endorsed by Anthropic, do not guarantee exam coverage, and are not a prediction of passing.

@@ -1,6 +1,6 @@
 # Domain 6: Configuration and Knowledge Management (15% of Exam)
 
-**Practice: 15 questions**
+**Practice: 16 questions**
 
 **AI Fluency connection:** Description and Diligence: configure reusable instructions and sources, then maintain and review them.
 
@@ -398,5 +398,32 @@ Which sequence is appropriate?
 **Explanation:** Verify the source is available and relevant, ask a targeted question, compare the response with the source, then correct and retest the configuration. Repeated rephrasing cannot establish that the answer is grounded.
 
 **Key Takeaway:** Troubleshoot missing context before trusting the output.
+
+</details>
+
+---
+
+## Question 16: Matching Configuration Fixes
+
+**Format: Matching**
+
+A team audits a shared Project. Match each finding to the most direct action.
+
+1. An old policy document conflicts with the current one.
+2. Team members receive inconsistent response formats.
+3. An employee who left the team still has access.
+4. Outputs cite a source but misstate its requirements.
+
+**A)** Review permissions and remove unauthorized access\
+**B)** Verify claims against the source and test corrections\
+**C)** Replace stale knowledge with the approved current version\
+**D)** Clarify and test the Project's formatting instructions
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Matches: 1-C, 2-D, 3-A, 4-B**
+
+**Explanation:** Treat source freshness, instructions, access, and output verification as separate configuration concerns.
 
 </details>

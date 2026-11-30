@@ -14,7 +14,7 @@ The site lists domains by weight; its domain numbers do not follow the numbering
 
 ## Practice exam
 
-The independent practice exam lets you choose 5–100 questions in increments of five from a 100-question bank aligned to the upcoming six-domain blueprint. It includes single-answer, select-two, and sequence-order practice items. Select-two items award partial credit for each correct selection. Submit an answer to see its explanation and domain/topic; the exam reports overall and per-domain scores. Progress is saved in local browser storage and can be paused, resumed, or reset on the same browser and device.
+The independent practice exam lets you choose 5–105 questions in increments of five from a 106-question bank aligned to the six-domain blueprint. It includes single-select, multiple-response, ordering, and matching practice items. Multiple-response items award partial credit per correct selection; ordering and matching award partial credit per correct position or pair. Submit an answer to see its explanation and domain/topic; the exam reports overall and per-domain scores. Progress is saved in local browser storage and can be paused, resumed, or reset on the same browser and device.
 
 The practice questions are not official or endorsed by Anthropic, and do not guarantee exam coverage or a passing result. The practice exam is untimed, and its percentage is not comparable to the official scaled score. Version 1.1 of the official guide takes effect December 7, 2026; consult Anthropic's guide for the current format and requirements.
 
@@ -40,7 +40,7 @@ docs/
   content/
     Domain_N_Comprehensive_Study.md Current domain study guides
     Proportional_Practice_Questions_DomainN.md
-                                    Current 100-question bank, used by the exam
+                                    Current question bank, used by the exam
     QUICK_START.md                 Current study orientation
     ...                            Additional and older standalone references
   pages/

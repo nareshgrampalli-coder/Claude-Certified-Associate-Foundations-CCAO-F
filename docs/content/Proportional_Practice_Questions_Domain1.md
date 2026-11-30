@@ -1,6 +1,6 @@
 # Domain 1: Output Evaluation and Quality Control (20% of Exam)
 
-**Practice: 20 questions**
+**Practice: 21 questions**
 
 **AI Fluency connection:** Discernment: evaluate, challenge, and refine Claude output before relying on it.
 
@@ -35,9 +35,9 @@ You ask Claude to analyze competitor pricing for five companies. It provides exa
 
 ## Question 2: Fact-Checking Statistics
 
-**Format: Select two**
+**Format: Select three**
 
-Claude reports that "73% of organizations improved productivity by 40%" and cites a paper you have not reviewed. Which TWO checks are important before using the claim?
+Claude reports that "73% of organizations improved productivity by 40%" and cites a paper you have not reviewed. Which THREE checks are important before using the claim?
 
 **A)** Confirm the paper contains the quoted numbers and that Claude interpreted them accurately\
 **B)** Check the study population, definitions, and method behind the figures\
@@ -48,7 +48,7 @@ Claude reports that "73% of organizations improved productivity by 40%" and cite
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answers: B, D**
+**Correct Answers: A, B, D**
 
 **Explanation:** Trace the claim to its source and check the population, definitions, and calculation. A source containing similar numbers does not prove that the interpretation or context is correct.
 
@@ -487,5 +487,32 @@ You receive Claude output that is detailed, well-formatted, comprehensive, well-
 **Golden Rule:** Even great-looking outputs need verification before high-stakes use.
 
 **Key Takeaway:** Don't be fooled by polish. Always verify before acting.
+
+</details>
+
+---
+
+## Question 21: Matching Evaluation Failures
+
+**Format: Matching**
+
+A reviewer finds four problems in Claude's customer briefing. Match each finding to its failure mode.
+
+1. The source does not support a quoted statistic.
+2. The response agrees with an incorrect premise despite contrary evidence.
+3. An explicitly requested exception is missing.
+4. The response uses an unauthorized confidential record.
+
+**A)** Sycophancy\
+**B)** Unsupported claim\
+**C)** Data governance violation\
+**D)** Incomplete output
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Matches: 1-B, 2-A, 3-D, 4-C**
+
+**Explanation:** Separate evidence failures, agreement with a false premise, omissions, and unauthorized data use so that each receives the appropriate correction and escalation.
 
 </details>

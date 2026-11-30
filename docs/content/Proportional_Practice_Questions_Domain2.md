@@ -1,6 +1,6 @@
 # Domain 2: Workflow Design and Integration (18% of Exam)
 
-**Practice: 18 questions**
+**Practice: 19 questions**
 
 **AI Fluency connection:** Delegation: decide what Claude should do, what people should do, and how work passes between them.
 
@@ -447,5 +447,32 @@ A team has piloted a Claude-assisted meeting-summary workflow. Before recommendi
 **Explanation:** Evaluate the pilot against its goals, identify recurring problems, and define appropriate ownership and review before expanding the workflow.
 
 **Key Takeaway:** Use evidence and feedback to improve a workflow before wider adoption.
+
+</details>
+
+---
+
+## Question 19: Matching Workflow Responsibilities
+
+**Format: Matching**
+
+A team designs a recurring customer briefing workflow. Match each need to its appropriate action.
+
+1. Draft a summary from approved notes.
+2. Decide whether the customer approves publication.
+3. Detect repeated omissions after launch.
+4. Prevent unnecessary personal data from entering the workflow.
+
+**A)** Collect quality metrics and reviewer feedback\
+**B)** Apply data minimization before processing\
+**C)** Delegate drafting to Claude with clear instructions\
+**D)** Retain a human approval gate
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct Matches: 1-C, 2-D, 3-A, 4-B**
+
+**Explanation:** Delegate drafting, keep consequential approvals with people, monitor quality, and minimize sensitive inputs.
 
 </details>
