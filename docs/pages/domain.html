@@ -36,13 +36,6 @@
         blockquote { margin: 20px 0; padding: 1px 18px; border-left: 4px solid #667eea; background: #f6f7ff; }
         details { margin: 15px 0; padding: 15px; background: #fff9e6; border: 1px solid #ffe6cc; border-radius: 5px; }
         summary { cursor: pointer; font-weight: bold; color: #805500; }
-        .fluency-domains { display: grid; gap: 12px; padding: 0; list-style: none; }
-        .fluency-domains li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding: 14px; border: 1px solid #d5daee; border-radius: 8px; background: #f6f7ff; }
-        .fluency-domain-title { flex: 1 1 300px; }
-        .fluency-domain-title strong, .fluency-domain-title span { display: block; }
-        .fluency-domain-title span { font-size: 0.9em; color: #444; }
-        .fluency-domain-links { display: flex; flex-wrap: wrap; gap: 16px; }
-        .fluency-domain-links a { font-weight: bold; }
         .related { margin-top: 30px; }
         .related a { color: #4055b2; font-weight: bold; }
         [hidden] { display: none !important; }
@@ -54,19 +47,6 @@
     <main>
         <p>This independent guide numbers domains by weight, not by the order in Anthropic's <a href="https://anthropic-partners.skilljar.com/page/partner-certifications">official exam guide</a>. Confirm the current blueprint before studying.</p>
         <div id="content" aria-live="polite">Loading content...</div>
-        <section id="fluency-practice" hidden>
-            <h2>Study and practice by domain</h2>
-            <p>Each domain's questions begin with a scenario explicitly applying its 4D connection. Use the paired links to study the topic and practice it.</p>
-            <ul class="fluency-domains">
-                <li><div class="fluency-domain-title"><strong>1. Output Evaluation and Quality Control</strong><span>Discernment: evaluate and verify output</span></div><div class="fluency-domain-links"><a href="domain.html?domain=1&amp;type=study" aria-label="Study domain 1">Study</a><a href="domain.html?domain=1&amp;type=practice" aria-label="Domain 1 questions">Questions</a></div></li>
-                <li><div class="fluency-domain-title"><strong>2. Workflow Design and Integration</strong><span>Delegation: divide work and plan handoffs</span></div><div class="fluency-domain-links"><a href="domain.html?domain=2&amp;type=study" aria-label="Study domain 2">Study</a><a href="domain.html?domain=2&amp;type=practice" aria-label="Domain 2 questions">Questions</a></div></li>
-                <li><div class="fluency-domain-title"><strong>3. Responsible Use, Data Protection, and Governance</strong><span>Diligence: protect data and retain accountability</span></div><div class="fluency-domain-links"><a href="domain.html?domain=3&amp;type=study" aria-label="Study domain 3">Study</a><a href="domain.html?domain=3&amp;type=practice" aria-label="Domain 3 questions">Questions</a></div></li>
-                <li><div class="fluency-domain-title"><strong>4. Task Definition and Prompting</strong><span>Description: communicate goals and constraints</span></div><div class="fluency-domain-links"><a href="domain.html?domain=4&amp;type=study" aria-label="Study domain 4">Study</a><a href="domain.html?domain=4&amp;type=practice" aria-label="Domain 4 questions">Questions</a></div></li>
-                <li><div class="fluency-domain-title"><strong>5. Capability, Model, and Context Selection</strong><span>Delegation + Description: choose capabilities and context</span></div><div class="fluency-domain-links"><a href="domain.html?domain=5&amp;type=study" aria-label="Study domain 5">Study</a><a href="domain.html?domain=5&amp;type=practice" aria-label="Domain 5 questions">Questions</a></div></li>
-                <li><div class="fluency-domain-title"><strong>6. Configuration and Knowledge Management</strong><span>Description + Diligence: maintain instructions and knowledge</span></div><div class="fluency-domain-links"><a href="domain.html?domain=6&amp;type=study" aria-label="Study domain 6">Study</a><a href="domain.html?domain=6&amp;type=practice" aria-label="Domain 6 questions">Questions</a></div></li>
-            </ul>
-            <p><a href="exam.html">Take the randomized practice exam →</a></p>
-        </section>
         <p class="related"><a id="related-link" hidden></a></p>
     </main>
     <script>
@@ -94,9 +74,7 @@
                 if (typeof marked === 'undefined') throw new Error('Markdown renderer unavailable');
                 content.innerHTML = marked.parse(await response.text());
 
-                if (isFluency) {
-                    document.getElementById('fluency-practice').hidden = false;
-                } else {
+                if (!isFluency) {
                     const related = document.getElementById('related-link');
                     related.href = `domain.html?domain=${domain}&type=${type === 'study' ? 'practice' : 'study'}`;
                     related.textContent = type === 'study' ? 'Practice questions for this domain →' : 'Study material for this domain →';

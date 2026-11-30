@@ -71,3 +71,99 @@ The competencies overlap. For example, a high-stakes workflow needs careful
 delegation, precise instructions, evidence-based evaluation, and ongoing
 governance. Strong AI fluency means applying all four in proportion to the
 task—not relying on prompting alone.
+
+## Practice: AI Fluency and the 4D Framework
+
+Try each scenario before opening its answer. These questions are specific to
+the 4D Framework and are separate from the randomized domain practice exam.
+
+### Question 1: Delegation
+
+A team uses Claude to draft responses to customer complaints. Some complaints
+involve refunds that require a manager's approval. What is the best division
+of work?
+
+**A)** Have Claude draft responses from approved information and route refund
+decisions to the responsible manager.
+
+**B)** Let Claude decide all refunds using past examples.
+
+**C)** Have a manager approve the prompt once, then send all drafts without
+review.
+
+**D)** Avoid defining handoffs so Claude can decide when to escalate.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: A.** Delegation assigns suitable drafting work to Claude
+while preserving human responsibility for refund decisions and their handoff.
+
+</details>
+
+### Question 2: Description
+
+Claude produces a generic training summary that omits important actions.
+Which prompt revision best demonstrates Description?
+
+**A)** Ask Claude to make the answer more impressive without further context.
+
+**B)** Tell Claude to infer missing action owners from job titles.
+
+**C)** Specify the audience, provide the source notes, and request decisions,
+action owners, and unresolved items in a defined format.
+
+**D)** Ask for a longer summary and assume length will ensure completeness.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: C.** Description provides the objective, context, and
+expected output. Missing information should be flagged rather than invented.
+
+</details>
+
+### Question 3: Discernment
+
+Claude produces a polished report with citations and a claim that could
+influence a purchasing decision. What best demonstrates Discernment?
+
+**A)** Accept the claim because the report includes citations.
+
+**B)** Verify the cited material supports the claim and review its relevance
+and limitations before use.
+
+**C)** Ask Claude whether it is confident, then accept the answer.
+
+**D)** Keep the claim if it agrees with the team's existing preference.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: B.** Discernment evaluates evidence and fitness for purpose;
+fluent text, confidence, and a citation alone do not establish accuracy.
+
+</details>
+
+### Question 4: Diligence
+
+A colleague wants to paste customer records into an AI tool to draft a
+newsletter. The records contain personal details not needed for the task.
+What best demonstrates Diligence?
+
+**A)** Paste everything and ask Claude not to repeat personal details.
+
+**B)** Use a personal account because it is convenient.
+
+**C)** Let Claude decide whether the information is sensitive.
+
+**D)** Remove unnecessary personal data and check that the service and
+remaining data use are authorized under organizational policy.
+
+<details>
+<summary>Show Answer</summary>
+
+**Correct answer: D.** Diligence includes data minimization, authorized use,
+and human accountability for protecting information.
+
+</details>
