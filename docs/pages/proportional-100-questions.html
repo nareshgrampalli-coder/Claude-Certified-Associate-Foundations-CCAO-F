@@ -330,7 +330,7 @@
             <span class="question-count">21 Questions | 20% of Exam</span>
             <p>Practice Discernment: evaluate plausibility versus accuracy, verify and ground claims, diagnose failure modes, and scale review to risk.</p>
             <p><strong>Topics:</strong> Hallucinations, automation bias, citations, human review gates, sycophancy, edge cases, instruction drift, acceptance rubrics</p>
-            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain1.md" style="color: #667eea; font-weight: bold;">📄 View Domain 1 Questions →</a></p>
+            <p><a href="domain.html?domain=1&amp;type=practice" style="color: #667eea; font-weight: bold;">📄 View Domain 1 Questions →</a></p>
         </div>
 
         <div class="domain-section">
@@ -338,7 +338,7 @@
             <span class="question-count">19 Questions | 18% of Exam</span>
             <p>Practice Delegation: decompose work, assign the right steps to Claude or people, and design reliable handoffs and feedback loops.</p>
             <p><strong>Topics:</strong> Automation versus augmentation, process decomposition, sequential workflows, repeatable templates, Projects, handoffs, feedback and improvement</p>
-            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain2.md" style="color: #667eea; font-weight: bold;">📄 View Domain 2 Questions →</a></p>
+            <p><a href="domain.html?domain=2&amp;type=practice" style="color: #667eea; font-weight: bold;">📄 View Domain 2 Questions →</a></p>
         </div>
 
         <div class="domain-section">
@@ -346,7 +346,7 @@
             <span class="question-count">18 Questions | 17% of Exam</span>
             <p>Practice Diligence: protect data, follow policy, retain human accountability, and manage risk in consequential work.</p>
             <p><strong>Topics:</strong> PII, confidential and regulated data, transparency, copyright, Acceptable Use Policy, high-risk decisions, human oversight</p>
-            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain3.md" style="color: #667eea; font-weight: bold;">📄 View Domain 3 Questions →</a></p>
+            <p><a href="domain.html?domain=3&amp;type=practice" style="color: #667eea; font-weight: bold;">📄 View Domain 3 Questions →</a></p>
         </div>
 
         <div class="domain-section">
@@ -354,7 +354,7 @@
             <span class="question-count">16 Questions | 15% of Exam</span>
             <p>Practice Description: define roles, goals, context, steps, constraints, and output requirements; diagnose ambiguity and missing information.</p>
             <p><strong>Topics:</strong> Prompt architecture, XML tags, structured schemas, few-shot examples, uncertainty, missing information, iteration</p>
-            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain4.md" style="color: #667eea; font-weight: bold;">📄 View Domain 4 Questions →</a></p>
+            <p><a href="domain.html?domain=4&amp;type=practice" style="color: #667eea; font-weight: bold;">📄 View Domain 4 Questions →</a></p>
         </div>
 
         <div class="domain-section">
@@ -362,7 +362,7 @@
             <span class="question-count">16 Questions | 15% of Exam</span>
             <p>Practice Delegation and Description: match tasks to Claude features and model tiers, manage context, and use deterministic tools when needed.</p>
             <p><strong>Topics:</strong> Chat, Projects, Research, Artifacts, Skills, model and effort selection, context limits, code execution, calculators, databases</p>
-            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain5.md" style="color: #667eea; font-weight: bold;">📄 View Domain 5 Questions →</a></p>
+            <p><a href="domain.html?domain=5&amp;type=practice" style="color: #667eea; font-weight: bold;">📄 View Domain 5 Questions →</a></p>
         </div>
 
         <div class="domain-section">
@@ -370,7 +370,7 @@
             <span class="question-count">16 Questions | 15% of Exam</span>
             <p>Practice Description and Diligence: configure reusable workspaces, maintain approved knowledge, and prevent configuration drift.</p>
             <p><strong>Topics:</strong> Projects, custom instructions, shared knowledge, Skills, Artifacts, source updates, conflicts, permissions, review lifecycle</p>
-            <p><a href="../../docs/content/Proportional_Practice_Questions_Domain6.md" style="color: #667eea; font-weight: bold;">📄 View Domain 6 Questions →</a></p>
+            <p><a href="domain.html?domain=6&amp;type=practice" style="color: #667eea; font-weight: bold;">📄 View Domain 6 Questions →</a></p>
         </div>
 
         <div class="footer">
@@ -379,6 +379,7 @@
         </div>
     </div>
 
+    <script src="../assets/js/question-shuffle.js"></script>
     <script>
         async function showAllDomains() {
             const container = document.getElementById('questionsContainer');
@@ -399,10 +400,12 @@
                 for (const domain of domains) {
                     try {
                         const response = await fetch(domain.file);
+                        if (!response.ok) throw new Error(`HTTP ${response.status}`);
                         const text = await response.text();
-                        allContent += marked.parse(text) + '\n---\n';
+                        allContent += marked.parse(randomizeQuestionMarkdown(text)) + '\n---\n';
                     } catch (err) {
-                        console.log('Note: Domain ' + domain.num + ' file may not be accessible in this view mode.');
+                        console.error('Unable to load domain ' + domain.num + ' questions:', err);
+                        throw err;
                     }
                 }
                 
@@ -414,12 +417,12 @@
                             <p><strong>✓ All 106 questions are ready to study!</strong></p>
                             <p>Click the domain links above to view questions by domain, or visit individual domain files:</p>
                             <ul>
-                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain1.md">Domain 1: 21 Questions</a></li>
-                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain2.md">Domain 2: 19 Questions</a></li>
-                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain3.md">Domain 3: 18 Questions</a></li>
-                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain4.md">Domain 4: 16 Questions</a></li>
-                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain5.md">Domain 5: 16 Questions</a></li>
-                                <li><a href="../../docs/content/Proportional_Practice_Questions_Domain6.md">Domain 6: 16 Questions</a></li>
+                                <li><a href="domain.html?domain=1&amp;type=practice">Domain 1: 21 Questions</a></li>
+                                <li><a href="domain.html?domain=2&amp;type=practice">Domain 2: 19 Questions</a></li>
+                                <li><a href="domain.html?domain=3&amp;type=practice">Domain 3: 18 Questions</a></li>
+                                <li><a href="domain.html?domain=4&amp;type=practice">Domain 4: 16 Questions</a></li>
+                                <li><a href="domain.html?domain=5&amp;type=practice">Domain 5: 16 Questions</a></li>
+                                <li><a href="domain.html?domain=6&amp;type=practice">Domain 6: 16 Questions</a></li>
                             </ul>
                         </div>
                     `;

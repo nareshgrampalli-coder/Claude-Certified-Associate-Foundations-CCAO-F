@@ -58,6 +58,7 @@
         <div id="content" aria-live="polite">Loading content...</div>
         <p class="related"><a id="related-link" hidden></a></p>
     </main>
+    <script src="../assets/js/question-shuffle.js"></script>
     <script src="../assets/js/fluency-practice.js"></script>
     <script>
         async function loadDomain() {
@@ -82,7 +83,8 @@
                 const response = await fetch(`../content/${filename}`);
                 if (!response.ok) throw new Error(`HTTP ${response.status}`);
                 if (typeof marked === 'undefined') throw new Error('Markdown renderer unavailable');
-                content.innerHTML = marked.parse(await response.text());
+                const markdown = await response.text();
+                content.innerHTML = marked.parse(type === 'practice' ? randomizeQuestionMarkdown(markdown) : markdown);
 
                 if (isFluency) {
                     initializeFluencyPractice(content);

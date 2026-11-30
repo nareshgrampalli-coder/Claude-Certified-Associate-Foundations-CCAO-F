@@ -173,13 +173,14 @@
         <p><a href="../../index.html">Home</a> | <a href="domain1-study.html">Domain 1 Study</a> | <a href="domain1-practice-new.html">Domain 1 Practice</a></p>
     </footer>
 
+    <script src="../assets/js/question-shuffle.js"></script>
     <script>
         async function loadMarkdown() {
             try {
                 const sources = await Promise.all(Array.from({ length: 6 }, async (_, index) => {
                     const response = await fetch(`../content/Proportional_Practice_Questions_Domain${index + 1}.md`);
                     if (!response.ok) throw new Error(`Domain ${index + 1}: HTTP ${response.status}`);
-                    return response.text();
+                    return randomizeQuestionMarkdown(await response.text());
                 }));
                 const html = marked.parse(sources.join('\n\n'));
                 document.getElementById('content').innerHTML = html;

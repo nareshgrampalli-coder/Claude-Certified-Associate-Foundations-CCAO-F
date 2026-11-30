@@ -3,7 +3,7 @@ function initializeFluencyPractice(container) {
         .filter(heading => /^Question \d+$/.test(heading.textContent.trim()));
     if (headings.length !== 12) throw new Error('Expected 12 AI Fluency practice questions.');
 
-    const questions = headings.map((heading, index) => {
+    const questions = shuffleQuestionItems(headings.map((heading, index) => {
         if (heading.textContent.trim() !== `Question ${index + 1}`) {
             throw new Error(`Invalid AI Fluency question number ${index + 1}.`);
         }
@@ -31,7 +31,7 @@ function initializeFluencyPractice(container) {
             answer: answer[1],
             explanation: explanation.innerHTML
         };
-    });
+    }));
 
     const practice = document.createElement('section');
     practice.className = 'fluency-practice';

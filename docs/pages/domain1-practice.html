@@ -85,14 +85,17 @@
         <p>CCAO-F Study Materials | <a href="index.html">Home</a></p>
     </footer>
 
+    <script src="../assets/js/question-shuffle.js"></script>
     <script>
         async function loadMarkdown() {
             try {
                 const response = await fetch('../content/Proportional_Practice_Questions_Domain1.md');
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
                 const markdown = await response.text();
-                const html = marked.parse(markdown);
+                const html = marked.parse(randomizeQuestionMarkdown(markdown));
                 document.getElementById('content').innerHTML = html;
             } catch (error) {
+                console.error('Unable to load practice questions:', error);
                 document.getElementById('content').innerHTML = '<p>Error loading content. Please try again.</p>';
             }
         }
