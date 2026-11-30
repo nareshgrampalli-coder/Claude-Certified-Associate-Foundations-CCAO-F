@@ -75,13 +75,14 @@ function parseDomain(markdown, domain, expectedCount) {
 
 function isValidState(saved) {
     if (!saved || saved.version !== 2 || saved.fingerprint !== fingerprint ||
-        !Array.isArray(saved.order) || saved.order.length !== 100 ||
-        new Set(saved.order).size !== 100 || !saved.order.every(id => questions.has(id)) ||
-        !Array.isArray(saved.optionOrders) || saved.optionOrders.length !== 100 ||
+        !Array.isArray(saved.order) || saved.order.length < 5 || saved.order.length > 100 ||
+        saved.order.length % 5 !== 0 ||
+        new Set(saved.order).size !== saved.order.length || !saved.order.every(id => questions.has(id)) ||
+        !Array.isArray(saved.optionOrders) || saved.optionOrders.length !== saved.order.length ||
         !saved.optionOrders.every(order => Array.isArray(order) && order.length === 4 &&
             new Set(order).size === 4 && order.every(choice => choices.includes(choice))) ||
-        !Array.isArray(saved.answers) || saved.answers.length !== 100 ||
-        !Number.isInteger(saved.index) || saved.index < 0 || saved.index > 100 ||
+        !Array.isArray(saved.answers) || saved.answers.length !== saved.order.length ||
+        !Number.isInteger(saved.index) || saved.index < 0 || saved.index > saved.order.length ||
         typeof saved.paused !== 'boolean' ||
         !(saved.draft === null || choices.includes(saved.draft))) return false;
 
@@ -89,7 +90,7 @@ function isValidState(saved) {
         index < saved.index ? choices.includes(answer) :
         index === saved.index ? answer === null || choices.includes(answer) :
         answer === null
-    ) && (saved.index < 100 || saved.draft === null);
+    ) && (saved.index < saved.order.length || saved.draft === null);
 }
 
 function shuffle(items) {
@@ -101,13 +102,13 @@ function shuffle(items) {
     return result;
 }
 
-function newExam() {
+function newExam(questionCount) {
     state = {
         version: 2,
         fingerprint,
-        order: shuffle(questions.keys()),
-        optionOrders: Array.from({ length: 100 }, () => shuffle(choices)),
-        answers: Array(100).fill(null),
+        order: shuffle([...questions.keys()]).slice(0, questionCount),
+        optionOrders: Array.from({ length: questionCount }, () => shuffle(choices)),
+        answers: Array(questionCount).fill(null),
         index: 0,
         draft: null,
         paused: false
@@ -117,9 +118,41 @@ function newExam() {
 }
 
 function restartExam() {
-    if (window.confirm('Start a new exam? Your current progress and score will be replaced.')) {
-        newExam();
+    if (window.confirm('Start a new exam? Your current progress and score will be replaced.') &&
+        window.confirm('Are you sure? This will permanently replace your current exam progress.')) {
+        renderExamSetup(isValidState(state) ? state.order.length : 100);
     }
+}
+
+function renderExamSetup(defaultCount = 100) {
+    examElement.className = '';
+    const heading = document.createElement('h2');
+    heading.textContent = 'Choose exam length';
+    const message = document.createElement('p');
+    message.textContent = 'Choose how many questions to take. Select a multiple of 5, from 5 to 100.';
+    const form = document.createElement('form');
+    const label = document.createElement('label');
+    label.htmlFor = 'question-count';
+    label.textContent = 'Number of questions';
+    const input = document.createElement('input');
+    input.id = 'question-count';
+    input.name = 'question-count';
+    input.type = 'number';
+    input.min = '5';
+    input.max = '100';
+    input.step = '5';
+    input.value = String(defaultCount);
+    input.required = true;
+    const start = document.createElement('button');
+    start.type = 'submit';
+    start.textContent = 'Start exam';
+    form.append(label, input, start);
+    form.addEventListener('submit', event => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        newExam(Number(input.value));
+    });
+    examElement.replaceChildren(heading, message, form);
 }
 
 function button(text, handler, secondary = false) {
@@ -136,13 +169,13 @@ function render() {
     examElement.className = '';
     examElement.replaceChildren();
 
-    if (state.index === 100) {
+    if (state.index === state.order.length) {
         renderResults();
     } else if (state.paused) {
         const heading = document.createElement('h2');
         heading.textContent = 'Exam paused';
         const message = document.createElement('p');
-        message.textContent = `You are on question ${state.index + 1} of 100. Resume here whenever you are ready.`;
+        message.textContent = `You are on question ${state.index + 1} of ${state.order.length}. Resume here whenever you are ready.`;
         const actions = document.createElement('div');
         actions.className = 'actions';
         actions.append(button('Resume exam', () => {
@@ -163,7 +196,7 @@ function renderQuestion() {
     const question = questions.get(state.order[state.index]);
     const submitted = state.answers[state.index] !== null;
     const heading = document.createElement('h2');
-    heading.textContent = `Question ${state.index + 1} of 100`;
+    heading.textContent = `Question ${state.index + 1} of ${state.order.length}`;
     const prompt = document.createElement('div');
     prompt.innerHTML = marked.parse(question.prompt);
 
@@ -237,7 +270,7 @@ function renderQuestion() {
         examElement.append(feedback);
         const next = document.createElement('div');
         next.className = 'question-navigation';
-        next.append(button(state.index === 99 ? 'Finish and see score' : 'Next question', () => {
+        next.append(button(state.index === state.order.length - 1 ? 'Finish and see score' : 'Next question', () => {
             state.index++;
             saveProgress();
             render();
@@ -263,7 +296,7 @@ function renderResults() {
     const heading = document.createElement('h2');
     heading.textContent = 'Exam complete';
     const result = document.createElement('p');
-    result.textContent = `Your score: ${score} / 100 (${score}%).`;
+    result.textContent = `Your score: ${score} / ${state.order.length} (${Math.round(score / state.order.length * 100)}%).`;
     const note = document.createElement('p');
     note.textContent = 'This practice score is not an official certification score.';
     const table = document.createElement('table');
@@ -325,11 +358,7 @@ async function initializeExam() {
         }
         render();
     } else {
-        const message = document.createElement('p');
-        message.textContent = 'Ready to begin? You can pause at any time.';
-        const pattern = document.createElement('p');
-        pattern.textContent = 'This practice exam has 100 single-answer questions in random order. Answer one question at a time; each submission shows the correct answer and explanation. Your score appears after the final question.';
-        examElement.replaceChildren(pattern, message, button('Start exam', newExam));
+        renderExamSetup();
     }
 }
 
