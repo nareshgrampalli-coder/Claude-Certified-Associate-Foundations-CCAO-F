@@ -20,6 +20,10 @@ The practice questions are not official or endorsed by Anthropic, and do not gua
 
 The Version 1.1 guide describes scenario-based multiple-choice items with the required number of responses stated. Ordering and matching in this site are supplementary exercises, not confirmed live-exam formats; partial-credit scoring here is a learning aid.
 
+Questions are randomized when a new exam starts; resuming an exam retains its saved order. Domain questions and scenario groups are also shuffled on page load. Resetting an exam requires confirmation and clears its saved progress.
+
+The [AI Fluency guide](docs/content/ai_fluency_4d_framework.md) includes 12 separate practice questions, three for each 4D competency. On the study site, answer feedback identifies the relevant competency, and Previous and Next allow navigation. Their order is randomized on page load, and progress lasts until the page is reloaded or left.
+
 ## Exam reference
 
 The Version 1.1 guide takes effect December 7, 2026, and describes 70 items (60 scored, 10 unscored) in 120 minutes, with a passing scaled score of 720. Exams before that date use the Version 1.0 guide. Check the [official certification page](https://anthropic-partners.skilljar.com/page/partner-certifications) for updates.
@@ -54,6 +58,24 @@ docs/
 ```
 
 The home page and practice exam use six `domain_N_comprehensive_study.md` files and six proportional question banks. Other standalone documents are supplementary; some older collections use the previous seven-domain blueprint and are not the source for the randomized exam. Historical notes are kept under `docs/archive/`.
+
+Active site filenames use lowercase snake_case where renamed; older standalone and archived filenames retain their historical names. Links within the active site were updated, but external bookmarks to renamed files may need updating.
+
+## Local development and tests
+
+Serve the repository root over HTTP rather than opening pages directly, so the browser can fetch the Markdown files. For example, with Python installed:
+
+```shell
+python -m http.server 8000
+```
+
+Open `http://localhost:8000/`. Some pages also load their Markdown renderer from a CDN and require network access.
+
+Run the browser-independent regression tests with Node.js:
+
+```shell
+node --test
+```
 
 ## GitHub Pages
 
