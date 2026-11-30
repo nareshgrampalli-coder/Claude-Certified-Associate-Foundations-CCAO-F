@@ -458,10 +458,26 @@ function renderResults() {
     });
     const heading = document.createElement('h2');
     heading.textContent = 'Exam complete';
+    const card = document.createElement('section');
+    card.className = 'score-card';
+    card.setAttribute('aria-labelledby', 'score-card-title');
+    const cardHeading = document.createElement('h3');
+    cardHeading.id = 'score-card-title';
+    cardHeading.textContent = 'Practice exam score';
+    const summary = document.createElement('div');
+    summary.className = 'score-summary';
     const result = document.createElement('p');
-    result.textContent = `Your score: ${formatScore(score)} / ${state.order.length} (${Math.round(score / state.order.length * 100)}%).`;
+    result.className = 'score-value';
+    result.textContent = `${formatScore(score)} / ${state.order.length}`;
+    const percentage = document.createElement('p');
+    percentage.className = 'score-percentage';
+    percentage.textContent = `${Math.round(score / state.order.length * 100)}%`;
+    summary.append(result, percentage);
     const note = document.createElement('p');
+    note.className = 'score-note';
     note.textContent = 'This practice score is not an official certification score.';
+    const breakdown = document.createElement('h4');
+    breakdown.textContent = 'Domain breakdown';
     const table = document.createElement('table');
     table.className = 'score-table';
     table.innerHTML = '<thead><tr><th scope="col">Domain</th><th scope="col">Points</th></tr></thead>';
@@ -476,10 +492,11 @@ function renderResults() {
         body.append(row);
     });
     table.append(body);
+    card.append(cardHeading, summary, note, breakdown, table);
     const actions = document.createElement('div');
     actions.className = 'actions';
     actions.append(button('Reset exam', restartExam));
-    examElement.append(heading, result, note, table, actions);
+    examElement.append(heading, card, actions);
 }
 
 async function initializeExam() {

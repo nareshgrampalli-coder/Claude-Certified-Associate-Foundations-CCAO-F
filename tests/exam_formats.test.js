@@ -7,7 +7,34 @@ const vm = require('node:vm');
 const root = path.join(__dirname, '..');
 const script = fs.readFileSync(path.join(root, 'docs', 'assets', 'js', 'exam.js'), 'utf8')
     .replace(/initializeExam\(\);\s*$/, '');
-const context = vm.createContext({ document: { getElementById: () => ({}) }, console });
+class TestElement {
+    constructor(tagName) {
+        this.tagName = tagName.toUpperCase();
+        this.children = [];
+        this.attributes = {};
+        this.className = '';
+        this.textContent = '';
+        this.innerHTML = '';
+    }
+
+    addEventListener() {}
+    append(...children) { this.children.push(...children); }
+    replaceChildren(...children) { this.children = children; }
+    setAttribute(name, value) { this.attributes[name] = value; }
+    focus() {}
+    querySelector(selector) {
+        return this.children.find(child => child.tagName === selector.toUpperCase()) || null;
+    }
+}
+
+const examElement = new TestElement('div');
+const context = vm.createContext({
+    document: {
+        getElementById: id => id === 'exam' ? examElement : new TestElement('div'),
+        createElement: tagName => new TestElement(tagName)
+    },
+    console
+});
 vm.runInContext(script, context);
 
 for (const [index, count] of [21, 19, 18, 16, 16, 16].entries()) {
@@ -53,4 +80,27 @@ test('ordering and matching require unique choices and score correct positions',
     }
     assert.equal(vm.runInContext(`isValidAnswer('1-21', ['B', 'B', 'D', 'C'])`, context), false);
     assert.equal(vm.runInContext(`isValidDraft('1-3', ['A', '', '', '', ''])`, context), true);
+});
+
+test('completed exam renders a score card with the total, percentage, and domain breakdown', () => {
+    vm.runInContext(`state = {
+        order: ['1-1', '1-2'],
+        answers: [questions.get('1-1').answer, questions.get('1-2').answer],
+        index: 2,
+        paused: false
+    };
+    render();`, context);
+
+    const card = examElement.children.find(child => child.className === 'score-card');
+    assert.ok(card);
+    assert.equal(card.attributes['aria-labelledby'], 'score-card-title');
+    assert.equal(card.children.find(child => child.id === 'score-card-title').textContent, 'Practice exam score');
+    const summary = card.children.find(child => child.className === 'score-summary');
+    assert.equal(summary.children.find(child => child.className === 'score-value').textContent, '2 / 2');
+    assert.equal(summary.children.find(child => child.className === 'score-percentage').textContent, '100%');
+
+    const table = card.children.find(child => child.className === 'score-table');
+    const domainOne = table.children[0].children[0];
+    assert.match(domainOne.children[0].textContent, /^Domain 1:/);
+    assert.equal(domainOne.children[1].textContent, '2 / 2');
 });
