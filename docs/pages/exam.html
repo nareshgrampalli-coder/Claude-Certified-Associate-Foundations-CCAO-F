@@ -17,6 +17,14 @@
         button:disabled { opacity: 0.6; cursor: not-allowed; }
         button.secondary { background: #e8ebfa; color: #283b8a; }
         button.secondary:hover { background: #d7ddf6; }
+        .exam-setup { max-width: 620px; margin: 24px auto; padding: 24px; background: #f6f7ff; border: 1px solid #d5daee; border-radius: 10px; }
+        .exam-setup h2 { margin-top: 0; }
+        .exam-setup-form { display: flex; align-items: end; gap: 12px; }
+        .exam-setup-field { flex: 1; display: grid; gap: 6px; }
+        .exam-setup-field label { font-weight: 600; color: #283b8a; }
+        .exam-setup-field input { width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid #8994c7; border-radius: 5px; background: white; color: #333; font: inherit; }
+        .exam-setup-field input:focus-visible { outline: 3px solid #aeb8f3; outline-offset: 2px; }
+        .exam-setup-form button { min-height: 44px; white-space: nowrap; }
         .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
         .question-navigation { display: flex; justify-content: flex-end; margin-top: 20px; }
         .exam-controls { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; padding-top: 16px; border-top: 1px solid #ddd; }
@@ -31,7 +39,12 @@
         .score-table th, .score-table td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
         .score-table th:last-child, .score-table td:last-child { text-align: right; }
         [hidden] { display: none !important; }
-        @media (max-width: 768px) { main { margin: 10px; padding: 20px; } }
+        @media (max-width: 768px) {
+            main { margin: 10px; padding: 20px; }
+            .exam-setup { padding: 18px; }
+            .exam-setup-form { align-items: stretch; flex-direction: column; }
+            .exam-setup-form button { width: 100%; }
+        }
     </style>
 </head>
 <body>

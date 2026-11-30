@@ -154,17 +154,22 @@ function newExam(questionCount) {
 function restartExam() {
     if (window.confirm('Start a new exam? Your current progress and score will be replaced.') &&
         window.confirm('Are you sure? This will permanently replace your current exam progress.')) {
-        renderExamSetup(isValidState(state) ? state.order.length : 100);
+        renderExamSetup();
     }
 }
 
-function renderExamSetup(defaultCount = 100) {
+function renderExamSetup(defaultCount = 5) {
     examElement.className = '';
+    const setup = document.createElement('section');
+    setup.className = 'exam-setup';
     const heading = document.createElement('h2');
     heading.textContent = 'Choose exam length';
     const message = document.createElement('p');
     message.textContent = 'Choose how many questions to take. Select a multiple of 5, from 5 to 100.';
     const form = document.createElement('form');
+    form.className = 'exam-setup-form';
+    const field = document.createElement('div');
+    field.className = 'exam-setup-field';
     const label = document.createElement('label');
     label.htmlFor = 'question-count';
     label.textContent = 'Number of questions';
@@ -180,13 +185,15 @@ function renderExamSetup(defaultCount = 100) {
     const start = document.createElement('button');
     start.type = 'submit';
     start.textContent = 'Start exam';
-    form.append(label, input, start);
+    field.append(label, input);
+    form.append(field, start);
     form.addEventListener('submit', event => {
         event.preventDefault();
         if (!form.reportValidity()) return;
         newExam(Number(input.value));
     });
-    examElement.replaceChildren(heading, message, form);
+    setup.append(heading, message, form);
+    examElement.replaceChildren(setup);
 }
 
 function button(text, handler, secondary = false) {
