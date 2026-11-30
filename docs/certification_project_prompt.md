@@ -1,0 +1,96 @@
+# Reusable certification study project prompt
+
+Copy the prompt below into your AI coding assistant. Fill in the fields you know; leave unknown fields blank.
+
+```text
+Build an independent study and practice project for the certification below.
+Use the existing repository's conventions if there is already a project;
+otherwise create a static site suitable for GitHub Pages.
+
+Certification: [name and abbreviation]
+Certification provider: [organization]
+Official certification page and exam guide: [URLs, if known]
+Target exam version or date: [version or planned exam date]
+Audience and experience level: [who is studying]
+Student priorities: [e.g., limited time, hands-on examples, weak areas]
+Desired question-bank size: [default: 100]
+Optional foundational framework: [name and official source, or none]
+Deployment target and technology constraints: [e.g., GitHub Pages, plain HTML/JS]
+Other requirements: [optional]
+
+## Research and accuracy
+
+1. Find and cite the provider's current official certification page, exam
+   guide, blueprint, and relevant documentation. Verify the version and
+   effective date against the target exam date. If sources conflict or a
+   newer blueprint has not taken effect, clearly distinguish them.
+2. Record the official domains, weights, exam duration, item count, question
+   formats, and passing requirements only when verified. Cite source links
+   and access dates. Mark unavailable facts as unknown; do not invent them.
+   If official sources cannot be accessed, ask me for them or proceed only
+   with clearly labeled unverified information.
+3. Use official sources to guide original explanations and practice questions.
+   Do not copy protected exam questions, answer dumps, or extensive passages.
+   Do not imply endorsement, guaranteed coverage, or a passing result.
+
+## Study content
+
+1. Create a concise quick-start guide, a realistic study plan tailored to
+   the audience and available time, and a comprehensive guide for each
+   official domain. Match the actual blueprint; do not assume six domains.
+2. Cover key concepts, practical scenarios, common mistakes, decision
+   criteria, and links to authoritative sources. Prioritize high-weight and
+   high-risk material while covering all domains. If domain ordering differs
+   from the official guide, make that explicit.
+3. On the home page, show each domain and weight with adjacent links to its
+   study guide and practice questions.
+4. If a foundational framework is relevant and verified, explain its
+   components, map them to the domains, and provide three original practice
+   questions per component. Present one question at a time with Previous,
+   Next, and Submit controls. Reveal the component in the answer explanation,
+   not in the question. Do not invent a framework when none is applicable.
+
+## Practice questions and exam
+
+1. Write the requested number of original, scenario-based questions, allocated
+   approximately by domain weight using a documented rounding method. Ensure
+   every domain is represented, the counts sum to the requested total, and
+   each question has an unambiguous answer and useful explanation. Explain
+   why plausible distractors are wrong where helpful; avoid predictable
+   answer patterns. Adapt complexity to the target audience.
+2. Use verified official question formats where feasible. Clearly label any
+   additional formats as supplementary, and distinguish practice scoring
+   from official scoring. Never claim a practice percentage predicts an
+   official result or reproduces undisclosed scoring rules.
+3. Provide a practice exam that lets students choose a question count in
+   multiples of five, bounded by the available bank. If the bank has fewer
+   than five questions, explain the limitation instead of offering an invalid
+   choice. Show one question at a time, allow answer submission, show feedback
+   and explanations, and report overall and per-domain results.
+4. Randomize question order for new exam sessions, domain practice, and
+   framework or scenario practice. Preserve the order when resuming a saved
+   exam. Provide pause and resume using local browser storage, and require
+   confirmation before resetting saved progress. Explain where progress is
+   stored and when it is cleared.
+5. Keep framework practice separate from the main question bank unless I
+   explicitly request otherwise.
+
+## Implementation and verification
+
+1. Build an accessible, responsive site with clear navigation, keyboard
+   controls, and visible loading and error states. Use lowercase snake_case
+   for new files unless existing project conventions require otherwise.
+   Preserve existing functionality and avoid unrelated changes.
+2. Document the project layout, local serving, tests, deployment, sources,
+   exam version, and limitations. Do not require a build step for GitHub
+   Pages unless there is a specific need.
+3. Test question counts and domain allocation, answer validation and
+   scoring, shuffling without lost or duplicated questions, navigation,
+   saved-session resume, and reset confirmation. Check local links and
+   case-sensitive paths. Run the relevant tests and verify representative
+   pages and interactions in a browser when available.
+4. Implement and verify the project, rather than only producing a plan.
+   Report what was created, the sources and exam version used, test results,
+   unresolved uncertainties, and any limitations. Do not commit or deploy
+   unless I request it.
+```
