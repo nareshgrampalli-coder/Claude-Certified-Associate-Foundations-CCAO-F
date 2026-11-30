@@ -37,24 +37,24 @@ You need product copy for a specific audience and placement. Which TWO prompt de
 
 Your support team wants reusable, on-brand responses grounded in current product information. Arrange these steps to build and validate the prompt:
 
-1. Define the support task, audience, and constraints.
+1. Review outputs and refine instructions where they miss the target.
 2. Provide approved product facts and relevant policy context.
-3. Supply representative examples that demonstrate the desired voice.
-4. Test with typical and edge-case requests.
-5. Review outputs and refine instructions where they miss the target.
+3. Test with typical and edge-case requests.
+4. Supply representative examples that demonstrate the desired voice.
+5. Define the support task, audience, and constraints.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 5 → 4\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 3 → 2 → 4 → 1 → 5\
-**D)** 1 → 3 → 5 → 2 → 4\
-**E)** 2 → 3 → 1 → 5 → 4
+**A)** 5 → 4 → 1 → 2 → 3\
+**B)** 2 → 4 → 5 → 1 → 3\
+**C)** 4 → 2 → 3 → 5 → 1\
+**D)** 2 → 5 → 4 → 1 → 3\
+**E)** 5 → 2 → 4 → 3 → 1
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: E**
 
 **Explanation:** Clarify the task first, supply accurate context and examples, then test and refine. Examples guide style but do not replace current product facts or policy.
 
@@ -95,24 +95,24 @@ You ask Claude to analyze sales data and "tell me what matters." Which TWO chang
 
 You want ideas from sales, operations, and customer-success perspectives. Arrange these prompting and review steps:
 
-1. Define the decision and the shared business context.
-2. Name each stakeholder perspective and its relevant priorities.
-3. Ask Claude to analyze each perspective separately.
-4. Compare trade-offs and identify disagreements or missing evidence.
-5. Validate important assumptions with the relevant people or sources.
+1. Name each stakeholder perspective and its relevant priorities.
+2. Define the decision and the shared business context.
+3. Compare trade-offs and identify disagreements or missing evidence.
+4. Validate important assumptions with the relevant people or sources.
+5. Ask Claude to analyze each perspective separately.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 5 → 2 → 4\
-**D)** 3 → 2 → 1 → 4 → 5\
-**E)** 2 → 3 → 4 → 1 → 5
+**A)** 2 → 1 → 5 → 3 → 4\
+**B)** 2 → 5 → 4 → 1 → 3\
+**C)** 5 → 1 → 2 → 3 → 4\
+**D)** 1 → 2 → 5 → 3 → 4\
+**E)** 1 → 5 → 3 → 2 → 4
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Provide a shared context, specify distinct priorities, compare the resulting trade-offs, and validate assumptions. A role-played answer is a perspective to examine, not evidence of what a stakeholder actually thinks.
 
@@ -153,19 +153,19 @@ Claude drafts a marketing strategy, but the first version misses key requirement
 
 You need a concise email that asks customers to take a specific action. Arrange the prompt-building and review steps:
 
-1. Define the email's purpose and audience.
-2. Set concrete length, tone, and call-to-action constraints.
-3. Supply relevant facts and any approved examples.
-4. Ask Claude to draft within those constraints.
-5. Check factual accuracy, length, tone, and action before sending.
+1. Check factual accuracy, length, tone, and action before sending.
+2. Define the email's purpose and audience.
+3. Set concrete length, tone, and call-to-action constraints.
+4. Supply relevant facts and any approved examples.
+5. Ask Claude to draft within those constraints.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 5 → 2 → 4\
-**D)** 3 → 1 → 4 → 2 → 5\
-**E)** 2 → 3 → 4 → 1 → 5
+**A)** 2 → 4 → 1 → 3 → 5\
+**B)** 2 → 3 → 4 → 5 → 1\
+**C)** 4 → 2 → 5 → 3 → 1\
+**D)** 3 → 2 → 4 → 5 → 1\
+**E)** 3 → 4 → 5 → 2 → 1
 
 <details>
 <summary>Show Answer</summary>
@@ -184,15 +184,15 @@ Which sequence is appropriate?
 
 You need Claude to generate 10 different product taglines. What approach works?
 
-**A)** Request ten taglines with the same benefit-led wording and choose the strongest\
-**B)** Ask for ten options with distinct approaches, such as benefit-led and emotional\
-**C)** Ask for ten options, then select the first ten Claude generates\
-**D)** Request a tagline and ask Claude to change one adjective for each version
+**A)** Ask for ten options with distinct approaches, such as benefit-led and emotional\
+**B)** Request a tagline and ask Claude to change one adjective for each version\
+**C)** Request ten taglines with the same benefit-led wording and choose the strongest\
+**D)** Ask for ten options, then select the first ten Claude generates
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Asking once might generate similar variations. Better: "Generate 10 completely different taglines. I want variety in approach: some focus on benefit, some on emotion, some on uniqueness."
 
@@ -207,7 +207,7 @@ You need Claude to generate 10 different product taglines. What approach works?
 You ask Claude for facts about a competitor. Claude might hallucinate. How can you reduce that risk?
 
 **A)** Ask for confidence ratings and use high-confidence claims without checking them\
-**B)** Ask Claude to cite sources; provide documents with correct information  
+**B)** Ask Claude to cite sources; provide documents with correct information\
 **C)** Ask Claude to avoid speculation, without supplying evidence or verifying its claims\
 **D)** Provide a competitor's marketing page and treat all extracted claims as independently confirmed
 
@@ -229,14 +229,14 @@ You ask Claude for facts about a competitor. Claude might hallucinate. How can y
 You ask Claude for analysis in "clear format" but don't specify structure. Claude uses narrative paragraphs.
 
 **A)** Ask for more detail in the same narrative format, then reorganize it manually\
-**B)** Request specific format: bullet points, table, numbered list  
-**C)** Specify the headings but not how findings should be grouped or compared\
+**B)** Specify the headings but not how findings should be grouped or compared\
+**C)** Request specific format: bullet points, table, numbered list\
 **D)** Request a table for all content, including points that need explanation or nuance
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Different formats serve different purposes. Specify: "Provide analysis as: (1) Executive summary (3 sentences), (2) Key findings (bullets), (3) Data table."
 
@@ -251,14 +251,14 @@ You ask Claude for analysis in "clear format" but don't specify structure. Claud
 You ask Claude: "Should we hire this candidate?" Claude responds: "Yes" with minimal explanation.
 
 **A)** Ask Claude to rank candidates, then use its ranking as a hiring recommendation\
-**B)** Ask for a comparison against job-related criteria with evidence, then have a human decide\
-**C)** Request evidence for the recommendation but let Claude make the final selection\
-**D)** Ask the candidate to respond to Claude's conclusion before deciding
+**B)** Request evidence for the recommendation but let Claude make the final selection\
+**C)** Ask the candidate to respond to Claude's conclusion before deciding\
+**D)** Ask for a comparison against job-related criteria with evidence, then have a human decide
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** A structured comparison makes the supporting evidence easier to review, but Claude's explanation is not proof of correctness. A qualified human must assess the evidence, fairness, and final decision.
 
@@ -274,15 +274,15 @@ Your prompt works perfectly for 95% of cases but fails on edge cases (unusual fo
 
 What's the solution?
 
-**A)** Increase detail in the general instructions without including examples of unusual inputs\
-**B)** Add edge case examples to your prompt  
-**C)** Route every uncommon input to a human without tracking what causes the failures\
-**D)** Tune the prompt against the common cases only, since they account for most volume
+**A)** Add edge case examples to your prompt\
+**B)** Increase detail in the general instructions without including examples of unusual inputs\
+**C)** Tune the prompt against the common cases only, since they account for most volume\
+**D)** Route every uncommon input to a human without tracking what causes the failures
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Include examples of edge cases in your prompt: "Usually it's structured like X. But here's how to handle these edge cases: [examples]."
 
@@ -297,7 +297,7 @@ What's the solution?
 You write a prompt to auto-generate customer emails, test it once, then deploy to all customers.
 
 **A)** Test a second typical request and use it as evidence the prompt generalizes\
-**B)** Test with diverse inputs: edge cases, different customer types, various scenarios  
+**B)** Test with diverse inputs: edge cases, different customer types, various scenarios\
 **C)** Ask reviewers to inspect the prompt but not outputs from varied inputs\
 **D)** Deploy to one customer segment and treat the absence of complaints as validation
 
@@ -319,14 +319,14 @@ You write a prompt to auto-generate customer emails, test it once, then deploy t
 A team repeatedly drafts meeting summaries with the same style, but each meeting has different notes. How should they provide the instructions?
 
 **A)** Put both the style instructions and meeting-specific notes in project instructions\
-**B)** Put reusable style guidance in project instructions and provide each meeting's notes with the task\
-**C)** Save one meeting's notes as project knowledge and ask Claude to reuse them for future meetings\
-**D)** Provide the notes each time but rely on conversation history for consistent style
+**B)** Provide the notes each time but rely on conversation history for consistent style\
+**C)** Put reusable style guidance in project instructions and provide each meeting's notes with the task\
+**D)** Save one meeting's notes as project knowledge and ask Claude to reuse them for future meetings
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Reusable instructions guide the recurring format, while the task request supplies the current meeting's content. Review each summary against the notes.
 
@@ -340,15 +340,15 @@ A team repeatedly drafts meeting summaries with the same style, but each meeting
 
 You have two versions of a prompt. How do you know which works better?
 
-**A)** Compare one output from each prompt and choose the one that reads more smoothly\
-**B)** Define metrics: quality score, accuracy, speed, user satisfaction  
-**C)** Ask the prompt author which version they prefer without independent review\
-**D)** Measure only completion time because quality is subjective
+**A)** Measure only completion time because quality is subjective\
+**B)** Ask the prompt author which version they prefer without independent review\
+**C)** Compare one output from each prompt and choose the one that reads more smoothly\
+**D)** Define metrics: quality score, accuracy, speed, user satisfaction
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Define what "better" means for your context. Test both versions on a representative set of examples and compare relevant criteria such as accuracy, speed, cost, and reviewer satisfaction.
 
@@ -362,15 +362,15 @@ You have two versions of a prompt. How do you know which works better?
 
 An associate's recurring summary misses important details in several reviewed examples. How do they improve the workflow?
 
-**A)** Add more examples based only on the cases already handled correctly\
-**B)** Clarify requirements, add examples, request source references, and verify outputs\
+**A)** Clarify requirements, add examples, request source references, and verify outputs\
+**B)** Add more examples based only on the cases already handled correctly\
 **C)** Ask Claude to explain its reasoning and trust the explanation for missing details\
 **D)** Ask reviewers to flag omissions without defining what details are required
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Test clearer instructions and examples on representative material and compare the summaries with their sources. Ask for supporting references where useful, but verify them independently.
 

@@ -39,24 +39,24 @@ Your company is considering Claude-assisted employee performance reviews. Which 
 
 Claude drafts a job description containing terms that may discourage applicants from protected groups. Arrange the review and revision steps:
 
-1. Identify wording that may imply an irrelevant demographic preference.
+1. Revise the language to describe necessary skills and responsibilities.
 2. Compare each requirement with the actual duties and job-related criteria.
 3. Consult appropriate HR or legal reviewers about applicable policy.
-4. Revise the language to describe necessary skills and responsibilities.
+4. Identify wording that may imply an irrelevant demographic preference.
 5. Review the revised description for clarity and unintended barriers.
 
 Which sequence is appropriate?
 
-**A)** 1 → 4 → 2 → 3 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 3 → 1 → 4 → 5 → 2\
-**D)** 2 → 4 → 1 → 5 → 3\
-**E)** 1 → 3 → 5 → 2 → 4
+**A)** 4 → 2 → 3 → 1 → 5\
+**B)** 3 → 4 → 1 → 5 → 2\
+**C)** 4 → 3 → 5 → 2 → 1\
+**D)** 2 → 1 → 4 → 5 → 3\
+**E)** 4 → 1 → 2 → 3 → 5
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** First identify potentially exclusionary language, test whether requirements are job-related, seek qualified review, revise, then check the result. Swapping one stereotype for another does not address the underlying concern.
 
@@ -99,17 +99,17 @@ Claude drafts a health post that gives a discredited claim equal prominence with
 
 1. Identify factual claims and the intended audience.
 2. Check claims against current, authoritative health sources.
-3. Distinguish well-supported findings from unsupported or discredited claims.
+3. Obtain appropriate expert review before publication.
 4. Revise the draft to reflect the evidence without creating false balance.
-5. Obtain appropriate expert review before publication.
+5. Distinguish well-supported findings from unsupported or discredited claims.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 4 → 2 → 5\
-**D)** 3 → 1 → 5 → 2 → 4\
-**E)** 2 → 3 → 5 → 4 → 1
+**A)** 5 → 1 → 3 → 2 → 4\
+**B)** 1 → 2 → 5 → 4 → 3\
+**C)** 2 → 1 → 5 → 4 → 3\
+**D)** 2 → 5 → 3 → 4 → 1\
+**E)** 1 → 5 → 4 → 2 → 3
 
 <details>
 <summary>Show Answer</summary>
@@ -155,24 +155,24 @@ Your company wants to use Claude to analyze confidential employee survey respons
 
 Claude contributes to a consequential loan decision, and the applicant asks for an explanation. Arrange a responsible response process:
 
-1. Locate the decision record and evidence actually used.
-2. Identify the accountable decision owner and applicable explanation requirements.
-3. Check that the stated reason is accurate, relevant, and supported.
-4. Prepare an understandable explanation and route concerns appropriately.
-5. Communicate through the organization's approved process and retain the record.
+1. Identify the accountable decision owner and applicable explanation requirements.
+2. Locate the decision record and evidence actually used.
+3. Communicate through the organization's approved process and retain the record.
+4. Check that the stated reason is accurate, relevant, and supported.
+5. Prepare an understandable explanation and route concerns appropriately.
 
 Which sequence is appropriate?
 
-**A)** 1 → 2 → 3 → 4 → 5\
-**B)** 2 → 1 → 4 → 3 → 5\
-**C)** 1 → 3 → 5 → 2 → 4\
-**D)** 3 → 1 → 2 → 5 → 4\
-**E)** 2 → 4 → 1 → 5 → 3
+**A)** 2 → 4 → 3 → 1 → 5\
+**B)** 1 → 5 → 2 → 3 → 4\
+**C)** 2 → 1 → 4 → 5 → 3\
+**D)** 1 → 2 → 5 → 4 → 3\
+**E)** 4 → 2 → 1 → 3 → 5
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: A**
+**Correct Answer: C**
 
 **Explanation:** Use the actual decision record, identify who is accountable and what requirements apply, verify the rationale, and communicate through the approved channel. Claude's output does not transfer responsibility.
 
@@ -186,15 +186,15 @@ Which sequence is appropriate?
 
 Claude categorizes job applicants as "likely to succeed" vs "unlikely." When analyzed, the system rejects women at 2x the rate of men, despite identical qualifications.
 
-**A)** Check whether the overall rejection rate is acceptable before investigating group differences\
-**B)** This is unfair and needs investigation/fixing  
-**C)** Adjust the threshold until group rejection rates match, without reviewing the criteria\
-**D)** Exclude gender from the input and assume the disparity is resolved
+**A)** Exclude gender from the input and assume the disparity is resolved\
+**B)** Adjust the threshold until group rejection rates match, without reviewing the criteria\
+**C)** Check whether the overall rejection rate is acceptable before investigating group differences\
+**D)** This is unfair and needs investigation/fixing
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Disparate impact (even unintentional) = fairness issue. Need to investigate: Is the training data biased? Are criteria proxies for protected characteristics?
 
@@ -210,15 +210,15 @@ Claude categorizes job applicants as "likely to succeed" vs "unlikely." When ana
 
 Claude processes customer support conversations. These conversations contain personal information. How long should you keep them?
 
-**A)** Retain all records until the next audit to ensure evidence is available\
-**B)** Follow applicable retention policy and legal obligations, then delete when permitted\
+**A)** Follow applicable retention policy and legal obligations, then delete when permitted\
+**B)** Retain all records until the next audit to ensure evidence is available\
 **C)** Keep records for a fixed period regardless of purpose or legal requirements\
 **D)** Delete immediately after analysis, even if a legal hold or policy requires retention
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Follow the organization's approved retention schedule and applicable legal obligations, including any preservation requirements. Avoid keeping personal information longer than permitted or necessary.
 
@@ -233,9 +233,9 @@ Claude processes customer support conversations. These conversations contain per
 Your company wants to use Claude to counsel teenagers on mental health issues via chat. Any concerns?
 
 **A)** Offer Claude as the first-line counselor and provide a professional referral link\
-**B)** Yes—teenagers are vulnerable; this needs licensed professional involvement  
-**C)** Restrict Claude to general advice and let it decide when a crisis is occurring\
-**D)** Launch a small unsupervised pilot to see whether teenagers find it helpful
+**B)** Yes—teenagers are vulnerable; this needs licensed professional involvement\
+**C)** Launch a small unsupervised pilot to see whether teenagers find it helpful\
+**D)** Restrict Claude to general advice and let it decide when a crisis is occurring
 
 <details>
 <summary>Show Answer</summary>
@@ -256,15 +256,15 @@ Your company makes money if Claude recommends product X in customer interactions
 
 What's the governance issue?
 
-**A)** Disclose the company's incentive but keep the recommendation criteria unchanged\
-**B)** Conflict of interest—Claude might bias recommendations  
-**C)** Allow the recommendation if the product meets minimum requirements, without independent review\
+**A)** Allow the recommendation if the product meets minimum requirements, without independent review\
+**B)** Disclose the company's incentive but keep the recommendation criteria unchanged\
+**C)** Conflict of interest—Claude might bias recommendations\
 **D)** Remove the incentive from the prompt while leaving the business objective unchanged
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Financial incentives create bias risk. Governance fix: independent review of recommendations, disclose the incentive, don't allow financial metrics to influence recommendations.
 
@@ -278,15 +278,15 @@ What's the governance issue?
 
 Your team proposes using Claude for a new customer-facing workflow. Your organization's AI policy has restrictions on this use, and you are unsure whether the deployment is permitted. What should you do?
 
-**A)** Run a limited live pilot while the policy owner reviews the use case\
-**B)** Review applicable Anthropic and organizational policies and seek approval before deployment\
-**C)** Ask the team lead to interpret the restriction without involving the policy owner\
-**D)** Proceed if the proposed use is permitted by the product terms, regardless of internal policy
+**A)** Proceed if the proposed use is permitted by the product terms, regardless of internal policy\
+**B)** Ask the team lead to interpret the restriction without involving the policy owner\
+**C)** Run a limited live pilot while the policy owner reviews the use case\
+**D)** Review applicable Anthropic and organizational policies and seek approval before deployment
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Evaluate the proposed use against applicable usage policies and organizational controls. Resolve uncertainty with the appropriate policy or compliance owner before deployment.
 
@@ -300,15 +300,15 @@ Your team proposes using Claude for a new customer-facing workflow. Your organiz
 
 An associate is preparing a shared Project containing internal documents. A colleague outside the project team asks for unrestricted access. What should the associate do?
 
-**A)** Grant access to the colleague's manager and let them decide who else needs it\
-**B)** Check the colleague's need and organizational policy before granting appropriate access\
+**A)** Check the colleague's need and organizational policy before granting appropriate access\
+**B)** Grant access to the colleague's manager and let them decide who else needs it\
 **C)** Share the Project but remove only documents labeled highly confidential\
 **D)** Provide temporary unrestricted access and review it at the next quarterly audit
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Access to internal content should follow policy and the recipient's legitimate need. Use supported sharing controls rather than account sharing.
 
@@ -323,7 +323,7 @@ An associate is preparing a shared Project containing internal documents. A coll
 Your healthcare company wants to use Claude for patient intake assessment. What governance step is critical?
 
 **A)** Run a small pilot with de-identified data before asking compliance to review\
-**B)** Consult legal/compliance about HIPAA requirements before deploying  
+**B)** Consult legal/compliance about HIPAA requirements before deploying\
 **C)** Confirm that the vendor has security certifications and treat that as sufficient approval\
 **D)** Have clinicians review the recommendations, without assessing data-handling obligations
 
@@ -345,14 +345,14 @@ Your healthcare company wants to use Claude for patient intake assessment. What 
 Your app uses Claude in the background without telling users. Users don't know AI generated their recommendations.
 
 **A)** Disclose only if the recommendation differs from what a human would have suggested\
-**B)** Users deserve to know when AI makes their recommendations  
-**C)** Add AI disclosure to lengthy terms of service without drawing attention to it\
+**B)** Add AI disclosure to lengthy terms of service without drawing attention to it\
+**C)** Users deserve to know when AI makes their recommendations\
 **D)** Disclose the use internally but not to users, since staff remain accountable
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Informed consent = users should know when AI significantly affects their experience. This is ethical governance. Exception: if AI truly invisible and no consequential impact.
 
@@ -366,15 +366,15 @@ Your app uses Claude in the background without telling users. Users don't know A
 
 Your company deploys Claude to critical business workflows. Who should oversee its use?
 
-**A)** Assign oversight to engineering, with other teams consulted only after incidents\
-**B)** Governance needs: legal, ethics, security, operations oversight  
-**C)** Assign a single executive sponsor to approve risks across every function\
-**D)** Divide oversight between legal and security, excluding operational owners
+**A)** Divide oversight between legal and security, excluding operational owners\
+**B)** Assign a single executive sponsor to approve risks across every function\
+**C)** Assign oversight to engineering, with other teams consulted only after incidents\
+**D)** Governance needs: legal, ethics, security, operations oversight
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Responsible governance is cross-functional: Legal (compliance), Ethics (fairness), Security (data protection), Operations (reliability), Engineering (implementation).
 
@@ -391,23 +391,23 @@ Your company deploys Claude to critical business workflows. Who should oversee i
 Claude assesses whether a company should use AI for hiring. Order these review steps from initial setup to final recommendation:
 
 1. Define evidence-based criteria for benefits, risks, and affected groups.
-2. Identify the claims and assumptions in Claude's analysis.
-3. Verify material claims using reliable sources and relevant expertise.
-4. Compare the depth and evidence for benefits against risks and limitations.
-5. Revise the recommendation to address supported findings and gaps.
+2. Verify material claims using reliable sources and relevant expertise.
+3. Identify the claims and assumptions in Claude's analysis.
+4. Revise the recommendation to address supported findings and gaps.
+5. Compare the depth and evidence for benefits against risks and limitations.
 
 Which sequence is appropriate?
 
-**A)** 2 → 3 → 1 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 4 → 2 → 5 → 3\
-**D)** 3 → 2 → 4 → 1 → 5\
-**E)** 2 → 1 → 5 → 4 → 3
+**A)** 3 → 1 → 4 → 5 → 2\
+**B)** 2 → 3 → 5 → 1 → 4\
+**C)** 3 → 2 → 1 → 5 → 4\
+**D)** 1 → 3 → 2 → 5 → 4\
+**E)** 1 → 5 → 3 → 4 → 2
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Set review criteria first, inspect the analysis, verify its claims, assess balance and evidence, then revise the recommendation. Equal paragraph counts are not a substitute for evidence-based evaluation.
 

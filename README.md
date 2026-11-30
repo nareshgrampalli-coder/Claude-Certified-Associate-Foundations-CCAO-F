@@ -18,6 +18,8 @@ The independent practice exam lets you choose 5–105 questions in increments of
 
 The practice questions are not official or endorsed by Anthropic, and do not guarantee exam coverage or a passing result. The practice exam is untimed, and its percentage is not comparable to the official scaled score. Version 1.1 of the official guide takes effect December 7, 2026; consult Anthropic's guide for the current format and requirements.
 
+The Version 1.1 guide describes scenario-based multiple-choice items with the required number of responses stated. Ordering and matching in this site are supplementary exercises, not confirmed live-exam formats; partial-credit scoring here is a learning aid.
+
 ## Exam reference
 
 The Version 1.1 guide takes effect December 7, 2026, and describes 70 items (60 scored, 10 unscored) in 120 minutes, with a passing scaled score of 720. Exams before that date use the Version 1.0 guide. Check the [official certification page](https://anthropic-partners.skilljar.com/page/partner-certifications) for updates.

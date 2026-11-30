@@ -22,6 +22,18 @@ test('all domains include all four question formats', () => {
     assert.deepEqual(Array.from(result), Array(6).fill('matching,multiple,sequence,single'));
 });
 
+test('study questions do not expose predictable single-answer keys or sequence order', () => {
+    const result = vm.runInContext(`JSON.stringify({
+        counts: [...questions.values()].filter(q => q.type === 'single')
+            .reduce((counts, q) => (counts[q.answer] = (counts[q.answer] || 0) + 1, counts), {}),
+        ordered: [...questions.values()].filter(q => q.type === 'sequence' &&
+            q.answer.every((answer, index) => answer === choices[index])).length
+    })`, context);
+    const { counts, ordered } = JSON.parse(result);
+    assert.ok(Object.values(counts).every(count => count <= 15));
+    assert.equal(ordered, 0);
+});
+
 test('select-three requires three unique selections and awards partial credit', () => {
     assert.equal(vm.runInContext(`isValidAnswer('1-2', ['A', 'B'])`, context), false);
     assert.equal(vm.runInContext(`isValidAnswer('1-2', ['A', 'B', 'C'])`, context), true);
@@ -29,8 +41,10 @@ test('select-three requires three unique selections and awards partial credit', 
 });
 
 test('ordering and matching require unique choices and score correct positions', () => {
+    const sequenceAnswer = Array.from(vm.runInContext(`questions.get('1-3').answer`, context));
+    [sequenceAnswer[3], sequenceAnswer[4]] = [sequenceAnswer[4], sequenceAnswer[3]];
     for (const [id, answer, expected] of [
-        ['1-3', ['A', 'B', 'C', 'E', 'D'], 3 / 5],
+        ['1-3', sequenceAnswer, 3 / 5],
         ['1-21', ['B', 'A', 'C', 'D'], 2 / 4]
     ]) {
         context.testAnswer = answer;

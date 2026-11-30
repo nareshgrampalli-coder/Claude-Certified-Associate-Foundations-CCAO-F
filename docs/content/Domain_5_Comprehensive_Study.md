@@ -219,14 +219,14 @@ the current [official model overview](https://platform.claude.com/docs/en/models
 
 **Exploration (Phase 1):** Claude.ai
 ```
-1. Manager tries Claude.ai with actual tickets
-2. Finds Claude can categorize and suggest responses in seconds
-3. Verifies this saves significant time
+1. Confirm organizational policy and the approved service and settings.
+2. Prototype using synthetic or appropriately de-identified tickets.
+3. Measure categorization quality, response accuracy, and time saved with human review.
 ```
 
 **Scaling (Phase 2):** Claude Projects
 ```
-1. Upload company FAQs, policies, ticket templates
+1. Check authorization and upload current, approved FAQs, policies, and templates
 2. Set instructions: "Categorize by type and suggest response"
 3. Support team uses Claude Projects for every ticket
 4. Much faster than starting fresh each time
@@ -238,7 +238,7 @@ the current [official model overview](https://platform.claude.com/docs/en/models
 2. Business case exists to build automated system
 3. Integrate Claude API into support platform
 4. API categorizes tickets automatically
-5. Team only handles edge cases
+5. Apply risk-based review and escalation, monitor misclassifications, and adjust controls as needed
 ```
 
 **Result:** Started simple, scaled to complex based on actual need

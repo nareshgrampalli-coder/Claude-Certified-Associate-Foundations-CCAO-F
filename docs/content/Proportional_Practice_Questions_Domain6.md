@@ -37,19 +37,19 @@ A team wants consistent response formatting and access to a reference handbook a
 
 Your team is configuring product documents as Project knowledge. Arrange the steps:
 
-1. Identify the recurring tasks and the information they require.
-2. Select relevant, current documents and check access permissions.
-3. Add approved material within plan and project limits.
-4. Test questions against the sources and verify important answers.
-5. Remove or replace outdated material and retest after changes.
+1. Add approved material within plan and project limits.
+2. Remove or replace outdated material and retest after changes.
+3. Select relevant, current documents and check access permissions.
+4. Identify the recurring tasks and the information they require.
+5. Test questions against the sources and verify important answers.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 5 → 4\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 2 → 4 → 5\
-**D)** 3 → 1 → 5 → 2 → 4\
-**E)** 2 → 3 → 5 → 1 → 4
+**A)** 1 → 4 → 2 → 3 → 5\
+**B)** 4 → 3 → 1 → 5 → 2\
+**C)** 3 → 4 → 1 → 2 → 5\
+**D)** 4 → 1 → 3 → 5 → 2\
+**E)** 3 → 1 → 2 → 4 → 5
 
 <details>
 <summary>Show Answer</summary>
@@ -95,24 +95,24 @@ Your team needs to consult a long operations manual across conversations, and it
 
 Your communications team is configuring a Project to draft consistent event announcements. Arrange the setup and validation steps:
 
-1. Define the audience, task, tone, and required output format.
-2. Put stable behavioral guidance in Project instructions.
-3. Add approved reference material or examples to Project knowledge.
-4. Test with representative event details and edge cases.
-5. Review the drafts and refine instructions or sources as needed.
+1. Put stable behavioral guidance in Project instructions.
+2. Define the audience, task, tone, and required output format.
+3. Test with representative event details and edge cases.
+4. Review the drafts and refine instructions or sources as needed.
+5. Add approved reference material or examples to Project knowledge.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 5 → 2 → 4\
-**D)** 3 → 2 → 4 → 1 → 5\
-**E)** 2 → 3 → 1 → 5 → 4
+**A)** 5 → 1 → 3 → 2 → 4\
+**B)** 1 → 5 → 2 → 4 → 3\
+**C)** 2 → 1 → 5 → 3 → 4\
+**D)** 2 → 5 → 4 → 1 → 3\
+**E)** 1 → 2 → 5 → 3 → 4
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Separate behavioral instructions from reference material, then test and refine the configuration. Review each announcement before publication.
 
@@ -153,24 +153,24 @@ You update a product document that was uploaded as a static file to a Project. W
 
 Your team needs authorized colleagues to use a shared Project. Arrange these collaboration steps:
 
-1. Confirm the plan supports the required sharing features.
-2. Identify who needs access and what they should be able to do.
-3. Share the Project using supported permissions.
-4. Verify that access to knowledge and conversations is appropriate.
-5. Review membership and permissions as the team changes.
+1. Identify who needs access and what they should be able to do.
+2. Share the Project using supported permissions.
+3. Confirm the plan supports the required sharing features.
+4. Review membership and permissions as the team changes.
+5. Verify that access to knowledge and conversations is appropriate.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 2 → 5 → 4\
-**D)** 3 → 2 → 4 → 1 → 5\
-**E)** 2 → 3 → 5 → 4 → 1
+**A)** 1 → 3 → 2 → 5 → 4\
+**B)** 1 → 2 → 4 → 5 → 3\
+**C)** 2 → 1 → 5 → 3 → 4\
+**D)** 3 → 1 → 2 → 5 → 4\
+**E)** 3 → 2 → 1 → 4 → 5
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Confirm the feature, establish intended access, share with appropriate permissions, verify actual access, and review it over time. Sharing credentials or assuming permissions are correct is not an adequate control.
 
@@ -184,15 +184,15 @@ Which sequence is appropriate?
 
 An associate wants to connect a work document source to Claude for an approved task. What should they check first?
 
-**A)** Connect the broadest source first, then remove access if sensitive material appears\
-**B)** Check organizational policy, connector permissions, and the data needed for the task\
-**C)** Use the associate's existing source permissions and assume they apply to the connector\
-**D)** Connect the source and rely on the prompt to limit which records Claude uses
+**A)** Check organizational policy, connector permissions, and the data needed for the task\
+**B)** Connect the source and rely on the prompt to limit which records Claude uses\
+**C)** Connect the broadest source first, then remove access if sensitive material appears\
+**D)** Use the associate's existing source permissions and assume they apply to the connector
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Confirm that the connector is permitted and grant only appropriate access. Escalate unclear permissions or sensitive-data questions to the responsible team.
 
@@ -206,10 +206,10 @@ An associate wants to connect a work document source to Claude for an approved t
 
 Project instructions say to use a formal tone in one paragraph and an informal tone throughout in another. What should the Project owner do?
 
-**A)** Place the more important tone instruction later so Claude is more likely to follow it\
+**A)** Remove project knowledge, since documents are likely causing the tone conflict\
 **B)** Resolve the conflict and test the revised instructions on representative tasks\
 **C)** Keep both instructions and ask Claude to choose the one that best fits each task\
-**D)** Remove project knowledge, since documents are likely causing the tone conflict
+**D)** Place the more important tone instruction later so Claude is more likely to follow it
 
 <details>
 <summary>Show Answer</summary>
@@ -228,15 +228,15 @@ Project instructions say to use a formal tone in one paragraph and an informal t
 
 You want to give Claude access to customer names but NOT credit card numbers. How?
 
-**A)** Provide the full record but instruct Claude not to reveal payment information\
-**B)** Filter data before providing to Claude—only include necessary fields  
-**C)** Mask card numbers but keep unrelated sensitive fields available\
-**D)** Use customer names only and assume no other fields can be inferred or exposed
+**A)** Use customer names only and assume no other fields can be inferred or exposed\
+**B)** Provide the full record but instruct Claude not to reveal payment information\
+**C)** Filter data before providing to Claude—only include necessary fields\
+**D)** Mask card numbers but keep unrelated sensitive fields available
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Data minimization: pre-filter to include only what Claude needs. Remove sensitive fields (credit cards, passwords). This reduces risk.
 
@@ -250,15 +250,15 @@ You want to give Claude access to customer names but NOT credit card numbers. Ho
 
 Your team revises Project instructions for customer support. How can the owner make changes easier to review and reverse?
 
-**A)** Keep a screenshot of the current instructions but not the reason for the change\
-**B)** Keep approved versions and a short record of changes in the team's chosen system\
-**C)** Record the change request but overwrite the approved instructions\
-**D)** Keep every draft version without identifying which one is active
+**A)** Record the change request but overwrite the approved instructions\
+**B)** Keep a screenshot of the current instructions but not the reason for the change\
+**C)** Keep every draft version without identifying which one is active\
+**D)** Keep approved versions and a short record of changes in the team's chosen system
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Recording the previous instructions, the change, and its purpose makes review and rollback possible if results deteriorate.
 
@@ -272,15 +272,15 @@ Your team revises Project instructions for customer support. How can the owner m
 
 You update a Project's instructions to make responses more concise. How do you verify they still work?
 
-**A)** Review a few outputs from the revised instructions after rollout\
-**B)** Test new prompt on representative samples before deploying  
+**A)** Test new prompt on representative samples before deploying\
+**B)** Review a few outputs from the revised instructions after rollout\
 **C)** Compare one typical output against the previous version and deploy if it is shorter\
 **D)** Test only short requests, since the instruction change affects response length
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Test configuration changes on representative examples before deployment. Verify: quality maintained, edge cases handled, performance acceptable.
 
@@ -318,24 +318,24 @@ Your Project uses an approved connector to reference team documents. A document 
 
 Your team repeats the same context in a recurring workflow, and output quality varies. Arrange a practical improvement cycle:
 
-1. Measure the repeated effort and identify the causes of variation.
-2. Confirm which requirements and source materials are stable and approved.
-3. Configure reusable instructions and appropriate persistent context.
-4. Test the configuration on representative tasks, including edge cases.
-5. Monitor quality and update the configuration when requirements change.
+1. Confirm which requirements and source materials are stable and approved.
+2. Monitor quality and update the configuration when requirements change.
+3. Test the configuration on representative tasks, including edge cases.
+4. Measure the repeated effort and identify the causes of variation.
+5. Configure reusable instructions and appropriate persistent context.
 
 Which sequence is appropriate?
 
-**A)** 2 → 3 → 1 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 5 → 2 → 4\
-**D)** 3 → 2 → 4 → 5 → 1\
-**E)** 2 → 1 → 5 → 3 → 4
+**A)** 1 → 5 → 4 → 3 → 2\
+**B)** 4 → 5 → 2 → 1 → 3\
+**C)** 5 → 1 → 3 → 2 → 4\
+**D)** 1 → 4 → 2 → 5 → 3\
+**E)** 4 → 1 → 5 → 3 → 2
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: E**
 
 **Explanation:** Measure and stabilize requirements before configuring reuse; test the change and continue monitoring it. Automating an unstable process can make its problems harder to see.
 
@@ -378,22 +378,22 @@ A Project response ignores a policy document the associate expected Claude to us
 
 1. Confirm the current, approved policy is in the Project knowledge.
 2. Check whether the request clearly identifies the relevant policy or section.
-3. Ask a focused question and request source references if available.
-4. Compare the response with the actual policy and identify the gap.
+3. Compare the response with the actual policy and identify the gap.
+4. Ask a focused question and request source references if available.
 5. Update the source or instructions if needed, then retest.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 5 → 2 → 4\
-**D)** 3 → 2 → 4 → 1 → 5\
-**E)** 2 → 3 → 1 → 5 → 4
+**A)** 1 → 2 → 4 → 3 → 5\
+**B)** 4 → 2 → 3 → 1 → 5\
+**C)** 2 → 1 → 4 → 3 → 5\
+**D)** 1 → 4 → 5 → 2 → 3\
+**E)** 2 → 4 → 1 → 5 → 3
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Verify the source is available and relevant, ask a targeted question, compare the response with the source, then correct and retest the configuration. Repeated rephrasing cannot establish that the answer is grounded.
 

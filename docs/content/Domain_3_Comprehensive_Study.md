@@ -32,13 +32,12 @@ Responsible use means:
 
 **What you must know:**
 - Don't share confidential business data with Claude without approval
-- Don't share PII (personal identifiable information) like SSNs, medical records
-- Don't share proprietary/trade secret information
+- Do not share PII (personally identifiable information) or trade secrets unless the use, service, and safeguards are explicitly approved
 - Treat Claude conversations as potentially logged/accessible
 
 **Why it matters:**
-- Data you send to Claude might be used in model improvements (unless you're on enterprise plan)
-- If leaked, your company is liable
+- Model-training use depends on the product, account settings, and applicable terms. For consumer accounts, check the training preference; commercial products have different default terms and exceptions. Consult Anthropic's [consumer terms update](https://www.anthropic.com/news/updates-to-our-consumer-terms) and [commercial data-use guidance](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training).
+- Unauthorized disclosure can harm people and expose the organization to legal or contractual consequences
 - Regulatory compliance (GDPR, HIPAA, SOX) requires care with sensitive data
 
 **Red flags:**
@@ -53,7 +52,7 @@ Responsible use means:
 - **Generalize:** "A client in the tech industry" instead of "Acme Corp"
 - **Abstract:** Describe the problem without sensitive details
 - **Ask permission:** Get approval before sharing confidential data
-- **Use Claude Projects with privacy controls:** For enterprise use
+- **Check controls:** Use only an approved service and configuration, with appropriate permissions, retention, and data-handling terms; a Project alone does not authorize sensitive data.
 
 **Example:**
 ```

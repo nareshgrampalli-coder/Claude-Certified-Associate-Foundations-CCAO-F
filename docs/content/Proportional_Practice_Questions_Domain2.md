@@ -37,24 +37,24 @@ Your marketing team creates customer case studies from interview notes. Customer
 
 Claude categorizes support tickets, and the team wants to improve the workflow after noticing occasional misroutes. Arrange these steps from diagnosis through follow-up:
 
-1. Define routing quality measures and identify high-impact ticket types.
-2. Review a representative sample of classifications and misroutes.
-3. Determine whether errors stem from categories, context, or instructions.
-4. Update the workflow and add review or escalation where needed.
-5. Monitor results and adjust using new evidence.
+1. Determine whether errors stem from categories, context, or instructions.
+2. Update the workflow and add review or escalation where needed.
+3. Define routing quality measures and identify high-impact ticket types.
+4. Monitor results and adjust using new evidence.
+5. Review a representative sample of classifications and misroutes.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 4 → 3 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 5 → 2 → 4\
-**D)** 3 → 2 → 1 → 5 → 4\
-**E)** 2 → 4 → 1 → 3 → 5
+**A)** 5 → 2 → 3 → 1 → 4\
+**B)** 1 → 5 → 3 → 4 → 2\
+**C)** 3 → 5 → 1 → 2 → 4\
+**D)** 3 → 1 → 4 → 5 → 2\
+**E)** 5 → 3 → 2 → 1 → 4
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Establish measures, examine representative results, diagnose causes, make targeted changes, and then monitor whether those changes work. Changing prompts before understanding the failure can introduce new errors.
 
@@ -100,23 +100,23 @@ Your team repeatedly supplies the same background, goals, constraints, and polic
 Your team spends most of its time reformatting Claude's responses. Arrange steps to improve the workflow without skipping quality checks:
 
 1. Document the required structure and acceptance criteria.
-2. Add the structure and constraints to a reusable prompt or workflow.
-3. Test it on representative documents.
-4. Review the output for formatting and content accuracy.
-5. Refine the workflow and monitor time saved and error rates.
+2. Review the output for formatting and content accuracy.
+3. Add the structure and constraints to a reusable prompt or workflow.
+4. Refine the workflow and monitor time saved and error rates.
+5. Test it on representative documents.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 5 → 4\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 4 → 2 → 5\
-**D)** 3 → 2 → 5 → 1 → 4\
-**E)** 2 → 3 → 1 → 4 → 5
+**A)** 3 → 1 → 5 → 4 → 2\
+**B)** 1 → 5 → 2 → 3 → 4\
+**C)** 3 → 5 → 1 → 2 → 4\
+**D)** 1 → 3 → 5 → 2 → 4\
+**E)** 5 → 3 → 4 → 1 → 2
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Define the target, configure the workflow, test it, review both format and accuracy, then refine and measure. A correctly formatted but inaccurate response is not a successful optimization.
 
@@ -157,24 +157,24 @@ Your workflow passes a draft from Claude to a reviewer, then back to Claude for 
 
 Your team plans to add Claude to a CRM workflow that contains sensitive fields. Arrange the implementation steps:
 
-1. Define the task and the minimum customer context it requires.
-2. Confirm organizational policy and approved integration permissions.
-3. Exclude unnecessary sensitive fields before data reaches Claude.
+1. Confirm organizational policy and approved integration permissions.
+2. Exclude unnecessary sensitive fields before data reaches Claude.
+3. Monitor operation and review failures or permission changes.
 4. Test with representative cases and verify access boundaries.
-5. Monitor operation and review failures or permission changes.
+5. Define the task and the minimum customer context it requires.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 2 → 5 → 4\
-**D)** 3 → 1 → 4 → 2 → 5\
-**E)** 2 → 3 → 5 → 1 → 4
+**A)** 5 → 2 → 1 → 3 → 4\
+**B)** 1 → 5 → 2 → 4 → 3\
+**C)** 2 → 5 → 4 → 1 → 3\
+**D)** 1 → 2 → 3 → 5 → 4\
+**E)** 5 → 1 → 2 → 4 → 3
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: E**
 
 **Explanation:** Establish data needs and authorization before configuring data minimization, testing, and monitoring. A prompt asking Claude to ignore sensitive data does not prevent the integration from sharing it.
 
@@ -190,15 +190,15 @@ Your workflow processes 100 customer requests daily. Claude processes 95 success
 
 What's the right approach?
 
-**A)** Retry all failed requests automatically without checking whether the same input caused the failure\
-**B)** Have humans handle failed requests and log error patterns  
-**C)** Send the failed requests through the same workflow again with no change\
-**D)** Pause the whole workflow until every failure type has been eliminated
+**A)** Send the failed requests through the same workflow again with no change\
+**B)** Pause the whole workflow until every failure type has been eliminated\
+**C)** Retry all failed requests automatically without checking whether the same input caused the failure\
+**D)** Have humans handle failed requests and log error patterns
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** 95% success is good. Focus on the 5 failures: humans handle them, log why they failed (edge cases, unusual formats). Use patterns to improve Claude prompts.
 
@@ -212,15 +212,15 @@ What's the right approach?
 
 You write for Claude: "Categorize this customer feedback as positive or negative." Some feedback is neutral or mixed.
 
-**A)** Keep two categories but add examples of neutral and mixed feedback to each\
-**B)** Workflow needs clearer specification with 3+ categories  
-**C)** Ask Claude to choose the closest category and omit uncertain cases\
+**A)** Workflow needs clearer specification with 3+ categories\
+**B)** Ask Claude to choose the closest category and omit uncertain cases\
+**C)** Keep two categories but add examples of neutral and mixed feedback to each\
 **D)** Let each support agent reinterpret the labels based on their experience
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Binary categories force false choices. Claude might categorize mixed feedback inconsistently. Better: "Categorize as positive/neutral/negative/mixed with confidence score."
 
@@ -236,8 +236,8 @@ Several teams will start using a Claude-assisted document-review workflow. Some 
 
 **A)** Rely on team leads to explain the process informally\
 **B)** Provide guidance and examples that explain review responsibilities and escalation paths\
-**C)** Provide a short tool demonstration but leave review ownership unspecified\
-**D)** Require users to review every output identically, regardless of risk or task
+**C)** Require users to review every output identically, regardless of risk or task\
+**D)** Provide a short tool demonstration but leave review ownership unspecified
 
 <details>
 <summary>Show Answer</summary>
@@ -256,15 +256,15 @@ Several teams will start using a Claude-assisted document-review workflow. Some 
 
 Your workflow handles customer support data. Local privacy regulations (GDPR, CCPA) restrict where data can be processed.
 
-**A)** Remove names but transmit all other fields before checking the region rules\
-**B)** Check Claude's data processing locations and compliance status  
-**C)** Rely on a generic privacy notice without reviewing the particular processing setup\
-**D)** Avoid all AI use, without assessing whether an approved configuration is available
+**A)** Avoid all AI use, without assessing whether an approved configuration is available\
+**B)** Remove names but transmit all other fields before checking the region rules\
+**C)** Check Claude's data processing locations and compliance status\
+**D)** Rely on a generic privacy notice without reviewing the particular processing setup
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Different regulations restrict data processing by region. Verify Claude's data handling against requirements (Anthropic does have security/privacy info).
 
@@ -278,15 +278,15 @@ Your workflow handles customer support data. Local privacy regulations (GDPR, CC
 
 You implement a workflow but don't track metrics. After 3 months, you don't know if it's working.
 
-**A)** Track adoption counts only, since more use indicates greater value\
-**B)** Track output quality, processing time, error rates, and cost  
-**C)** Track average response time but not quality or failure patterns\
-**D)** Collect user comments informally without defining success criteria
+**A)** Track average response time but not quality or failure patterns\
+**B)** Collect user comments informally without defining success criteria\
+**C)** Track adoption counts only, since more use indicates greater value\
+**D)** Track output quality, processing time, error rates, and cost
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Monitor: quality scores, processing time per request, error rates, cost per request. Use data to identify improvements and ROI.
 
@@ -302,15 +302,15 @@ Your workflow processes documents, some of which are 50 pages long. The chosen m
 
 Is this a problem?
 
-**A)** Estimate from page count alone and assume the model has sufficient room\
-**B)** Possibly—depends on how you're using context  
-**C)** Include only the document and ignore instructions and conversation history\
-**D)** Split every document into equal page counts before testing retrieval quality
+**A)** Possibly—depends on how you're using context\
+**B)** Split every document into equal page counts before testing retrieval quality\
+**C)** Estimate from page count alone and assume the model has sufficient room\
+**D)** Include only the document and ignore instructions and conversation history
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** 50 pages might fit, but if you also include instructions, examples, templates—context fills quickly. Test with real data. Have fallback for documents exceeding limits.
 
@@ -325,9 +325,9 @@ Is this a problem?
 Different team members use Claude different ways, leading to inconsistent outputs for the same task.
 
 **A)** Let each member personalize outputs, then reconcile them only at the final stage\
-**B)** Standardize prompts and workflows across team  
-**C)** Standardize the wording but allow team members to change input requirements\
-**D)** Compare outputs once, then leave the workflow unchanged
+**B)** Standardize prompts and workflows across team\
+**C)** Compare outputs once, then leave the workflow unchanged\
+**D)** Standardize the wording but allow team members to change input requirements
 
 <details>
 <summary>Show Answer</summary>
@@ -347,14 +347,14 @@ Different team members use Claude different ways, leading to inconsistent output
 Your workflow processes low-risk, non-consequential customer feedback. Review shows a low error rate, but checking every item takes 2 hours/day.
 
 **A)** Keep full review indefinitely because low current error rates prove the process is safe\
-**B)** Consider risk-based random sampling, with a plan to increase review if errors rise\
-**C)** Stop review because the task is currently classified as low risk\
+**B)** Stop review because the task is currently classified as low risk\
+**C)** Consider risk-based random sampling, with a plan to increase review if errors rise\
 **D)** Review only the items that Claude flags as uncertain
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** For a low-risk task with measured performance, random sampling may reduce review time. Choose the sample based on acceptable risk and error rates; sampling does not guarantee detection. High-stakes decisions may require individual review.
 
@@ -368,15 +368,15 @@ Your workflow processes low-risk, non-consequential customer feedback. Review sh
 
 Your team needs Claude to reference approved customer-support documents stored in a supported connected source. What should the associate do?
 
-**A)** Ask a source owner to enable access first, then confirm the connector respects individual permissions\
-**B)** Check whether an approved connector is available, review its access, and test with authorized content\
-**C)** Use an associate's existing access and assume it is appropriate for the whole team\
-**D)** Test the connector on real customer records before confirming approval
+**A)** Test the connector on real customer records before confirming approval\
+**B)** Use an associate's existing access and assume it is appropriate for the whole team\
+**C)** Ask a source owner to enable access first, then confirm the connector respects individual permissions\
+**D)** Check whether an approved connector is available, review its access, and test with authorized content
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Supported connectors can make authorized sources available. Check organizational policy and permissions, then verify important information against the source.
 
@@ -390,15 +390,15 @@ Your team needs Claude to reference approved customer-support documents stored i
 
 Your team tries using Claude but worries "won't it replace us?" What's the healthy approach?
 
-**A)** Automate routine responses first and decide later which decisions need human review\
-**B)** Humans and Claude work together—Claude handles routine tasks, humans handle judgment  
+**A)** Humans and Claude work together—Claude handles routine tasks, humans handle judgment\
+**B)** Avoid the tool until every possible task can be automated safely\
 **C)** Keep humans involved only when a user complains about an output\
-**D)** Avoid the tool until every possible task can be automated safely
+**D)** Automate routine responses first and decide later which decisions need human review
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Healthy workflows: Claude speeds up routine tasks (summarization, drafting, categorization), humans handle judgment, approval, edge cases, strategy. This amplifies human capability.
 
@@ -412,10 +412,10 @@ Your team tries using Claude but worries "won't it replace us?" What's the healt
 
 Users say Claude outputs are unhelpful but other users are satisfied. What's happening?
 
-**A)** Roll back the workflow for all users before identifying what differs\
+**A)** Standardize the prompt immediately, before checking whether complaints share a cause\
 **B)** Likely: different user contexts, expectations, or use cases. Analyze complaint patterns
 **C)** Interview only the satisfied users to learn which features are working\
-**D)** Standardize the prompt immediately, before checking whether complaints share a cause
+**D)** Roll back the workflow for all users before identifying what differs
 
 <details>
 <summary>Show Answer</summary>
@@ -434,15 +434,15 @@ Users say Claude outputs are unhelpful but other users are satisfied. What's hap
 
 A team has piloted a Claude-assisted meeting-summary workflow. Before recommending broader adoption, what should the associate do?
 
-**A)** Expand to the most enthusiastic users and collect informal feedback\
-**B)** Compare quality and time saved, collect feedback, and define review and escalation steps\
-**C)** Compare average completion time but leave output quality and responsibility unchanged\
-**D)** Set a scale-up date based on the pilot's best-performing week
+**A)** Set a scale-up date based on the pilot's best-performing week\
+**B)** Expand to the most enthusiastic users and collect informal feedback\
+**C)** Compare quality and time saved, collect feedback, and define review and escalation steps\
+**D)** Compare average completion time but leave output quality and responsibility unchanged
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Evaluate the pilot against its goals, identify recurring problems, and define appropriate ownership and review before expanding the workflow.
 

@@ -66,24 +66,24 @@ Claude reports that "73% of organizations improved productivity by 40%" and cite
 
 Claude lists risks for a healthcare AI product. Arrange a review process that addresses potential omissions:
 
-1. Define the product, users, data, and intended use.
-2. Identify relevant regulatory and organizational requirements with qualified experts.
+1. Document unresolved issues and escalate before decisions or deployment.
+2. Define the product, users, data, and intended use.
 3. Map Claude's listed risks against those requirements.
-4. Investigate gaps and verify material claims with authoritative sources.
-5. Document unresolved issues and escalate before decisions or deployment.
+4. Identify relevant regulatory and organizational requirements with qualified experts.
+5. Investigate gaps and verify material claims with authoritative sources.
 
 Which sequence is appropriate?
 
-**A)** 3 → 1 → 2 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 2 → 3 → 5 → 1 → 4\
-**D)** 1 → 3 → 4 → 2 → 5\
+**A)** 2 → 4 → 3 → 5 → 1\
+**B)** 4 → 3 → 1 → 2 → 5\
+**C)** 2 → 3 → 5 → 4 → 1\
+**D)** 3 → 4 → 5 → 1 → 2\
 **E)** 3 → 2 → 4 → 5 → 1
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Establish scope, identify applicable requirements, compare the response against them, verify gaps, and escalate unresolved matters. A list that sounds comprehensive is not evidence that it is complete.
 
@@ -126,19 +126,19 @@ In one document, Claude gives two different context-window figures for the same 
 
 Claude's long technical specification is difficult to scan. Arrange a safe restructuring process:
 
-1. Identify the intended readers and the decisions they need to make.
+1. Ask Claude to restructure the content without changing technical claims.
 2. Define a useful hierarchy of sections, headings, and summaries.
-3. Ask Claude to restructure the content without changing technical claims.
-4. Compare the revised document with the source for completeness and accuracy.
+3. Compare the revised document with the source for completeness and accuracy.
+4. Identify the intended readers and the decisions they need to make.
 5. Test readability with representative users and refine.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 5 → 2 → 4\
-**D)** 3 → 2 → 4 → 1 → 5\
-**E)** 2 → 3 → 1 → 5 → 4
+**A)** 2 → 1 → 4 → 5 → 3\
+**B)** 4 → 2 → 1 → 3 → 5\
+**C)** 4 → 1 → 5 → 2 → 3\
+**D)** 2 → 4 → 1 → 3 → 5\
+**E)** 1 → 2 → 3 → 4 → 5
 
 <details>
 <summary>Show Answer</summary>
@@ -157,15 +157,15 @@ Which sequence is appropriate?
 
 You're using Claude to brainstorm creative ideas for a company outing. Claude suggests renting a yacht from Monaco.
 
-**A)** Verify every suggested venue before deciding whether the ideas are useful\
-**B)** Check likely feasibility and budget before sharing a shortlist\
-**C)** This is low-risk brainstorming; use your judgment  
-**D)** Reject all ideas that do not include current availability and confirmed pricing
+**A)** This is low-risk brainstorming; use your judgment\
+**B)** Verify every suggested venue before deciding whether the ideas are useful\
+**C)** Reject all ideas that do not include current availability and confirmed pricing\
+**D)** Check likely feasibility and budget before sharing a shortlist
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: C**
+**Correct Answer: A**
 
 **Explanation:** Brainstorm ideas are exploratory; perfect accuracy not required. Your judgment filters to what's feasible/budgeted. Verification depth should match stakes.
 
@@ -203,15 +203,15 @@ Claude proposes a legal strategy for a $5M contract dispute. Claude cites: "Smit
 
 Claude describes its "latest features" without citing a current product source. The response could be based on older model knowledge.
 
-**A)** Ask Claude whether its model knowledge includes recent releases\
-**B)** Claude's information might be outdated; check documentation\
-**C)** Use the response if it is consistent with a feature you remember\
-**D)** Discard all of Claude's product information, including stable background details
+**A)** Use the response if it is consistent with a feature you remember\
+**B)** Discard all of Claude's product information, including stable background details\
+**C)** Claude's information might be outdated; check documentation\
+**D)** Ask Claude whether its model knowledge includes recent releases
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Model knowledge has a cutoff. Depending on the product and settings, Claude may also have access to search or connected sources, but recent claims still need verification against current official information.
 
@@ -225,15 +225,15 @@ Claude describes its "latest features" without citing a current product source. 
 
 Claude provides 15 specific competitor capability claims, but gives no verifiable sources. What is the best next step?
 
-**A)** Treat detailed claims as likely accurate unless they conflict with known facts\
-**B)** Request sources and independently verify the claims before using them\
-**C)** Ask Claude to identify which claims it is least certain about and verify only those\
-**D)** Use the claims internally but omit the sources from the final report
+**A)** Ask Claude to identify which claims it is least certain about and verify only those\
+**B)** Use the claims internally but omit the sources from the final report\
+**C)** Treat detailed claims as likely accurate unless they conflict with known facts\
+**D)** Request sources and independently verify the claims before using them
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Unsourced claims can be correct or incorrect. Ask for supporting sources and check them directly. Search may be available depending on the product and settings, but generated citations still need verification.
 
@@ -247,15 +247,15 @@ Claude provides 15 specific competitor capability claims, but gives no verifiabl
 
 Claude is asked about software engineering productivity factors and answers: "Use better developers and tools. That's it."
 
-**A)** Ask Claude to add examples while keeping the same two-factor conclusion\
-**B)** This answer oversimplifies complex dynamics\
-**C)** Accept the answer as a concise summary because the question was broad\
-**D)** Replace the response with a longer list without checking which factors matter
+**A)** This answer oversimplifies complex dynamics\
+**B)** Replace the response with a longer list without checking which factors matter\
+**C)** Ask Claude to add examples while keeping the same two-factor conclusion\
+**D)** Accept the answer as a concise summary because the question was broad
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Relevant factors can include communication, scope, technical debt, processes, documentation, and organizational support. A two-factor answer misses important context.
 
@@ -272,10 +272,10 @@ Claude generates a customer FAQ with inconsistent formatting:
 - Questions 6-10: Plain text with 1-sentence answers
 - Questions 11-15: Italicized headings with medium answers
 
-**A)** Keep the variation because different answer lengths can help different readers\
+**A)** Standardize the headings but leave answer depth inconsistent\
 **B)** This is inconsistent and needs standardization\
-**C)** Standardize the headings but leave answer depth inconsistent\
-**D)** Rewrite every answer to the same length without checking whether key details are lost
+**C)** Rewrite every answer to the same length without checking whether key details are lost\
+**D)** Keep the variation because different answer lengths can help different readers
 
 <details>
 <summary>Show Answer</summary>
@@ -294,15 +294,15 @@ Claude generates a customer FAQ with inconsistent formatting:
 
 You ask Claude about "our internal product roadmap priorities" without providing context, and no internal connector is enabled. What should you do?
 
-**A)** Ask Claude to infer likely priorities from public product announcements\
-**B)** Provide the relevant approved context or use an authorized connector\
-**C)** Provide an old roadmap and ask Claude to extrapolate current priorities\
-**D)** Use a plausible answer as a placeholder without clearly labeling it as unverified\
+**A)** Provide an old roadmap and ask Claude to extrapolate current priorities\
+**B)** Use a plausible answer as a placeholder without clearly labeling it as unverified\
+**C)** Provide the relevant approved context or use an authorized connector\
+**D)** Ask Claude to infer likely priorities from public product announcements\
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Claude cannot know the private roadmap unless the information is provided or made available through an authorized integration. Without it, Claude may ask for clarification or produce unsupported assumptions.
 
@@ -318,15 +318,15 @@ You ask Claude about "our internal product roadmap priorities" without providing
 
 Claude is asked: "Should we use AI in our business?" Claude answers: "Yes, definitely. AI will solve all problems."
 
-**A)** Ask Claude to make the recommendation more confident and concise\
-**B)** This lacks nuance and is oversimplified\
-**C)** Accept the conclusion if it is supported by one successful example\
-**D)** Focus on projected benefits and defer costs and risks until implementation
+**A)** Accept the conclusion if it is supported by one successful example\
+**B)** Ask Claude to make the recommendation more confident and concise\
+**C)** Focus on projected benefits and defer costs and risks until implementation\
+**D)** This lacks nuance and is oversimplified
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** "Definitely" and "solve all problems" = oversimplification and bias. Real answer: "It depends on specific use case, risks, costs, alternatives."
 
@@ -340,15 +340,15 @@ Claude is asked: "Should we use AI in our business?" Claude answers: "Yes, defin
 
 Claude claims: "90% of AI projects fail in the first year." You're using this stat for a presentation.
 
-**A)** Use the statistic if a second AI system produces the same figure\
-**B)** Find the original source for the 90% claim\
+**A)** Find the original source for the 90% claim\
+**B)** Use the statistic if a second AI system produces the same figure\
 **C)** Cite Claude as the source and label the figure as an estimate\
 **D)** Replace the exact figure with "most projects" without checking the underlying claim
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Specific statistics need source verification. Presenting wrong stats damages credibility. For presentations, cite original sources, not Claude.
 
@@ -362,10 +362,10 @@ Claude claims: "90% of AI projects fail in the first year." You're using this st
 
 Claude reviews a specialized business forecasting method and provides detailed feedback. The associate is not qualified to validate the underlying methodology.
 
-**A)** Treat the detailed review as reliable if its terminology matches the paper\
-**B)** Claude might miss technical nuances a human expert would catch  
-**C)** Ask Claude to critique its own review and rely on the revised version\
-**D)** Use the feedback for a low-stakes decision without consulting anyone
+**A)** Ask Claude to critique its own review and rely on the revised version\
+**B)** Claude might miss technical nuances a human expert would catch\
+**C)** Use the feedback for a low-stakes decision without consulting anyone\
+**D)** Treat the detailed review as reliable if its terminology matches the paper
 
 <details>
 <summary>Show Answer</summary>
@@ -385,14 +385,14 @@ Claude reviews a specialized business forecasting method and provides detailed f
 Claude's market analysis relies on figures that are several years old for a rapidly changing sector.
 
 **A)** Keep the figures if they are from a reputable source, regardless of age\
-**B)** Check whether more recent reliable data is needed for the decision\
-**C)** Update only the headline figure and retain the older comparison data\
-**D)** Remove all historical data rather than explain its relevance
+**B)** Remove all historical data rather than explain its relevance\
+**C)** Check whether more recent reliable data is needed for the decision\
+**D)** Update only the headline figure and retain the older comparison data
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Data freshness depends on the decision and the rate of change. Check current reliable sources and explain the date and limitations of the evidence used.
 
@@ -406,15 +406,15 @@ Claude's market analysis relies on figures that are several years old for a rapi
 
 Claude proposes a customer support solution assuming "all customers have internet and read English." You operate in a multilingual, low-bandwidth region.
 
-**A)** Add a note about translation while retaining the internet-only service design\
-**B)** The solution ignores important constraints\
-**C)** Pilot the solution in the best-connected, English-speaking customer segment first\
-**D)** Assume customers can use a family member's connection or translation
+**A)** Pilot the solution in the best-connected, English-speaking customer segment first\
+**B)** Assume customers can use a family member's connection or translation\
+**C)** Add a note about translation while retaining the internet-only service design\
+**D)** The solution ignores important constraints
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Claude made unstated assumptions about connectivity and language. These assumptions are WRONG for your context. Always ask: "What assumptions are you making?"
 
@@ -428,15 +428,15 @@ Claude proposes a customer support solution assuming "all customers have interne
 
 Claude provides one recommendation for handling a customer complaint. You need a decision but only have one perspective.
 
-**A)** Ask Claude to defend its recommendation before considering alternatives\
-**B)** Ask Claude for alternative perspectives and tradeoffs  
-**C)** Request three alternatives but compare them only on implementation cost\
-**D)** Ask a colleague to choose between Claude's recommendation and one opposing view
+**A)** Ask Claude for alternative perspectives and tradeoffs\
+**B)** Ask a colleague to choose between Claude's recommendation and one opposing view\
+**C)** Ask Claude to defend its recommendation before considering alternatives\
+**D)** Request three alternatives but compare them only on implementation cost
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** One recommendation = incomplete picture. Different stakeholders see different solutions. Explore alternatives: customer success vs finance vs engineering perspectives.
 
@@ -450,10 +450,10 @@ Claude provides one recommendation for handling a customer complaint. You need a
 
 Claude provides a process for a specific customer scenario that contradicts your 5 years of real-world experience.
 
-**A)** Reject Claude's process because it conflicts with your past experience\
-**B)** Trust your domain experience; verify Claude's approach  
+**A)** Ask Claude to revise the process until it matches your usual practice\
+**B)** Trust your domain experience; verify Claude's approach\
 **C)** Follow Claude's process if it is described clearly and consistently\
-**D)** Ask Claude to revise the process until it matches your usual practice
+**D)** Reject Claude's process because it conflicts with your past experience
 
 <details>
 <summary>Show Answer</summary>
@@ -472,15 +472,15 @@ Claude provides a process for a specific customer scenario that contradicts your
 
 You receive Claude output that is detailed, well-formatted, comprehensive, well-written, and persuasive—but contains no sources.
 
-**A)** Use it for low-risk decisions because the writing is polished\
-**B)** This output looks good but needs verification  
-**C)** Verify only the central claim, since the rest is supporting detail\
+**A)** Verify only the central claim, since the rest is supporting detail\
+**B)** Use it for low-risk decisions because the writing is polished\
+**C)** This output looks good but needs verification\
 **D)** Add a generic disclaimer and treat the content as sufficiently checked
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Quality presentation ≠ accuracy. Persuasive writing can hide hallucinations. Lack of sources = red flag. Claude is very good at making false info sound true.
 

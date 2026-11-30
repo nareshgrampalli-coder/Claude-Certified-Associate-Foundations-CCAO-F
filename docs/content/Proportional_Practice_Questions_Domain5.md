@@ -37,24 +37,24 @@ An operations associate needs a draft agenda for a one-time internal meeting. Wh
 
 Your team wants authorized members to use shared reference documents across recurring conversations in a Project. Arrange these setup steps:
 
-1. Confirm the plan and sharing controls support the intended collaboration.
+1. Test representative questions and check responses against the sources.
 2. Select current, relevant documents and check that sharing is authorized.
-3. Add the material to Project knowledge and write focused instructions.
-4. Test representative questions and check responses against the sources.
+3. Confirm the plan and sharing controls support the intended collaboration.
+4. Add the material to Project knowledge and write focused instructions.
 5. Review access and refresh the knowledge as the project changes.
 
 Which sequence is appropriate?
 
-**A)** 2 → 3 → 1 → 5 → 4\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 3 → 1 → 4 → 2 → 5\
-**D)** 1 → 3 → 5 → 4 → 2\
-**E)** 2 → 1 → 5 → 3 → 4
+**A)** 2 → 3 → 5 → 4 → 1\
+**B)** 3 → 4 → 5 → 1 → 2\
+**C)** 3 → 2 → 4 → 1 → 5\
+**D)** 2 → 4 → 3 → 5 → 1\
+**E)** 4 → 3 → 1 → 2 → 5
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Check capability and authorization before adding current sources, then configure, test, and maintain the shared Project. Reusable context still needs access control and verification.
 
@@ -96,23 +96,23 @@ Your team is choosing among available Claude models for a task with quality, lat
 A consultant needs a briefing on recent public announcements and wants to inspect supporting sources. Arrange these steps:
 
 1. Define the topic, timeframe, and questions for the briefing.
-2. Use an available research or web-search capability to find current sources.
-3. Inspect source relevance, authority, and publication dates.
+2. Inspect source relevance, authority, and publication dates.
+3. Summarize findings with traceable sources and note remaining uncertainty.
 4. Verify important claims against the cited material.
-5. Summarize findings with traceable sources and note remaining uncertainty.
+5. Use an available research or web-search capability to find current sources.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 2 → 5 → 4\
-**D)** 2 → 3 → 5 → 1 → 4\
-**E)** 3 → 2 → 1 → 4 → 5
+**A)** 1 → 2 → 5 → 3 → 4\
+**B)** 5 → 2 → 3 → 1 → 4\
+**C)** 5 → 1 → 2 → 4 → 3\
+**D)** 1 → 5 → 2 → 4 → 3\
+**E)** 2 → 5 → 1 → 4 → 3
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Set scope, gather sources, assess them, verify claims, and preserve traceability in the briefing. Search results and citations still require human review.
 
@@ -153,24 +153,24 @@ Your team needs Claude to describe product images. Which TWO actions are appropr
 
 Your task requires processing a long document. Arrange the model-selection checks:
 
-1. Estimate the document's token count and include instructions and expected output.
-2. Check current context limits for available models.
-3. Identify the task's quality, latency, and cost requirements.
-4. Test retrieval and output quality on representative sections.
-5. Select a suitable approach and verify it on the full task.
+1. Check current context limits for available models.
+2. Test retrieval and output quality on representative sections.
+3. Select a suitable approach and verify it on the full task.
+4. Estimate the document's token count and include instructions and expected output.
+5. Identify the task's quality, latency, and cost requirements.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 4 → 2 → 5 → 3\
-**D)** 3 → 2 → 4 → 1 → 5\
-**E)** 2 → 3 → 1 → 5 → 4
+**A)** 1 → 5 → 4 → 3 → 2\
+**B)** 5 → 1 → 2 → 4 → 3\
+**C)** 1 → 4 → 5 → 2 → 3\
+**D)** 4 → 2 → 1 → 3 → 5\
+**E)** 4 → 1 → 5 → 2 → 3
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: E**
 
 **Explanation:** Account for the full input, check current limits and task constraints, test retrieval, then validate the selected approach. Page count alone does not establish token usage or quality.
 
@@ -184,10 +184,10 @@ Which sequence is appropriate?
 
 A trainer wants an editable handout displayed separately from the chat so it can be refined during a conversation. Which feature is a good fit?
 
-**A)** Ask Claude to keep the draft in the chat and scroll back to find each revision\
+**A)** Export the first response and revise it outside Claude without further iteration\
 **B)** Create an Artifact for the handout\
 **C)** Put the handout in Project knowledge so it is treated as reference material\
-**D)** Export the first response and revise it outside Claude without further iteration
+**D)** Ask Claude to keep the draft in the chat and scroll back to find each revision
 
 <details>
 <summary>Show Answer</summary>
@@ -206,15 +206,15 @@ A trainer wants an editable handout displayed separately from the chat so it can
 
 A team drafts short internal status updates. Quality is acceptable with a faster, lower-cost model. What is the best model-selection approach?
 
-**A)** Use the higher-cost model so the team has room to improve quality later\
-**B)** Use the faster model while checking that it meets the team's quality needs\
-**C)** Keep the faster model because the current sample is acceptable, without measuring errors\
-**D)** Switch models based on one poor output rather than comparing representative tasks
+**A)** Keep the faster model because the current sample is acceptable, without measuring errors\
+**B)** Switch models based on one poor output rather than comparing representative tasks\
+**C)** Use the faster model while checking that it meets the team's quality needs\
+**D)** Use the higher-cost model so the team has room to improve quality later
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Match capability, speed, and cost to the task. Representative testing and appropriate review establish whether the faster model is suitable.
 
@@ -228,15 +228,15 @@ A team drafts short internal status updates. Quality is acceptable with a faster
 
 A team wants shared Projects with appropriate administrative controls. How should the associate evaluate available Claude plans?
 
-**A)** Choose a plan based on the number of users, then verify controls after purchase\
-**B)** Compare current plan features and organizational requirements, including access controls\
+**A)** Assume project sharing automatically includes the administration features the organization needs\
+**B)** Choose a plan based on the number of users, then verify controls after purchase\
 **C)** Select the least expensive plan and manage missing controls through team guidance\
-**D)** Assume project sharing automatically includes the administration features the organization needs
+**D)** Compare current plan features and organizational requirements, including access controls
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Features, limits, and administrative controls can differ by plan and change over time. Check current product information against the team's requirements and policies.
 
@@ -250,15 +250,15 @@ A team wants shared Projects with appropriate administrative controls. How shoul
 
 A basic model gives incomplete comparisons for a complicated, high-stakes planning task. What should the associate do?
 
-**A)** Re-prompt the basic model until the comparison is complete, without checking output quality\
-**B)** Test a more capable available model against the task's quality, speed, and cost needs\
-**C)** Move immediately to the most capable model and assume its conclusions need less review\
-**D)** Break the task into smaller prompts without assessing whether synthesis remains accurate
+**A)** Test a more capable available model against the task's quality, speed, and cost needs\
+**B)** Move immediately to the most capable model and assume its conclusions need less review\
+**C)** Break the task into smaller prompts without assessing whether synthesis remains accurate\
+**D)** Re-prompt the basic model until the comparison is complete, without checking output quality
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** More demanding work may benefit from a more capable model, but the choice should be based on representative evaluation and practical constraints. Important conclusions still need human review.
 
@@ -295,14 +295,14 @@ A marketer needs Claude to draft copy using a specific approved product brief fo
 A stakeholder wants a custom Claude integration with an internal application. The associate can identify the business need but is not qualified to design the integration. What is the best next step?
 
 **A)** Recommend a familiar integration pattern and ask developers to validate it later\
-**B)** Document the requirements and involve the appropriate developer or architect\
-**C)** Approve a small production pilot before the technical team reviews access and risks\
+**B)** Approve a small production pilot before the technical team reviews access and risks\
+**C)** Document the requirements and involve the appropriate developer or architect\
 **D)** Describe the business outcome only and leave implementation risks undocumented
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: C**
 
 **Explanation:** Associates identify use cases and limitations; complex technical implementations require suitable technical and security expertise.
 
@@ -345,24 +345,24 @@ Claude's customer-service responses are inconsistent. Which TWO first steps are 
 
 An associate's simple drafting workflow is slow because each request includes lengthy background. Arrange these optimization steps:
 
-1. Measure the current time and define the minimum quality requirements.
-2. Remove context unrelated to the task while preserving necessary information.
-3. Test suitable available models or workflow settings on representative tasks.
-4. Compare speed and output quality, including review effort.
-5. Adopt the change only if it meets requirements, then monitor results.
+1. Compare speed and output quality, including review effort.
+2. Adopt the change only if it meets requirements, then monitor results.
+3. Remove context unrelated to the task while preserving necessary information.
+4. Test suitable available models or workflow settings on representative tasks.
+5. Measure the current time and define the minimum quality requirements.
 
 Which sequence is appropriate?
 
-**A)** 2 → 1 → 3 → 4 → 5\
-**B)** 1 → 2 → 3 → 4 → 5\
-**C)** 1 → 3 → 2 → 5 → 4\
-**D)** 3 → 2 → 4 → 1 → 5\
-**E)** 2 → 3 → 1 → 4 → 5
+**A)** 5 → 3 → 4 → 1 → 2\
+**B)** 5 → 4 → 3 → 2 → 1\
+**C)** 3 → 5 → 4 → 1 → 2\
+**D)** 3 → 4 → 5 → 1 → 2\
+**E)** 4 → 3 → 1 → 5 → 2
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
 **Explanation:** Establish a baseline, remove irrelevant context, test possible changes, compare both efficiency and quality, and monitor the result. Cutting necessary review criteria is not a safe optimization.
 
@@ -376,15 +376,15 @@ Which sequence is appropriate?
 
 An associate's long conversation no longer includes all the information needed for a new task. What is a practical next step?
 
-**A)** Ask Claude to continue from its last response and rely on earlier context remaining available\
-**B)** Start a focused conversation with a checked summary and relevant source material\
-**C)** Keep the same conversation but repeat only the latest request\
-**D)** Copy the entire conversation into a new chat, including unrelated material
+**A)** Keep the same conversation but repeat only the latest request\
+**B)** Copy the entire conversation into a new chat, including unrelated material\
+**C)** Ask Claude to continue from its last response and rely on earlier context remaining available\
+**D)** Start a focused conversation with a checked summary and relevant source material
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: D**
 
 **Explanation:** Context limits and conversation history can affect what is available. Carry forward verified essentials and provide the relevant source material again.
 
