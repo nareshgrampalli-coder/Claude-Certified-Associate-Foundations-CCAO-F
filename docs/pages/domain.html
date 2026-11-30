@@ -36,6 +36,15 @@
         blockquote { margin: 20px 0; padding: 1px 18px; border-left: 4px solid #667eea; background: #f6f7ff; }
         details { margin: 15px 0; padding: 15px; background: #fff9e6; border: 1px solid #ffe6cc; border-radius: 5px; }
         summary { cursor: pointer; font-weight: bold; color: #805500; }
+        .fluency-practice { margin-top: 20px; }
+        .fluency-practice fieldset { border: 0; padding: 0; margin: 20px 0; }
+        .fluency-practice legend { font-weight: bold; }
+        .fluency-option { display: flex; gap: 10px; align-items: baseline; padding: 12px; margin: 8px 0; border: 1px solid #d5daee; border-radius: 5px; cursor: pointer; }
+        .fluency-practice button { padding: 10px 18px; border: 0; border-radius: 5px; background: #4055b2; color: white; font: inherit; font-weight: bold; cursor: pointer; }
+        .fluency-practice button:disabled { opacity: 0.6; cursor: not-allowed; }
+        .fluency-feedback { margin-top: 20px; padding: 15px; border-left: 4px solid #667eea; border-radius: 5px; background: #f0f3ff; }
+        .fluency-feedback h4 { margin: 0; }
+        .fluency-navigation { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
         .related { margin-top: 30px; }
         .related a { color: #4055b2; font-weight: bold; }
         [hidden] { display: none !important; }
@@ -49,6 +58,7 @@
         <div id="content" aria-live="polite">Loading content...</div>
         <p class="related"><a id="related-link" hidden></a></p>
     </main>
+    <script src="../assets/js/fluency-practice.js"></script>
     <script>
         async function loadDomain() {
             const params = new URLSearchParams(window.location.search);
@@ -74,7 +84,9 @@
                 if (typeof marked === 'undefined') throw new Error('Markdown renderer unavailable');
                 content.innerHTML = marked.parse(await response.text());
 
-                if (!isFluency) {
+                if (isFluency) {
+                    initializeFluencyPractice(content);
+                } else {
                     const related = document.getElementById('related-link');
                     related.href = `domain.html?domain=${domain}&type=${type === 'study' ? 'practice' : 'study'}`;
                     related.textContent = type === 'study' ? 'Practice questions for this domain →' : 'Study material for this domain →';

@@ -74,10 +74,12 @@ task—not relying on prompting alone.
 
 ## Practice: AI Fluency and the 4D Framework
 
-Try each scenario before opening its answer. These questions are specific to
-the 4D Framework and are separate from the randomized domain practice exam.
+Choose an answer and submit it to see feedback. Use Previous and Next to
+review the questions; progress lasts until you leave or reload the page.
+These questions are specific to the 4D Framework and are separate from the
+randomized domain practice exam.
 
-### Question 1: Delegation
+### Question 1
 
 A team uses Claude to draft responses to customer complaints. Some complaints
 involve refunds that require a manager's approval. What is the best division
@@ -96,15 +98,15 @@ review.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: A.** Delegation assigns suitable drafting work to Claude
+**Correct answer: A.** **Framework: Delegation.** Delegation assigns suitable drafting work to Claude
 while preserving human responsibility for refund decisions and their handoff.
 
 </details>
 
-### Question 2: Description
+### Question 2
 
 Claude produces a generic training summary that omits important actions.
-Which prompt revision best demonstrates Description?
+Which prompt revision is most appropriate?
 
 **A)** Ask Claude to make the answer more impressive without further context.
 
@@ -118,15 +120,15 @@ action owners, and unresolved items in a defined format.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: C.** Description provides the objective, context, and
+**Correct answer: C.** **Framework: Description.** Description provides the objective, context, and
 expected output. Missing information should be flagged rather than invented.
 
 </details>
 
-### Question 3: Discernment
+### Question 3
 
 Claude produces a polished report with citations and a claim that could
-influence a purchasing decision. What best demonstrates Discernment?
+influence a purchasing decision. What is the best next step?
 
 **A)** Accept the claim because the report includes citations.
 
@@ -140,16 +142,16 @@ and limitations before use.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: B.** Discernment evaluates evidence and fitness for purpose;
+**Correct answer: B.** **Framework: Discernment.** Discernment evaluates evidence and fitness for purpose;
 fluent text, confidence, and a citation alone do not establish accuracy.
 
 </details>
 
-### Question 4: Diligence
+### Question 4
 
 A colleague wants to paste customer records into an AI tool to draft a
 newsletter. The records contain personal details not needed for the task.
-What best demonstrates Diligence?
+What is the most responsible next step?
 
 **A)** Paste everything and ask Claude not to repeat personal details.
 
@@ -163,12 +165,12 @@ remaining data use are authorized under organizational policy.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: D.** Diligence includes data minimization, authorized use,
+**Correct answer: D.** **Framework: Diligence.** Diligence includes data minimization, authorized use,
 and human accountability for protecting information.
 
 </details>
 
-### Question 5: Delegation
+### Question 5
 
 A financial analyst needs to reconcile a set of figures and explain the
 results to a client. Which division of work is most appropriate?
@@ -185,12 +187,12 @@ draft an explanation, and have the analyst verify and approve it.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: C.** Delegation matches each step to an appropriate tool or
+**Correct answer: C.** **Framework: Delegation.** Delegation matches each step to an appropriate tool or
 person and retains human ownership of the final result.
 
 </details>
 
-### Question 6: Delegation
+### Question 6
 
 A team is designing an AI-assisted support workflow. Which step should it
 take first when deciding what to delegate?
@@ -207,12 +209,12 @@ and review needs.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: A.** Decomposition helps identify suitable AI tasks and
+**Correct answer: A.** **Framework: Delegation.** Decomposition helps identify suitable AI tasks and
 where human judgment or approval is necessary.
 
 </details>
 
-### Question 7: Description
+### Question 7
 
 A team needs Claude to extract fields from invoices, but some invoices may
 omit a purchase order number. Which instruction best handles the uncertainty?
@@ -229,12 +231,12 @@ purchase order number as missing when it is absent.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: B.** Description includes the desired structure and
+**Correct answer: B.** **Framework: Description.** Description includes the desired structure and
 explicit instructions for missing information, rather than inviting guesses.
 
 </details>
 
-### Question 8: Description
+### Question 8
 
 Claude's draft does not match the team's preferred tone. Which revision
 provides the most useful direction?
@@ -250,12 +252,12 @@ provides the most useful direction?
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: C.** Concrete constraints and a relevant example communicate
+**Correct answer: C.** **Framework: Description.** Concrete constraints and a relevant example communicate
 the desired result more clearly than vague feedback.
 
 </details>
 
-### Question 9: Discernment
+### Question 9
 
 A draft summary accurately quotes a policy but omits an exception that affects
 the intended reader. What should the reviewer do?
@@ -272,12 +274,12 @@ and verify the revision.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: D.** Discernment checks completeness and relevance as well
+**Correct answer: D.** **Framework: Discernment.** Discernment checks completeness and relevance as well
 as factual accuracy.
 
 </details>
 
-### Question 10: Discernment
+### Question 10
 
 Claude agrees with a manager's preferred interpretation even though supplied
 evidence contradicts it. Which response best addresses this failure?
@@ -294,15 +296,15 @@ check the conflicting evidence.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: A.** Challenging a potentially sycophantic response and
+**Correct answer: A.** **Framework: Discernment.** Challenging a potentially sycophantic response and
 checking the evidence are key parts of Discernment.
 
 </details>
 
-### Question 11: Diligence
+### Question 11
 
 A team uses Claude to help prepare a consequential hiring recommendation.
-Which safeguard best demonstrates Diligence?
+Which safeguard is most appropriate?
 
 **A)** Let Claude make the final decision if its explanation sounds reasonable.
 
@@ -316,12 +318,12 @@ potentially unfair effects against job-related criteria.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: B.** Diligence requires accountability and attention to
+**Correct answer: B.** **Framework: Diligence.** Diligence requires accountability and attention to
 fairness and consequences, especially for decisions affecting people.
 
 </details>
 
-### Question 12: Diligence
+### Question 12
 
 A shared Project contains an outdated policy and is still accessible to a
 former team member. What should the owner do?
@@ -338,7 +340,7 @@ current version, and test the updated Project.
 <details>
 <summary>Show Answer</summary>
 
-**Correct answer: C.** Diligence includes managing access and maintaining
+**Correct answer: C.** **Framework: Diligence.** Diligence includes managing access and maintaining
 authorized, current knowledge throughout its lifecycle.
 
 </details>
