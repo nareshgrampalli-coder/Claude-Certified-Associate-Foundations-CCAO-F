@@ -13,7 +13,7 @@ This independent practice collection follows the six-domain Version 1.1 blueprin
 
 ## How to use the collection
 
-1. Read the corresponding [comprehensive study guide](Domain_1_Comprehensive_Study.md) and [AI Fluency 4D Framework](AI_Fluency_4D_Framework.md).
+1. Read the corresponding [comprehensive study guide](domain_1_comprehensive_study.md) and [AI Fluency 4D Framework](ai_fluency_4d_framework.md).
 2. Try each question before checking its answer and explanation.
 3. Review missed and uncertain answers by identifying the underlying concept and the relevant 4D competency.
 4. Use the randomized [practice exam](../pages/exam.html) to select 5–105 questions in increments of five.
@@ -36,11 +36,11 @@ Each domain contains diagnosis, remediation, design, and governance scenarios. T
 
 ## Question sets
 
-- [Domain 1: Output Evaluation and Quality Control — 21 questions](Proportional_Practice_Questions_Domain1.md)
-- [Domain 2: Workflow Design and Integration — 19 questions](Proportional_Practice_Questions_Domain2.md)
-- [Domain 3: Responsible Use, Data Protection, and Governance — 18 questions](Proportional_Practice_Questions_Domain3.md)
-- [Domain 4: Task Definition and Prompting — 16 questions](Proportional_Practice_Questions_Domain4.md)
-- [Domain 5: Capability, Model, and Context Selection — 16 questions](Proportional_Practice_Questions_Domain5.md)
-- [Domain 6: Configuration and Knowledge Management — 16 questions](Proportional_Practice_Questions_Domain6.md)
+- [Domain 1: Output Evaluation and Quality Control — 21 questions](proportional_practice_questions_domain_1.md)
+- [Domain 2: Workflow Design and Integration — 19 questions](proportional_practice_questions_domain_2.md)
+- [Domain 3: Responsible Use, Data Protection, and Governance — 18 questions](proportional_practice_questions_domain_3.md)
+- [Domain 4: Task Definition and Prompting — 16 questions](proportional_practice_questions_domain_4.md)
+- [Domain 5: Capability, Model, and Context Selection — 16 questions](proportional_practice_questions_domain_5.md)
+- [Domain 6: Configuration and Knowledge Management — 16 questions](proportional_practice_questions_domain_6.md)
 
 The practice questions are original, independent study material. They are not official or endorsed by Anthropic, do not guarantee exam coverage, and are not a prediction of passing.

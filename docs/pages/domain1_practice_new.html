@@ -146,14 +146,14 @@
     </div>
     
     <footer>
-        <p><a href="../../index.html">Home</a> | <a href="domain1-study.html">Domain 1 Comprehensive Study</a> | <a href="all-domains-practice-new.html">All Domains Practice</a></p>
+        <p><a href="../../index.html">Home</a> | <a href="domain1_study.html">Domain 1 Comprehensive Study</a> | <a href="all_domains_practice_new.html">All Domains Practice</a></p>
     </footer>
 
-    <script src="../assets/js/question-shuffle.js"></script>
+    <script src="../assets/js/question_shuffle.js"></script>
     <script>
         async function loadMarkdown() {
             try {
-                const response = await fetch('../content/Proportional_Practice_Questions_Domain1.md');
+                const response = await fetch('../content/proportional_practice_questions_domain_1.md');
                 if (!response.ok) throw new Error(`HTTP ${response.status}`);
                 const markdown = await response.text();
                 const html = marked.parse(randomizeQuestionMarkdown(markdown));

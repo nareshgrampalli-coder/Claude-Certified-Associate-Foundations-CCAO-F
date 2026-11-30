@@ -9,7 +9,7 @@ Start with Anthropic's [certification page and current exam guide](https://anthr
 ## 2. Study by the site's weighted domain list
 
 This site orders the Version 1.1 domains by weight. The new guide takes effect December 7, 2026; use Anthropic's official guide if sitting an exam before then.
-The [AI Fluency 4D Framework](AI_Fluency_4D_Framework.md) guide explains Delegation, Description, Discernment, and Diligence and how they connect to the domains.
+The [AI Fluency 4D Framework](ai_fluency_4d_framework.md) guide explains Delegation, Description, Discernment, and Diligence and how they connect to the domains.
 
 | Site domain | Focus | Weight |
 |---|---|---:|

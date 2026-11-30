@@ -12,7 +12,7 @@ vm.runInContext(script, context);
 
 for (const [index, count] of [21, 19, 18, 16, 16, 16].entries()) {
     const markdown = fs.readFileSync(path.join(root, 'docs', 'content',
-        `Proportional_Practice_Questions_Domain${index + 1}.md`), 'utf8');
+        `proportional_practice_questions_domain_${index + 1}.md`), 'utf8');
     context.parseDomain(markdown, index + 1, count);
 }
 

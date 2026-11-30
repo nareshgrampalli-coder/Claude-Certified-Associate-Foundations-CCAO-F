@@ -8,7 +8,7 @@ const root = path.join(__dirname, '..');
 const random = Object.create(Math);
 random.random = () => 0;
 const context = vm.createContext({ Math: random });
-vm.runInContext(fs.readFileSync(path.join(root, 'docs', 'assets', 'js', 'question-shuffle.js'), 'utf8'), context);
+vm.runInContext(fs.readFileSync(path.join(root, 'docs', 'assets', 'js', 'question_shuffle.js'), 'utf8'), context);
 
 test('shuffle returns a reordered copy without losing items', () => {
     const items = ['a', 'b', 'c', 'd'];
@@ -20,7 +20,7 @@ test('shuffle returns a reordered copy without losing items', () => {
 test('domain shuffles preserve every complete question and introduction', () => {
     for (let domain = 1; domain <= 6; domain++) {
         const markdown = fs.readFileSync(path.join(root, 'docs', 'content',
-            `Proportional_Practice_Questions_Domain${domain}.md`), 'utf8');
+            `proportional_practice_questions_domain_${domain}.md`), 'utf8');
         const blocks = text => text.split(/(?=^## Question \d+: )/m);
         const before = blocks(markdown);
         const after = blocks(context.randomizeQuestionMarkdown(markdown));

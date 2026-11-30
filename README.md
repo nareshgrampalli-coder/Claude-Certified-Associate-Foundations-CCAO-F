@@ -7,8 +7,8 @@ Independent study materials and practice for the Claude Certified Associate – 
 - [Open the study site](https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/)
 - [Review Anthropic's official certification page, exam guide, and prep courses](https://anthropic-partners.skilljar.com/page/partner-certifications)
 - [Take the practice exam](docs/pages/exam.html)
-- [Read the quick-start guide](docs/content/QUICK_START.md)
-- [Study the AI Fluency 4D Framework](docs/content/AI_Fluency_4D_Framework.md)
+- [Read the quick-start guide](docs/content/quick_start.md)
+- [Study the AI Fluency 4D Framework](docs/content/ai_fluency_4d_framework.md)
 
 The site lists domains by weight; its domain numbers do not follow the numbering in Anthropic's guide. The study pages linked from the home page are the current domain materials.
 
@@ -40,21 +40,21 @@ index.html                         GitHub Pages homepage
 docs/
   assets/js/                       Browser-side exam and Markdown helpers
   content/
-    Domain_N_Comprehensive_Study.md Current domain study guides
-    Proportional_Practice_Questions_DomainN.md
+    domain_N_comprehensive_study.md Current domain study guides
+    proportional_practice_questions_domain_N.md
                                     Current question bank, used by the exam
-    QUICK_START.md                 Current study orientation
+    quick_start.md                 Current study orientation
     ...                            Additional and older standalone references
   pages/
     domain.html                    Loads a selected domain's current study/practice file
     exam.html                      Practice exam interface
     ...                            Standalone/older material pages
   archive/                         Historical project notes and summaries
-  GITHUB_PAGES_SETUP.md            Deployment and troubleshooting notes
+  github_pages_setup.md            Deployment and troubleshooting notes
 ```
 
-The home page and practice exam use six `Domain_N_Comprehensive_Study.md` files and six proportional question banks. Other standalone documents are supplementary; some older collections use the previous seven-domain blueprint and are not the source for the randomized exam. Historical notes are kept under `docs/archive/`.
+The home page and practice exam use six `domain_N_comprehensive_study.md` files and six proportional question banks. Other standalone documents are supplementary; some older collections use the previous seven-domain blueprint and are not the source for the randomized exam. Historical notes are kept under `docs/archive/`.
 
 ## GitHub Pages
 
-The site is static HTML, CSS, JavaScript, and Markdown. GitHub Pages serves it from the repository root; no build step is required. See [GitHub Pages setup](docs/GITHUB_PAGES_SETUP.md).
+The site is static HTML, CSS, JavaScript, and Markdown. GitHub Pages serves it from the repository root; no build step is required. See [GitHub Pages setup](docs/github_pages_setup.md).

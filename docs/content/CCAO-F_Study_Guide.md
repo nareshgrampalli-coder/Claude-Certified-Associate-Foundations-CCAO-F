@@ -1,6 +1,6 @@
 # Claude Certified Associate – Foundations (CCAO-F) Study Guide
 
-> **Historical reference:** This guide describes the previous seven-domain blueprint and is retained for reference only. For current study, use the six current domain guides linked from the [home page](../../index.html), the [quick-start guide](QUICK_START.md), and the [AI Fluency 4D Framework](AI_Fluency_4D_Framework.md). Confirm the applicable exam version with Anthropic's official certification page.
+> **Historical reference:** This guide describes the previous seven-domain blueprint and is retained for reference only. For current study, use the six current domain guides linked from the [home page](../../index.html), the [quick-start guide](quick_start.md), and the [AI Fluency 4D Framework](ai_fluency_4d_framework.md). Confirm the applicable exam version with Anthropic's official certification page.
 
 ## Exam Overview
 - **Format**: 60-question multiple-choice exam (versions may have 70 questions)

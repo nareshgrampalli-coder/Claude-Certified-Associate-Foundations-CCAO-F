@@ -22,4 +22,4 @@ GitHub Pages publishes updates after changes reach the configured branch. Allow 
 - **A page is stale:** check the deployment status, then reload after the latest deployment succeeds.
 - **A Markdown file does not render:** ensure the browser page fetches the correct file under `docs/content/`; GitHub Pages paths and filename capitalization must match.
 
-The current site uses plain HTML, CSS, JavaScript, and Markdown. The exam fetches the seven proportional question-bank files and the Markdown renderer from a CDN, so the browser needs network access to load them.
+The current site uses plain HTML, CSS, JavaScript, and Markdown. The exam fetches six question-bank files from the site and the Markdown renderer from a CDN, so the browser needs network access to load them.

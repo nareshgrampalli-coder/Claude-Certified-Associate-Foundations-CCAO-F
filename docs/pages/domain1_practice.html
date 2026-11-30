@@ -75,21 +75,21 @@
         <a href="../../index.html">← Back to Home</a>
         <span>🔥 Domain 1 Practice Questions</span>
         <div>
-            <a href="all-domains-practice.html">All Domains →</a>
+            <a href="all_domains_practice.html">All Domains →</a>
         </div>
     </div>
     
     <div class="container" id="content"></div>
     
     <footer>
-        <p>CCAO-F Study Materials | <a href="index.html">Home</a></p>
+        <p>CCAO-F Study Materials | <a href="../../index.html">Home</a></p>
     </footer>
 
-    <script src="../assets/js/question-shuffle.js"></script>
+    <script src="../assets/js/question_shuffle.js"></script>
     <script>
         async function loadMarkdown() {
             try {
-                const response = await fetch('../content/Proportional_Practice_Questions_Domain1.md');
+                const response = await fetch('../content/proportional_practice_questions_domain_1.md');
                 if (!response.ok) throw new Error(`HTTP ${response.status}`);
                 const markdown = await response.text();
                 const html = marked.parse(randomizeQuestionMarkdown(markdown));

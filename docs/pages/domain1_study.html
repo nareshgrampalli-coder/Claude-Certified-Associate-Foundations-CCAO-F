@@ -63,13 +63,13 @@
     </div>
     
     <footer>
-        <p><a href="../../index.html">Home</a> | <a href="domain1-practice.html">Domain 1 Practice Questions</a></p>
+        <p><a href="../../index.html">Home</a> | <a href="domain1_practice.html">Domain 1 Practice Questions</a></p>
     </footer>
 
     <script>
         async function loadMarkdown() {
             try {
-                const response = await fetch('../../docs/content/Domain_1_Comprehensive_Study.md');
+                const response = await fetch('../../docs/content/domain_1_comprehensive_study.md');
                 const markdown = await response.text();
                 const html = marked.parse(markdown);
                 document.getElementById('content').innerHTML = html;

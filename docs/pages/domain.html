@@ -58,8 +58,8 @@
         <div id="content" aria-live="polite">Loading content...</div>
         <p class="related"><a id="related-link" hidden></a></p>
     </main>
-    <script src="../assets/js/question-shuffle.js"></script>
-    <script src="../assets/js/fluency-practice.js"></script>
+    <script src="../assets/js/question_shuffle.js"></script>
+    <script src="../assets/js/fluency_practice.js"></script>
     <script>
         async function loadDomain() {
             const params = new URLSearchParams(window.location.search);
@@ -73,9 +73,9 @@
                 return;
             }
 
-            const filename = isFluency ? 'AI_Fluency_4D_Framework.md' : type === 'study'
-                ? `Domain_${domain}_Comprehensive_Study.md`
-                : `Proportional_Practice_Questions_Domain${domain}.md`;
+            const filename = isFluency ? 'ai_fluency_4d_framework.md' : type === 'study'
+                ? `domain_${domain}_comprehensive_study.md`
+                : `proportional_practice_questions_domain_${domain}.md`;
             document.title = isFluency ? 'AI Fluency 4D Framework - CCAO-F' :
                 `Domain ${domain} ${type === 'study' ? 'Study' : 'Questions'} - CCAO-F`;
 

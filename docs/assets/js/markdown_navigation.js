@@ -2,14 +2,14 @@ function linkRenderedMaterials(container) {
     const pages = {
         'README.md': 'overview.html',
         'exam.html': 'exam.html',
-        'QUICK_START.md': 'quick-start.html',
-        'AI_Fluency_4D_Framework.md': 'domain.html?type=fluency',
-        'GITHUB_PAGES_SETUP.md': '../GITHUB_PAGES_SETUP.md',
-        'CCAO-F_Study_Guide.md': 'study-guide.html',
-        'Practice_Questions_Domain_1.md': 'domain1-practice.html',
-        'Practice_Questions_All_Domains.md': 'all-domains-practice.html',
-        'Quick_Reference_Cheat_Sheet.md': 'quick-reference.html',
-        'Exam_Strategy_And_Study_Tracker.md': 'study-tracker.html',
+        'quick_start.md': 'quick_start.html',
+        'ai_fluency_4d_framework.md': 'domain.html?type=fluency',
+        'github_pages_setup.md': '../github_pages_setup.md',
+        'CCAO-F_Study_Guide.md': 'study_guide.html',
+        'Practice_Questions_Domain_1.md': 'domain1_practice.html',
+        'Practice_Questions_All_Domains.md': 'all_domains_practice.html',
+        'Quick_Reference_Cheat_Sheet.md': 'quick_reference.html',
+        'Exam_Strategy_And_Study_Tracker.md': 'study_tracker.html',
         'Real_World_Scenario_Practice.md': 'scenarios.html'
     };
 

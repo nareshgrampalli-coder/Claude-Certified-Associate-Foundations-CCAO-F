@@ -486,7 +486,7 @@ async function initializeExam() {
     try {
         if (typeof marked === 'undefined') throw new Error('Markdown renderer unavailable.');
         const sources = await Promise.all(domainCounts.map(async (_, index) => {
-            const response = await fetch(`../content/Proportional_Practice_Questions_Domain${index + 1}.md`);
+            const response = await fetch(`../content/proportional_practice_questions_domain_${index + 1}.md`);
             if (!response.ok) throw new Error(`Domain ${index + 1}: HTTP ${response.status}`);
             return response.text();
         }));

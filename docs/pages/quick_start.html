@@ -71,11 +71,11 @@
         <p><a href="../../index.html">Home</a></p>
     </footer>
 
-    <script src="../assets/js/markdown-navigation.js"></script>
+    <script src="../assets/js/markdown_navigation.js"></script>
     <script>
         async function loadMarkdown() {
             try {
-                const response = await fetch('../content/QUICK_START.md');
+                const response = await fetch('../content/quick_start.md');
                 if (!response.ok) throw new Error(`HTTP ${response.status}`);
                 const markdown = await response.text();
                 const html = marked.parse(markdown);
