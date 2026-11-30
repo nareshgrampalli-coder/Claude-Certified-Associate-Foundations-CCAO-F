@@ -129,43 +129,43 @@
 <body>
     <div class="nav">
         <a href="../../index.html">← Back to Home</a>
-        <span>❓ All Domains: Practice Questions (25 Total)</span>
+        <span>❓ All Domains: Practice Questions (100 Total)</span>
     </div>
     
     <div class="container">
         <div class="header-info">
             <strong>❓ Comprehensive Practice Questions: All Domains</strong>
-            <p>25 total practice questions • 30-40 min • <span class="badge">Intermediate</span> <span class="badge">Full Coverage</span></p>
+            <p>100 practice questions distributed by domain weight • <span class="badge">Full Coverage</span></p>
             <p><strong>How to use:</strong> Try answering each question, then click "Show Answer" to reveal the correct answer and detailed explanation.</p>
             
             <div class="domain-breakdown">
                 <div class="domain-item">
                     <strong>Domain 1</strong><br>
-                    <small>6 questions (21%)</small>
+                    <small>21 questions (21%)</small>
                 </div>
                 <div class="domain-item">
                     <strong>Domain 2</strong><br>
-                    <small>4 questions (16%)</small>
+                    <small>16 questions (16%)</small>
                 </div>
                 <div class="domain-item">
                     <strong>Domain 3</strong><br>
-                    <small>4 questions (15%)</small>
+                    <small>15 questions (15%)</small>
                 </div>
                 <div class="domain-item">
                     <strong>Domain 4</strong><br>
-                    <small>4 questions (14%)</small>
+                    <small>14 questions (14%)</small>
                 </div>
                 <div class="domain-item">
                     <strong>Domain 5</strong><br>
-                    <small>3 questions (12%)</small>
+                    <small>12 questions (12%)</small>
                 </div>
                 <div class="domain-item">
                     <strong>Domain 6</strong><br>
-                    <small>3 questions (12%)</small>
+                    <small>12 questions (12%)</small>
                 </div>
                 <div class="domain-item">
                     <strong>Domain 7</strong><br>
-                    <small>2 questions (10%)</small>
+                    <small>10 questions (10%)</small>
                 </div>
             </div>
         </div>
@@ -180,11 +180,15 @@
     <script>
         async function loadMarkdown() {
             try {
-                const response = await fetch('../../docs/content/All_Domains_Practice_Questions.md');
-                const markdown = await response.text();
-                const html = marked.parse(markdown);
+                const sources = await Promise.all(Array.from({ length: 7 }, async (_, index) => {
+                    const response = await fetch(`../content/Proportional_Practice_Questions_Domain${index + 1}.md`);
+                    if (!response.ok) throw new Error(`Domain ${index + 1}: HTTP ${response.status}`);
+                    return response.text();
+                }));
+                const html = marked.parse(sources.join('\n\n'));
                 document.getElementById('content').innerHTML = html;
             } catch (error) {
+                console.error('Unable to load practice questions:', error);
                 document.getElementById('content').innerHTML = '<p>Error loading content. Please try again.</p>';
             }
         }

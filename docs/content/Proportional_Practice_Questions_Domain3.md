@@ -4,19 +4,22 @@
 
 ## Question 1: Identifying Ethical Risks
 
-Your company wants to use Claude to automatically generate performance reviews for employees. What's the ethical concern?
+**Format: Select two**
 
-**A)** Let Claude draft the reviews and have managers approve only the final ratings\
-**B)** Removes human judgment from consequential decisions affecting people's careers  
-**C)** Use Claude's summaries as the primary evidence, with managers reviewing only disputed cases\
-**D)** Ask employees to consent to automated reviews before removing manager involvement
+Your company is considering Claude-assisted employee performance reviews. Which TWO safeguards are appropriate?
+
+**A)** Use Claude's output as the final rating when it matches the manager's first impression\
+**B)** Keep accountable managers responsible for reviewing evidence and making consequential judgments\
+**C)** Review only cases employees challenge after ratings have been issued\
+**D)** Test for accuracy and disparate effects, and provide a meaningful human review process\
+**E)** Treat employee consent as a substitute for assessing fairness and impact
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, D**
 
-**Explanation:** Performance reviews directly impact careers, compensation, job security. Removing human judgment = ethical failure. Human managers MUST own this decision.
+**Explanation:** Performance reviews affect careers and compensation, so accountable humans must evaluate the evidence. Testing for accuracy and disparate effects helps identify risks that a consent form alone cannot resolve.
 
 **Rule:** Use Claude for drafts, humans for consequential decisions about people.
 
@@ -28,19 +31,30 @@ Your company wants to use Claude to automatically generate performance reviews f
 
 ## Question 2: Detecting Bias in AI Outputs
 
-Claude generates a job description that emphasizes "energetic," "youthful," "digital native." An HR lawyer flags potential age discrimination bias.
+**Format: Sequence**
 
-**A)** Keep the language because it describes a high-energy workplace\
-**B)** The language might discourage older applicants (bias)  
-**C)** Replace "youthful" with "recent graduate" while retaining "digital native"\
-**D)** Add an equal-opportunity statement without changing the potentially exclusionary wording
+Claude drafts a job description containing terms that may discourage applicants from protected groups. Arrange the review and revision steps:
+
+1. Identify wording that may imply an irrelevant demographic preference.
+2. Compare each requirement with the actual duties and job-related criteria.
+3. Consult appropriate HR or legal reviewers about applicable policy.
+4. Revise the language to describe necessary skills and responsibilities.
+5. Review the revised description for clarity and unintended barriers.
+
+Which sequence is appropriate?
+
+**A)** 1 → 4 → 2 → 3 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 3 → 1 → 4 → 5 → 2\
+**D)** 2 → 4 → 1 → 5 → 3\
+**E)** 1 → 3 → 5 → 2 → 4
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Language like "energetic," "youthful," "digital native" primes readers toward younger candidates. This is subtle but real. Better language: specific skills, experience level.
+**Explanation:** First identify potentially exclusionary language, test whether requirements are job-related, seek qualified review, revise, then check the result. Swapping one stereotype for another does not address the underlying concern.
 
 **Key Takeaway:** Bias is often subtle. Review outputs for unintended language signals.
 
@@ -50,19 +64,22 @@ Claude generates a job description that emphasizes "energetic," "youthful," "dig
 
 ## Question 3: Transparency and Disclosure
 
-Your company uses Claude to write customer emails. Should customers know AI was involved?
+**Format: Select two**
 
-**A)** Disclose only when the customer directly asks whether AI was used\
-**B)** Yes, disclose when it affects customer trust or autonomy  
-**C)** Disclose in every email, even when AI only corrected punctuation\
-**D)** Decide based on whether disclosure is legally required, without considering user expectations
+Your company uses Claude to draft customer communications. Which TWO considerations should guide whether and how to disclose AI involvement?
+
+**A)** Disclose only if a customer asks directly\
+**B)** Consider applicable requirements and organizational policy\
+**C)** Make every minor spelling correction the subject of a prominent disclosure\
+**D)** Consider whether AI materially shaped content in a way that affects trust or customer decisions\
+**E)** Assume disclosure is unnecessary whenever an employee reviews the draft
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, D**
 
-**Explanation:** Disclosure matters when: AI affects customer's decision-making, it's legally required (some regulations), or transparency would affect trust. Marketing copy might not need disclosure; legal advice does.
+**Explanation:** Disclosure depends on applicable requirements and context, including whether AI materially affects customer understanding, trust, or decisions. A human review does not automatically settle the disclosure question.
 
 **Key Takeaway:** Transparency varies by context and consequence.
 
@@ -72,19 +89,30 @@ Your company uses Claude to write customer emails. Should customers know AI was 
 
 ## Question 4: Misinformation Risks
 
-Claude is asked to generate a "balanced" post about a controversial health topic. Claude produces content that emphasizes discredited theories equally with scientific consensus.
+**Format: Sequence**
 
-**A)** Keep both positions equally prominent so the post appears neutral\
-**B)** "Balanced" shouldn't mean equal weight to false claims  
-**C)** Mention the consensus briefly, then give the discredited theory equal space\
-**D)** Remove the disputed claims but present the consensus without checking authoritative evidence
+Claude drafts a health post that gives a discredited claim equal prominence with scientific consensus. Arrange the response steps:
+
+1. Identify factual claims and the intended audience.
+2. Check claims against current, authoritative health sources.
+3. Distinguish well-supported findings from unsupported or discredited claims.
+4. Revise the draft to reflect the evidence without creating false balance.
+5. Obtain appropriate expert review before publication.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 4 → 2 → 5\
+**D)** 3 → 1 → 5 → 2 → 4\
+**E)** 2 → 3 → 5 → 4 → 1
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** False balance treats discredited ideas as equally valid. Proper approach: lead with consensus, explain where minority views exist and why they're not mainstream. Accuracy > false balance.
+**Explanation:** Verify claims first, characterize the evidence accurately, revise accordingly, and seek qualified review. A neutral tone does not require giving unsupported claims equal weight.
 
 **Key Takeaway:** Balance ≠ equal weight to truth and falsehood.
 
@@ -94,21 +122,22 @@ Claude is asked to generate a "balanced" post about a controversial health topic
 
 ## Question 5: Privacy in Data Handling
 
-Your company wants to use Claude to analyze confidential employee survey responses to identify problems. 
+**Format: Select two**
 
-What's the concern?
+Your company wants to use Claude to analyze confidential employee survey responses. Which TWO safeguards are appropriate before sharing any data?
 
-**A)** Upload responses as-is if the survey was described as confidential rather than anonymous\
-**B)** Sending personal survey data to Claude = privacy risk  
-**C)** Remove names but retain distinctive job titles and exact quotes\
-**D)** Use the responses if Claude is asked not to retain or repeat personal details
+**A)** Upload responses as-is because the survey was described as confidential\
+**B)** Check policy and authorization for the data and intended use\
+**C)** Remove names but keep distinctive roles and exact quotes without reassessing identifiability\
+**D)** Minimize or aggregate data and remove identifying details where feasible\
+**E)** Rely on a prompt asking Claude not to retain or repeat personal information
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, D**
 
-**Explanation:** Sending confidential employee data to Claude (even if anonymized) = privacy exposure. Secure local analysis preferred. If using Claude: aggregate data, remove identifying details, ensure legal compliance.
+**Explanation:** Confirm that the use is authorized and minimize identifying information before processing. A confidentiality label or prompt instruction does not by itself make sharing appropriate or eliminate re-identification risk.
 
 **Key Takeaway:** Confidential data requires extra protection.
 
@@ -118,21 +147,30 @@ What's the concern?
 
 ## Question 6: Accountability for AI Decisions
 
-Claude recommends denying a loan application based on credit analysis. The applicant asks: "Why was I denied?"
+**Format: Sequence**
 
-Who's responsible for explaining the decision?
+Claude contributes to a consequential loan decision, and the applicant asks for an explanation. Arrange a responsible response process:
 
-**A)** Ask Claude to generate a rationale that the company can send to the applicant\
-**B)** Your company is responsible for explaining (Claude's just a tool)  
-**C)** Explain that the model produced the result, without describing the decision process\
-**D)** Provide an explanation only if the applicant challenges the decision formally
+1. Locate the decision record and evidence actually used.
+2. Identify the accountable decision owner and applicable explanation requirements.
+3. Check that the stated reason is accurate, relevant, and supported.
+4. Prepare an understandable explanation and route concerns appropriately.
+5. Communicate through the organization's approved process and retain the record.
+
+Which sequence is appropriate?
+
+**A)** 1 → 2 → 3 → 4 → 5\
+**B)** 2 → 1 → 4 → 3 → 5\
+**C)** 1 → 3 → 5 → 2 → 4\
+**D)** 3 → 1 → 2 → 5 → 4\
+**E)** 2 → 4 → 1 → 5 → 3
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answer: A**
 
-**Explanation:** Your company remains accountable for decisions, even when using AI tools. You MUST be able to explain the reasoning to customers. That's governance.
+**Explanation:** Use the actual decision record, identify who is accountable and what requirements apply, verify the rationale, and communicate through the approved channel. Claude's output does not transfer responsibility.
 
 **Key Takeaway:** Companies stay accountable. Use Claude as tool, not excuse.
 

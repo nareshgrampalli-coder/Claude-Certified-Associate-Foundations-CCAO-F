@@ -20,7 +20,9 @@
 3. **Show/Hide Answers:** Each question has hidden answers—try answering first, then click "Show Answer"
 4. **Review Explanations:** Read the detailed explanations, not just the answer
 5. **Track Progress:** Use the Study Tracker to monitor your progress
-6. **Full Mock Exam:** Complete all 100 questions in one sitting to simulate the actual exam
+6. **Extended Practice:** Complete all 100 questions in one sitting for additional practice; use the official guide for the actual exam format
+
+The collection includes single-answer, select-two, and sequence-order questions. Select-two items award partial credit. Sequence-order questions are supplementary practice and are not listed in the official exam guide's question formats.
 
 ---
 

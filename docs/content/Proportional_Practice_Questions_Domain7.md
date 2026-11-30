@@ -4,19 +4,22 @@
 
 ## Question 1: Poor Output Quality
 
-Claude is generating mediocre customer service responses. What do you check first?
+**Format: Select two**
 
-**A)** Switch to a more capable model before checking whether the prompt has enough context\
-**B)** Review and improve your prompt instructions  
-**C)** Add more reference material without clarifying the task or desired response\
-**D)** Rewrite the final outputs manually while leaving the underlying workflow unchanged
+Claude's customer-service responses are inconsistent. Which TWO first steps are useful before changing models?
+
+**A)** Review whether the prompt states the task, audience, and constraints\
+**B)** Switch to the most capable model without testing other causes\
+**C)** Add all available reference material whether relevant or not\
+**D)** Compare failures with successful cases and look for missing context or examples\
+**E)** Manually fix each response while leaving the recurring process unchanged
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: A, D**
 
-**Explanation:** Most quality issues stem from unclear instructions, missing context, or vague requirements. Before switching tools, optimize your prompts.
+**Explanation:** Diagnose the failure pattern and check whether instructions and context are adequate before changing models. Unfocused extra context or manual repair alone may not fix a repeatable root cause.
 
 **Diagnostic questions:** Are instructions specific? Do you provide examples? Is context complete?
 
@@ -28,19 +31,30 @@ Claude is generating mediocre customer service responses. What do you check firs
 
 ## Question 2: Inefficient Repeated Work
 
-Your team repeats the same background and style requirements in every conversation for a recurring task. What should you investigate?
+**Format: Sequence**
 
-**A)** Create a longer shared prompt and paste it into each conversation\
-**B)** Consider a Project with focused instructions and approved reference material\
-**C)** Save a reusable prompt but keep reattaching reference files for every task\
-**D)** Automate the repeated task before checking whether the requirements are stable
+Your team repeats the same context in a recurring workflow, and output quality varies. Arrange a practical improvement cycle:
+
+1. Measure the repeated effort and identify the causes of variation.
+2. Confirm which requirements and source materials are stable and approved.
+3. Configure reusable instructions and appropriate persistent context.
+4. Test the configuration on representative tasks, including edge cases.
+5. Monitor quality and update the configuration when requirements change.
+
+Which sequence is appropriate?
+
+**A)** 2 → 3 → 1 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 5 → 2 → 4\
+**D)** 3 → 2 → 4 → 5 → 1\
+**E)** 2 → 1 → 5 → 3 → 4
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** A Project can make recurring instructions and reference material available across conversations. Check that the configuration improves consistency and saves time.
+**Explanation:** Measure and stabilize requirements before configuring reuse; test the change and continue monitoring it. Automating an unstable process can make its problems harder to see.
 
 **Key Takeaway:** Reuse appropriate context for recurring work.
 
@@ -50,19 +64,22 @@ Your team repeats the same background and style requirements in every conversati
 
 ## Question 3: Incorrect Customer-Facing Output
 
-An associate notices that an AI-assisted customer update contains an incorrect product claim. What should the team do?
+**Format: Select two**
 
-**A)** Correct the claim in the message but leave the source prompt and review process unchanged\
-**B)** Correct the claim, verify against approved sources, and improve the review step\
-**C)** Send a correction only if a customer reports the claim as inaccurate\
-**D)** Add a general disclaimer to future updates instead of correcting the source claim
+An associate finds an incorrect product claim in an AI-assisted customer update. Which TWO actions are appropriate?
+
+**A)** Add a disclaimer to future messages but leave the incorrect claim uncorrected\
+**B)** Correct the claim and verify the replacement against approved sources\
+**C)** Wait for a customer complaint before reviewing the affected message\
+**D)** Correct the current message but leave the process unchanged even if the error was recurrent\
+**E)** Review the workflow and add an appropriate check to reduce recurrence
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, E**
 
-**Explanation:** Correct the affected content and follow the organization's incident process if it was already sent. Use approved sources and an appropriate review step to reduce recurrence.
+**Explanation:** Correct and verify the claim, follow the organization's process if it was already sent, and address recurring causes with appropriate review controls.
 
 **Key Takeaway:** Controls reduce hallucination risk but do not eliminate it.
 
@@ -72,19 +89,30 @@ An associate notices that an AI-assisted customer update contains an incorrect p
 
 ## Question 4: Slow Drafting Workflow
 
-An associate's drafting workflow is slower than expected. The task is simple, but every request includes long, unrelated background. What should they try first?
+**Format: Sequence**
 
-**A)** Use the most capable model available without changing the amount of context\
-**B)** Remove irrelevant context and compare suitable models while checking output quality\
-**C)** Shorten the request by removing review criteria along with irrelevant background\
-**D)** Split the work into more conversations without checking whether that adds handoff effort
+An associate's simple drafting workflow is slow because each request includes lengthy background. Arrange these optimization steps:
+
+1. Measure the current time and define the minimum quality requirements.
+2. Remove context unrelated to the task while preserving necessary information.
+3. Test suitable available models or workflow settings on representative tasks.
+4. Compare speed and output quality, including review effort.
+5. Adopt the change only if it meets requirements, then monitor results.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 2 → 5 → 4\
+**D)** 3 → 2 → 4 → 1 → 5\
+**E)** 2 → 3 → 1 → 4 → 5
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Excess context can make a workflow inefficient. Test a focused prompt and a suitable available model, and compare the results against the task's quality requirements.
+**Explanation:** Establish a baseline, remove irrelevant context, test possible changes, compare both efficiency and quality, and monitor the result. Cutting necessary review criteria is not a safe optimization.
 
 **Key Takeaway:** Improve efficiency without abandoning quality checks.
 
@@ -94,19 +122,22 @@ An associate's drafting workflow is slower than expected. The task is simple, bu
 
 ## Question 5: Inconsistent Outputs
 
-Claude sometimes gives answer A, sometimes B, for the same question. Why?
+**Format: Select two**
 
-**A)** Treat the variation as a sign the model is unsuitable, without testing alternative instructions\
-**B)** This is expected variability. For consistency, improve instructions or add examples  
-**C)** Add a longer prompt but leave the output criteria open-ended\
-**D)** Pick the preferred answer from each pair and assume future outputs will match it
+Claude gives inconsistent responses to similar requests. Which TWO actions can help improve consistency?
+
+**A)** Treat any variation as proof the model is unsuitable\
+**B)** Clarify instructions and define the expected output criteria\
+**C)** Make the prompt longer while leaving the task open-ended\
+**D)** Pick a preferred answer and assume future responses will match it\
+**E)** Test representative cases and add approved examples where they clarify expectations
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, E**
 
-**Explanation:** Some variation is normal. For consistency: clarify instructions, add examples of preferred responses, use system prompts to set expectations.
+**Explanation:** Clear criteria and representative examples can reduce unwanted variation. Test them across relevant cases; some variability may remain and should be handled through review.
 
 **Key Takeaway:** Reduce variability through clearer specifications.
 
@@ -116,19 +147,30 @@ Claude sometimes gives answer A, sometimes B, for the same question. Why?
 
 ## Question 6: Missing Project Knowledge
 
-A Project response ignores a policy document the associate expected Claude to use. What should they check first?
+**Format: Sequence**
 
-**A)** Rephrase the question several times until Claude mentions the policy\
-**B)** Check that the correct document is available in the Project and request support from it\
-**C)** Upload a second copy of the policy without checking whether it is current\
-**D)** Ask Claude to summarize the policy from prior conversations
+A Project response ignores a policy document the associate expected Claude to use. Arrange the troubleshooting steps:
+
+1. Confirm the current, approved policy is in the Project knowledge.
+2. Check whether the request clearly identifies the relevant policy or section.
+3. Ask a focused question and request source references if available.
+4. Compare the response with the actual policy and identify the gap.
+5. Update the source or instructions if needed, then retest.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 5 → 2 → 4\
+**D)** 3 → 2 → 4 → 1 → 5\
+**E)** 2 → 3 → 1 → 5 → 4
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Confirm that the correct, current source is available and that the request identifies what to use. Then compare the response against the policy.
+**Explanation:** Verify the source is available and relevant, ask a targeted question, compare the response with the source, then correct and retest the configuration. Repeated rephrasing cannot establish that the answer is grounded.
 
 **Key Takeaway:** Troubleshoot missing context before trusting the output.
 

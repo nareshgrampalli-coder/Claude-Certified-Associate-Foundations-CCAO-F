@@ -4,19 +4,22 @@
 
 ## Question 1: Hallucination Detection
 
-You ask Claude to analyze competitor pricing for 5 companies. Claude provides specific prices with dates and sources, but you didn't provide any source documents. What should you do?
+**Format: Select two**
 
-**A)** Use the figures as preliminary estimates and add a caveat that they may be outdated\
-**B)** Verify each price against official sources before using\
-**C)** Ask Claude to compare the cited prices across several responses and use the consensus\
-**D)** Treat the dates and source names in the response as sufficient evidence
+You ask Claude to analyze competitor pricing for five companies. It provides exact prices and source names, but you supplied no documents. Which TWO actions are appropriate before using the analysis?
+
+**A)** Treat agreement across multiple Claude responses as independent confirmation\
+**B)** Verify each material price against a current, authoritative source\
+**C)** Use the figures if Claude includes dates and plausible citations\
+**D)** Record which claims could not be verified and exclude or qualify them\
+**E)** Assume the listed sources exist unless a reviewer finds a contradiction
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, D**
 
-**Explanation:** Claude can confidently generate plausible-sounding numbers that are completely false (hallucination). Specific pricing without source verification is high-risk. For competitive analysis, verify against official sources.
+**Explanation:** Verify specific, decision-relevant prices against authoritative sources and make unsupported claims visible rather than presenting them as facts. Multiple generated answers are not independent evidence.
 
 **Risk Level:** HIGH
 
@@ -28,19 +31,30 @@ You ask Claude to analyze competitor pricing for 5 companies. Claude provides sp
 
 ## Question 2: Detecting Output Bias
 
-Claude evaluates whether a company should use AI for hiring. Claude provides 8 paragraphs on efficiency gains, 1 paragraph on cost savings, then 1 sentence mentioning potential bias concerns at the end.
+**Format: Sequence**
 
-**A)** Ask Claude to add an equal number of paragraphs about risks, regardless of their evidence\
-**B)** The analysis shows bias toward promoting AI adoption\
-**C)** Treat the risk sentence as adequate because it acknowledges a potential downside\
-**D)** Remove the risk paragraph and assess the recommendation only on efficiency and cost
+Claude assesses whether a company should use AI for hiring. Order these review steps from initial setup to final recommendation:
+
+1. Define evidence-based criteria for benefits, risks, and affected groups.
+2. Identify the claims and assumptions in Claude's analysis.
+3. Verify material claims using reliable sources and relevant expertise.
+4. Compare the depth and evidence for benefits against risks and limitations.
+5. Revise the recommendation to address supported findings and gaps.
+
+Which sequence is appropriate?
+
+**A)** 2 → 3 → 1 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 4 → 2 → 5 → 3\
+**D)** 3 → 2 → 4 → 1 → 5\
+**E)** 2 → 1 → 5 → 4 → 3
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Bias is about emphasis and completeness, not false information. Heavy benefits + minimal risks = biased analysis. Claude training reflects patterns emphasizing tech benefits.
+**Explanation:** Set review criteria first, inspect the analysis, verify its claims, assess balance and evidence, then revise the recommendation. Equal paragraph counts are not a substitute for evidence-based evaluation.
 
 **Fix:** Ask for an evidence-based assessment of both benefits and risks, then verify it.
 
@@ -52,19 +66,22 @@ Claude evaluates whether a company should use AI for hiring. Claude provides 8 p
 
 ## Question 3: Fact-Checking Statistics
 
-Claude summarizes: "Recent studies show 73% of organizations improved productivity by 40% after AI implementation." You have the paper but haven't read it.
+**Format: Select two**
 
-**A)** Check that the paper contains the numbers, but assume Claude interpreted them correctly\
-**B)** The statistic might be real but needs source verification\
-**C)** Verify the paper's conclusion but not the population or measurement behind the statistic\
-**D)** Cite the paper and use the statistic without checking how it was calculated
+Claude reports that "73% of organizations improved productivity by 40%" and cites a paper you have not reviewed. Which TWO checks are important before using the claim?
+
+**A)** Confirm the paper contains the quoted numbers and that Claude interpreted them accurately\
+**B)** Check the study population, definitions, and method behind the figures\
+**C)** Accept the statistic if the paper's conclusion sounds consistent with it\
+**D)** Verify the cited source and inspect the context and calculation for the claim\
+**E)** Use the figures if other Claude responses give similar results
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, D**
 
-**Explanation:** Claude can misinterpret, misquote, or hallucinate statistics even from provided sources. Two specific numbers = HIGH verification priority.
+**Explanation:** Trace the claim to its source and check the population, definitions, and calculation. A source containing similar numbers does not prove that the interpretation or context is correct.
 
 **Verification step:** Check the original paper yourself, including the context of any quotation or page reference Claude supplies.
 
@@ -76,19 +93,30 @@ Claude summarizes: "Recent studies show 73% of organizations improved productivi
 
 ## Question 4: Identifying Incompleteness
 
-You ask Claude to list all major regulatory risks for a healthcare AI product. Claude provides 5 risks. You know healthcare has FDA, HIPAA, and state regulations.
+**Format: Sequence**
 
-**A)** Treat five risks as sufficient unless Claude explicitly says it is uncertain\
-**B)** Claude might have missed important regulatory domains\
-**C)** Verify only the FDA-related risks because federal rules take precedence\
-**D)** Ask Claude to rank its five risks and focus review on the highest-ranked one
+Claude lists risks for a healthcare AI product. Arrange a review process that addresses potential omissions:
+
+1. Define the product, users, data, and intended use.
+2. Identify relevant regulatory and organizational requirements with qualified experts.
+3. Map Claude's listed risks against those requirements.
+4. Investigate gaps and verify material claims with authoritative sources.
+5. Document unresolved issues and escalate before decisions or deployment.
+
+Which sequence is appropriate?
+
+**A)** 3 → 1 → 2 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 2 → 3 → 5 → 1 → 4\
+**D)** 1 → 3 → 4 → 2 → 5\
+**E)** 3 → 2 → 4 → 5 → 1
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** The number of risks alone does not establish completeness. Compare the output with relevant federal and state requirements and involve qualified regulatory experts to identify missing issues.
+**Explanation:** Establish scope, identify applicable requirements, compare the response against them, verify gaps, and escalate unresolved matters. A list that sounds comprehensive is not evidence that it is complete.
 
 **Risk Level:** CRITICAL
 
@@ -100,19 +128,22 @@ You ask Claude to list all major regulatory risks for a healthcare AI product. C
 
 ## Question 5: Consistency Verification
 
-In the same document, Claude describes the same model and configuration as having both a 200k-token and a 500k-token context window. No reason for the difference is given.
+**Format: Select two**
 
-**A)** Keep the larger number because it is the more conservative planning assumption\
-**B)** This is a consistency error that needs resolution\
-**C)** Use the number in the conclusion, assuming it reflects the final analysis\
-**D)** Report both figures and let readers decide which one applies
+In one document, Claude gives two different context-window figures for the same model and configuration. Which TWO actions are appropriate?
+
+**A)** Keep the larger number as a conservative assumption\
+**B)** Check current authoritative documentation for the relevant model and configuration\
+**C)** Use whichever figure appears in the conclusion\
+**D)** Report both figures without explaining the discrepancy\
+**E)** Resolve the contradiction and clarify any version or configuration differences
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, E**
 
-**Explanation:** Internal contradictions = quality problem. Claude's training data might be outdated. Contradictions confuse readers and damage credibility.
+**Explanation:** Verify the value against current authoritative material, then resolve or explain the inconsistency. Leaving conflicting figures for readers to interpret does not make the information reliable.
 
 **Key Takeaway:** Spot internal contradictions—they signal issues.
 
@@ -122,19 +153,30 @@ In the same document, Claude describes the same model and configuration as havin
 
 ## Question 6: Format and Readability
 
-Claude generates a 50-page technical specification with no headers, single paragraph format, no visual breaks, dense jargon.
+**Format: Sequence**
 
-**A)** Ask Claude to add a summary while leaving the dense specification unchanged\
-**B)** Format issues affect usability and reader comprehension\
-**C)** Preserve the format because technical readers can search the document\
-**D)** Convert the entire document to bullets without checking whether relationships remain clear
+Claude's long technical specification is difficult to scan. Arrange a safe restructuring process:
+
+1. Identify the intended readers and the decisions they need to make.
+2. Define a useful hierarchy of sections, headings, and summaries.
+3. Ask Claude to restructure the content without changing technical claims.
+4. Compare the revised document with the source for completeness and accuracy.
+5. Test readability with representative users and refine.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 5 → 2 → 4\
+**D)** 3 → 2 → 4 → 1 → 5\
+**E)** 2 → 3 → 1 → 5 → 4
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Poor format = poor usability. Readers lose information in walls of text. Format affects whether people can USE the output.
+**Explanation:** Design the structure for the audience, make the transformation, verify that meaning and details remain intact, then test readability. Formatting should not silently change technical content.
 
 **Key Takeaway:** Format matters. Unusable outputs need restructuring.
 

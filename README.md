@@ -6,20 +6,20 @@ Independent study materials and practice for the Claude Certified Associate – 
 
 - [Open the study site](https://nareshgrampalli-coder.github.io/Claude-Certified-Associate-Foundations-CCAO-F/)
 - [Review Anthropic's official certification page, exam guide, and prep courses](https://anthropic-partners.skilljar.com/page/partner-certifications)
-- [Take the 100-question practice exam](docs/pages/exam.html)
+- [Take the practice exam](docs/pages/exam.html)
 - [Read the quick-start guide](docs/content/QUICK_START.md)
 
 The site lists domains by weight; its domain numbers do not follow the numbering in Anthropic's guide. The study pages linked from the home page are the current domain materials.
 
 ## Practice exam
 
-The independent practice exam randomizes 100 single-answer questions and the answer choices. Submit an answer to see its explanation and domain/topic. It shows a final overall and per-domain score. Progress is saved in local browser storage and can be paused, resumed, or reset on the same browser and device.
+The independent practice exam lets you choose 5–100 questions in increments of five. It includes single-answer, select-two, and sequence-order practice items. Select-two items award partial credit for each correct selection. Submit an answer to see its explanation and domain/topic; the exam reports overall and per-domain scores. Progress is saved in local browser storage and can be paused, resumed, or reset on the same browser and device.
 
-The practice questions are not official or endorsed by Anthropic, and do not guarantee exam coverage or a passing result. The practice exam is untimed, uses single-answer questions, and its percentage is not comparable to the official scaled score. Use Anthropic's current exam guide for the official format and requirements.
+The practice questions are not official or endorsed by Anthropic, and do not guarantee exam coverage or a passing result. Sequence-order items are supplementary practice and are not listed in the official exam guide's question formats. The practice exam is untimed, and its percentage is not comparable to the official scaled score. Use Anthropic's current exam guide for the official format and requirements.
 
 ## Exam reference
 
-The currently linked v1.0 guide describes a 60-question, 120-minute exam with multiple-choice and multiple-response questions and a passing scaled score of 720. Check the [official certification page](https://anthropic-partners.skilljar.com/page/partner-certifications) for updates.
+The currently linked exam guide describes multiple-choice and multiple-response questions, with each item stating how many responses to select. Check the [official certification page](https://anthropic-partners.skilljar.com/page/partner-certifications) for current timing, question count, and other requirements.
 
 | Site domain | Focus | Weight |
 |---|---|---:|

@@ -12,7 +12,7 @@ const domainNames = [
     'Configuration & Knowledge',
     'Troubleshooting & Optimization'
 ];
-const choices = ['A', 'B', 'C', 'D'];
+const choices = ['A', 'B', 'C', 'D', 'E'];
 let questions = new Map();
 let fingerprint;
 let state;
@@ -52,12 +52,20 @@ function parseDomain(markdown, domain, expectedCount) {
         const number = Number(parts[i]);
         const title = parts[i + 1].trim();
         const body = parts[i + 2];
-        const matches = [...body.matchAll(/^\*\*([A-D])\)\*\*[ \t]*(.+)$/gm)];
+        const matches = [...body.matchAll(/^\*\*([A-E])\)\*\*[ \t]*(.+)$/gm)];
         const details = body.match(/<details>\s*<summary>Show Answer<\/summary>\s*([\s\S]*?)<\/details>/);
-        const answer = details && details[1].match(/\*\*Correct Answer: ([A-D])\*\*/);
-        if (number !== (i + 2) / 3 || matches.length !== 4 ||
+        const answer = details && details[1].match(/\*\*Correct Answers?: ([A-E](?:, [A-E])*)\*\*/);
+        const format = body.match(/^\*\*Format: (Select two|Sequence)\*\*[ \t]*\r?\n?/m);
+        const type = format && format[1] === 'Select two' ? 'multiple' :
+            format && format[1] === 'Sequence' ? 'sequence' : 'single';
+        const answers = answer ? answer[1].split(', ') : [];
+        if (number !== (i + 2) / 3 || matches.length < 4 || matches.length > 5 ||
             matches.some((match, index) => match[1] !== choices[index]) ||
-            !details || !answer || matches[3].index > details.index) {
+            !details || !answer || matches[matches.length - 1].index > details.index ||
+            new Set(answers).size !== answers.length ||
+            (type === 'multiple' && (answers.length !== 2 || matches.length !== 5)) ||
+            (type === 'sequence' && (answers.length !== 1 || matches.length !== 5)) ||
+            (type === 'single' && answers.length !== 1)) {
             throw new Error(`Domain ${domain}, question ${number} has an invalid format.`);
         }
 
@@ -65,9 +73,10 @@ function parseDomain(markdown, domain, expectedCount) {
         questions.set(id, {
             domain,
             title,
-            prompt: body.slice(0, matches[0].index).trim(),
+            type,
+            prompt: body.slice(0, matches[0].index).replace(format ? format[0] : '', '').trim(),
             options: matches.map(match => match[2].replace(/[ \t]*\\?[ \t]*\r?$/, '')),
-            answer: answer[1],
+            answer: type === 'multiple' ? answers : answers[0],
             explanation: details[1].trim()
         });
     }
@@ -79,18 +88,41 @@ function isValidState(saved) {
         saved.order.length % 5 !== 0 ||
         new Set(saved.order).size !== saved.order.length || !saved.order.every(id => questions.has(id)) ||
         !Array.isArray(saved.optionOrders) || saved.optionOrders.length !== saved.order.length ||
-        !saved.optionOrders.every(order => Array.isArray(order) && order.length === 4 &&
-            new Set(order).size === 4 && order.every(choice => choices.includes(choice))) ||
+        !saved.optionOrders.every((order, index) => {
+            const options = questions.get(saved.order[index]).options;
+            return Array.isArray(order) && order.length === options.length &&
+                new Set(order).size === options.length && order.every(choice => choices.includes(choice));
+        }) ||
         !Array.isArray(saved.answers) || saved.answers.length !== saved.order.length ||
         !Number.isInteger(saved.index) || saved.index < 0 || saved.index > saved.order.length ||
         typeof saved.paused !== 'boolean' ||
-        !(saved.draft === null || choices.includes(saved.draft))) return false;
+        !(saved.draft === null || saved.index < saved.order.length &&
+            isValidDraft(saved.order[saved.index], saved.draft))) return false;
 
     return saved.answers.every((answer, index) =>
-        index < saved.index ? choices.includes(answer) :
-        index === saved.index ? answer === null || choices.includes(answer) :
+        index < saved.index ? isValidAnswer(saved.order[index], answer) :
+        index === saved.index ? answer === null || isValidDraft(saved.order[index], answer) :
         answer === null
     ) && (saved.index < saved.order.length || saved.draft === null);
+}
+
+function isValidAnswer(id, answer) {
+    const question = questions.get(id);
+    const allowed = question.options.map((_, index) => choices[index]);
+    if (question.type === 'multiple') {
+        return Array.isArray(answer) && answer.length === 2 &&
+            new Set(answer).size === answer.length && answer.every(choice => allowed.includes(choice));
+    }
+    return typeof answer === 'string' && allowed.includes(answer);
+}
+
+function isValidDraft(id, draft) {
+    const question = questions.get(id);
+    const allowed = question.options.map((_, index) => choices[index]);
+    return question.type === 'multiple'
+        ? Array.isArray(draft) && draft.length <= 2 && new Set(draft).size === draft.length &&
+            draft.every(choice => allowed.includes(choice))
+        : typeof draft === 'string' && allowed.includes(draft);
 }
 
 function shuffle(items) {
@@ -103,11 +135,13 @@ function shuffle(items) {
 }
 
 function newExam(questionCount) {
+    const order = shuffle([...questions.keys()]).slice(0, questionCount);
     state = {
         version: 2,
         fingerprint,
-        order: shuffle([...questions.keys()]).slice(0, questionCount),
-        optionOrders: Array.from({ length: questionCount }, () => shuffle(choices)),
+        order,
+        optionOrders: Array.from({ length: questionCount }, (_, index) =>
+            shuffle(questions.get(order[index]).options.map((_, option) => choices[option]))),
         answers: Array(questionCount).fill(null),
         index: 0,
         draft: null,
@@ -204,20 +238,40 @@ function renderQuestion() {
     const fieldset = document.createElement('fieldset');
     fieldset.disabled = submitted;
     const legend = document.createElement('legend');
-    legend.textContent = 'Choose one answer:';
+    legend.textContent = question.type === 'multiple'
+        ? 'Select two answers. Partial credit is awarded for each correct selection.'
+        : 'Choose one answer:';
     fieldset.append(legend);
 
     state.optionOrders[state.index].forEach((originalChoice, index) => {
         const label = document.createElement('label');
         label.className = 'option';
         const input = document.createElement('input');
-        input.type = 'radio';
+        input.type = question.type === 'multiple' ? 'checkbox' : 'radio';
         input.name = 'answer';
         input.value = originalChoice;
-        input.checked = (submitted ? state.answers[state.index] : state.draft) === input.value;
+        const selected = submitted ? state.answers[state.index] : state.draft;
+        input.checked = question.type === 'multiple'
+            ? Array.isArray(selected) && selected.includes(input.value)
+            : selected === input.value;
+        if (question.type === 'multiple' && Array.isArray(selected) &&
+            selected.length === 2 && !input.checked) input.disabled = true;
         input.addEventListener('change', () => {
-            state.draft = input.value;
-            submit.disabled = false;
+            if (question.type === 'multiple') {
+                const selectedChoices = Array.isArray(state.draft) ? [...state.draft] : [];
+                state.draft = input.checked
+                    ? [...selectedChoices, input.value]
+                    : selectedChoices.filter(choice => choice !== input.value);
+                const atLimit = state.draft.length === 2;
+                fieldset.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+                    checkbox.disabled = atLimit && !checkbox.checked;
+                });
+            } else {
+                state.draft = input.value;
+            }
+            submit.disabled = question.type === 'multiple'
+                ? state.draft.length !== 2
+                : false;
             saveProgress();
         });
         const text = document.createElement('span');
@@ -239,13 +293,17 @@ function renderQuestion() {
     const submit = document.createElement('button');
     submit.type = 'submit';
     submit.textContent = 'Submit answer';
-    submit.disabled = state.draft === null;
+    submit.disabled = question.type === 'multiple'
+        ? !Array.isArray(state.draft) || state.draft.length !== 2
+        : state.draft === null;
     if (!submitted) navigation.append(submit);
     form.append(fieldset);
     if (!submitted) form.append(navigation);
     form.addEventListener('submit', event => {
         event.preventDefault();
-        if (state.draft === null || state.answers[state.index] !== null) return;
+        if (state.draft === null || question.type === 'multiple' &&
+            (!Array.isArray(state.draft) || state.draft.length !== 2) ||
+            state.answers[state.index] !== null) return;
         state.answers[state.index] = state.draft;
         state.draft = null;
         saveProgress();
@@ -259,13 +317,18 @@ function renderQuestion() {
         const topic = document.createElement('p');
         topic.className = 'question-topic';
         topic.textContent = `Domain ${question.domain}: ${domainNames[question.domain - 1]} · Topic: ${question.title}`;
+        const points = scoreQuestion(question, state.answers[state.index]);
         const result = document.createElement('h3');
-        result.textContent = state.answers[state.index] === question.answer ? 'Correct' : 'Incorrect';
+        result.textContent = points === 1 ? 'Correct' : points > 0 ? 'Partially correct' : 'Incorrect';
         const explanation = document.createElement('div');
-        const displayedAnswer = choices[state.optionOrders[state.index].indexOf(question.answer)];
-        explanation.innerHTML = marked.parse(question.explanation.replace(
-            `**Correct Answer: ${question.answer}**`, `**Correct Answer: ${displayedAnswer}**`
-        ));
+        const displayedAnswers = (Array.isArray(question.answer) ? question.answer : [question.answer])
+            .map(answer => choices[state.optionOrders[state.index].indexOf(answer)]);
+        const answerLabel = displayedAnswers.length === 1 ? 'Correct Answer' : 'Correct Answers';
+        const answerText = displayedAnswers.join(', ');
+        const explanationText = question.explanation
+            .replace(/\*\*Correct Answers?: [A-E](?:, [A-E])*\*\*/,
+                `**${answerLabel}: ${answerText}**`);
+        explanation.innerHTML = marked.parse(explanationText);
         feedback.append(topic, result, explanation);
         examElement.append(feedback);
         const next = document.createElement('div');
@@ -281,34 +344,42 @@ function renderQuestion() {
     }
 }
 
+function scoreQuestion(question, answer) {
+    if (question.type !== 'multiple') return answer === question.answer ? 1 : 0;
+    return answer.filter(choice => question.answer.includes(choice)).length / question.answer.length;
+}
+
+function formatScore(score) {
+    return Number.isInteger(score) ? String(score) : score.toFixed(1);
+}
+
 function renderResults() {
-    const totals = domainCounts.map(() => ({ correct: 0, total: 0 }));
+    const totals = domainCounts.map(() => ({ points: 0, total: 0 }));
     let score = 0;
     state.order.forEach((id, index) => {
         const question = questions.get(id);
         const domain = totals[question.domain - 1];
         domain.total++;
-        if (state.answers[index] === question.answer) {
-            domain.correct++;
-            score++;
-        }
+        const points = scoreQuestion(question, state.answers[index]);
+        domain.points += points;
+        score += points;
     });
     const heading = document.createElement('h2');
     heading.textContent = 'Exam complete';
     const result = document.createElement('p');
-    result.textContent = `Your score: ${score} / ${state.order.length} (${Math.round(score / state.order.length * 100)}%).`;
+    result.textContent = `Your score: ${formatScore(score)} / ${state.order.length} (${Math.round(score / state.order.length * 100)}%).`;
     const note = document.createElement('p');
     note.textContent = 'This practice score is not an official certification score.';
     const table = document.createElement('table');
     table.className = 'score-table';
-    table.innerHTML = '<thead><tr><th scope="col">Domain</th><th scope="col">Correct</th></tr></thead>';
+    table.innerHTML = '<thead><tr><th scope="col">Domain</th><th scope="col">Points</th></tr></thead>';
     const body = document.createElement('tbody');
     totals.forEach((total, index) => {
         const row = document.createElement('tr');
         const domain = document.createElement('td');
         domain.textContent = `Domain ${index + 1}: ${domainNames[index]}`;
         const correct = document.createElement('td');
-        correct.textContent = `${total.correct} / ${total.total}`;
+        correct.textContent = `${formatScore(total.points)} / ${total.total}`;
         row.append(domain, correct);
         body.append(row);
     });

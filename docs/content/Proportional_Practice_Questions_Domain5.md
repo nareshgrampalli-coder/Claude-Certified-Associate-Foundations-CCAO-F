@@ -4,19 +4,22 @@
 
 ## Question 1: Selecting Chat for a One-Time Task
 
-An operations associate needs a quick draft agenda for a one-time internal meeting. No shared documents or integrations are needed. Which starting point is most appropriate?
+**Format: Select two**
 
-**A)** Create a Project in case the agenda is needed again\
-**B)** Use a Claude chat with the meeting purpose and audience\
-**C)** Use research mode to look for public examples of similar agendas\
-**D)** Ask Claude to create and distribute the agenda without checking attendees' needs
+An operations associate needs a draft agenda for a one-time internal meeting. Which TWO actions are appropriate?
+
+**A)** Start with a Claude chat and provide the meeting purpose and audience\
+**B)** Create a Project even though no reusable context or collaboration is needed\
+**C)** Ask Claude to distribute the agenda without checking attendees' needs\
+**D)** Review the draft for missing topics and fit with the meeting objective\
+**E)** Use research mode to find public agendas and assume they fit the organization
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: A, D**
 
-**Explanation:** A chat is a straightforward starting point for a one-off draft. Provide the relevant context, then review the agenda before sharing it.
+**Explanation:** A chat is a proportionate starting point for a one-off draft. Give it relevant context, then review the result before sharing; extra product features do not replace that review.
 
 **Key Takeaway:** Choose the simplest feature that fits the task.
 
@@ -26,19 +29,30 @@ An operations associate needs a quick draft agenda for a one-time internal meeti
 
 ## Question 2: Claude Projects for Team Collaboration
 
-Your team needs to reference shared documentation across conversations in one recurring project. Your plan supports project sharing. What's ideal?
+**Format: Sequence**
 
-**A)** Keep one shared chat open and append every new project conversation to it\
-**B)** Use Claude Projects—persistent context across team, conversations  
-**C)** Ask each team member to create a Project from the same documents independently\
-**D)** Store the documents in one person's chat and share screenshots of relevant answers
+Your team wants authorized members to use shared reference documents across recurring conversations in a Project. Arrange these setup steps:
+
+1. Confirm the plan and sharing controls support the intended collaboration.
+2. Select current, relevant documents and check that sharing is authorized.
+3. Add the material to Project knowledge and write focused instructions.
+4. Test representative questions and check responses against the sources.
+5. Review access and refresh the knowledge as the project changes.
+
+Which sequence is appropriate?
+
+**A)** 2 → 3 → 1 → 5 → 4\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 3 → 1 → 4 → 2 → 5\
+**D)** 1 → 3 → 5 → 4 → 2\
+**E)** 2 → 1 → 5 → 3 → 4
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Project knowledge provides reusable context. Share the project with authorized colleagues, check permissions, and verify important claims against the documents.
+**Explanation:** Check capability and authorization before adding current sources, then configure, test, and maintain the shared Project. Reusable context still needs access control and verification.
 
 **Key Takeaway:** Projects = team-friendly, context persistence.
 
@@ -48,21 +62,22 @@ Your team needs to reference shared documentation across conversations in one re
 
 ## Question 3: Choosing a Model
 
-You need to choose among available Claude models for a task with quality, latency, and budget constraints.
+**Format: Select two**
 
-Which should you pick?
+Your team is choosing among available Claude models for a task with quality, latency, and budget constraints. Which TWO actions are appropriate?
 
-**A)** Choose the highest-capability model for every task to minimize review effort\
-**B)** It depends on task complexity and budget  
-**C)** Choose the fastest model first, then accept its output if it completes the task\
-**D)** Use the same model for all work so results remain consistent
+**A)** Select the most capable model for every task regardless of cost\
+**B)** Match model capabilities to task complexity, quality needs, latency, and budget\
+**C)** Choose the fastest model and skip quality review if it completes the task\
+**D)** Use one model for every task to avoid evaluating alternatives\
+**E)** Test available candidates on representative tasks and review output quality
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, E**
 
-**Explanation:** Compare current model specifications, then test candidates on representative tasks. Model capabilities, pricing, and latency vary by version.
+**Explanation:** Choose according to the task's constraints and validate the choice with representative work. Current capabilities, latency, and pricing can vary by model and version.
 
 **Key Takeaway:** Choose model based on task needs and constraints.
 
@@ -72,19 +87,30 @@ Which should you pick?
 
 ## Question 4: Selecting Research
 
-A consultant needs a briefing on recent public announcements and wants to inspect the supporting sources. Which available Claude capability best fits?
+**Format: Sequence**
 
-**A)** Ask chat for a summary of likely announcements, then verify only unfamiliar names\
-**B)** Use research or web search if available, then check the cited sources\
-**C)** Search the web independently, then ask Claude to synthesize results without preserving source links\
-**D)** Use Claude's existing knowledge and add a date to make the briefing current
+A consultant needs a briefing on recent public announcements and wants to inspect supporting sources. Arrange these steps:
+
+1. Define the topic, timeframe, and questions for the briefing.
+2. Use an available research or web-search capability to find current sources.
+3. Inspect source relevance, authority, and publication dates.
+4. Verify important claims against the cited material.
+5. Summarize findings with traceable sources and note remaining uncertainty.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 2 → 5 → 4\
+**D)** 2 → 3 → 5 → 1 → 4\
+**E)** 3 → 2 → 1 → 4 → 5
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Research or search can help find current public information when available. The associate still needs to inspect sources and verify important claims.
+**Explanation:** Set scope, gather sources, assess them, verify claims, and preserve traceability in the briefing. Search results and citations still require human review.
 
 **Key Takeaway:** Choose research for current source-based work and verify the results.
 
@@ -94,19 +120,22 @@ A consultant needs a briefing on recent public announcements and wants to inspec
 
 ## Question 5: Vision Capabilities
 
-You have 100 product images and need to generate descriptions. Which Claude can do this?
+**Format: Select two**
 
-**A)** Select any available model and rely on the prompt to enable visual analysis\
-**B)** Select an available Claude model that supports image input\
-**C)** Describe the images in text and assume the descriptions preserve all relevant visual details\
-**D)** Use a text-only model to infer product details from the filenames
+Your team needs Claude to describe product images. Which TWO actions are appropriate?
+
+**A)** Use any model and rely on prompt wording to enable image input\
+**B)** Check current model capabilities and select one that supports image input\
+**C)** Use filenames as a substitute for inspecting the images\
+**D)** Treat generated image descriptions as verified product specifications\
+**E)** Test representative images and review the descriptions for accuracy
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, E**
 
-**Explanation:** Models with vision can analyze supported images. Check current model capabilities and test description quality for your images.
+**Explanation:** Confirm that the selected model supports image input and test its performance on representative images. Verify important product claims rather than treating generated descriptions as authoritative.
 
 **Key Takeaway:** Claude has vision—use it for image tasks.
 
@@ -116,19 +145,30 @@ You have 100 product images and need to generate descriptions. Which Claude can 
 
 ## Question 6: Context Window Selection
 
-Your task requires processing 150-page documents. Which Claude model should you pick?
+**Format: Sequence**
 
-**A)** Choose by the document's page count and assume the context allowance is sufficient\
-**B)** Check token count, the model's context window, and task quality before choosing\
-**C)** Split the document into equal page ranges without checking cross-section references\
-**D)** Choose the largest context window available without testing retrieval quality
+Your task requires processing a long document. Arrange the model-selection checks:
+
+1. Estimate the document's token count and include instructions and expected output.
+2. Check current context limits for available models.
+3. Identify the task's quality, latency, and cost requirements.
+4. Test retrieval and output quality on representative sections.
+5. Select a suitable approach and verify it on the full task.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 4 → 2 → 5 → 3\
+**D)** 3 → 2 → 4 → 1 → 5\
+**E)** 2 → 3 → 1 → 5 → 4
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Page count alone does not establish token count, and context limits vary. Include instructions and expected output in your budget, and test whether the model retrieves the relevant details.
+**Explanation:** Account for the full input, check current limits and task constraints, test retrieval, then validate the selected approach. Page count alone does not establish token usage or quality.
 
 **Key Takeaway:** Verify both context capacity and task performance.
 

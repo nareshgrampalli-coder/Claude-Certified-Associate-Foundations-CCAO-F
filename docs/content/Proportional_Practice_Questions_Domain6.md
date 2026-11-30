@@ -4,19 +4,22 @@
 
 ## Question 1: Project Instructions vs Knowledge
 
-A team wants consistent response formatting and access to a reference handbook across conversations in one Project. Where should each item go?
+**Format: Select two**
 
-**A)** Put the handbook in project instructions and formatting rules in the title\
-**B)** Put formatting guidance in project instructions and the handbook in project knowledge\
-**C)** Put both in project knowledge and expect Claude to infer which is a rule and which is reference\
-**D)** Add both to every task prompt, even when they are reused across conversations
+A team wants consistent response formatting and access to a reference handbook across conversations in one Project. Which TWO configuration choices fit those needs?
+
+**A)** Put the handbook in project knowledge and assume it will enforce a response format\
+**B)** Put formatting guidance in project instructions\
+**C)** Put both in a conversation title so they persist across the Project\
+**D)** Put the handbook in project knowledge as source material\
+**E)** Replace the handbook with a short instruction to rely on Claude's general knowledge
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, D**
 
-**Explanation:** Instructions guide how Claude should respond; project knowledge supplies reference material. Test whether the configuration produces useful, grounded responses.
+**Explanation:** Instructions guide behavior, while project knowledge supplies reference material. Test whether the configured responses actually follow the instructions and use the source appropriately.
 
 **Key Takeaway:** Separate behavioral instructions from reference material.
 
@@ -26,19 +29,30 @@ A team wants consistent response formatting and access to a reference handbook a
 
 ## Question 2: Knowledge Base Setup in Projects
 
-You have a set of product documentation PDFs within your plan's project limits. How do you set this up in Claude Projects?
+**Format: Sequence**
 
-**A)** Add the PDFs to a single conversation and keep reusing that chat for every project task\
-**B)** Upload once to Project knowledge base, available in all conversations  
-**C)** Summarize the PDFs manually and upload only the summary, regardless of required detail\
-**D)** Upload every PDF to project knowledge without checking relevance or version
+Your team is configuring product documents as Project knowledge. Arrange the steps:
+
+1. Identify the recurring tasks and the information they require.
+2. Select relevant, current documents and check access permissions.
+3. Add approved material within plan and project limits.
+4. Test questions against the sources and verify important answers.
+5. Remove or replace outdated material and retest after changes.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 5 → 4\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 2 → 4 → 5\
+**D)** 3 → 1 → 5 → 2 → 4\
+**E)** 2 → 3 → 5 → 1 → 4
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Add relevant documents to the project knowledge base so they can be used across conversations. Check plan limits and verify important citations against the source.
+**Explanation:** Determine the need and authorization first, then configure the approved sources, test retrieval, and maintain freshness. Uploading everything without checking relevance or currency can undermine grounding.
 
 **Key Takeaway:** Projects enable persistent knowledge bases.
 
@@ -48,19 +62,22 @@ You have a set of product documentation PDFs within your plan's project limits. 
 
 ## Question 3: Managing Large Context Files
 
-Your team has a long operations manual within the Project's supported limits and needs to consult it across conversations. What is a suitable approach?
+**Format: Select two**
 
-**A)** Paste the complete manual into every new conversation to ensure it is included\
-**B)** Upload to Project knowledge base, ask Claude to reference specific sections  
-**C)** Upload the manual and ask broad questions without pointing to the relevant section\
-**D)** Split the manual arbitrarily and assume every answer will combine all sections correctly
+Your team needs to consult a long operations manual across conversations, and it fits within current Project limits. Which TWO practices are useful?
+
+**A)** Paste the entire manual into every new conversation\
+**B)** Add the approved manual to Project knowledge and ask about relevant sections\
+**C)** Ask broad questions without identifying the needed information\
+**D)** Split the manual arbitrarily and assume every answer will combine the parts\
+**E)** Verify important responses against the cited passages in the manual
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, E**
 
-**Explanation:** Project knowledge can provide reusable reference material, subject to feature and size limits. Ask for the relevant sections and verify important claims against the manual.
+**Explanation:** Project knowledge can make approved reference material reusable. Ask targeted questions and verify important responses against the source rather than assuming retrieval is complete.
 
 **Key Takeaway:** Use Projects for large knowledge base management.
 
@@ -70,19 +87,30 @@ Your team has a long operations manual within the Project's supported limits and
 
 ## Question 4: Configuring Claude for Specific Roles
 
-Your communications team wants Claude to draft consistent event announcements. How do you configure the Project?
+**Format: Sequence**
 
-**A)** Add several past announcements to knowledge and expect the tone to be inferred consistently\
-**B)** Add project instructions describing the audience, tone, and required format\
-**C)** Put audience and tone in each request but rely on conversation history for format\
-**D)** Add a role title to project instructions without examples or output requirements
+Your communications team is configuring a Project to draft consistent event announcements. Arrange the setup and validation steps:
+
+1. Define the audience, task, tone, and required output format.
+2. Put stable behavioral guidance in Project instructions.
+3. Add approved reference material or examples to Project knowledge.
+4. Test with representative event details and edge cases.
+5. Review the drafts and refine instructions or sources as needed.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 5 → 2 → 4\
+**D)** 3 → 2 → 4 → 1 → 5\
+**E)** 2 → 3 → 1 → 5 → 4
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Focused project instructions and approved examples in project knowledge guide recurring work. Review each announcement before publication.
+**Explanation:** Separate behavioral instructions from reference material, then test and refine the configuration. Review each announcement before publication.
 
 **Key Takeaway:** Projects enable role-specific configurations.
 
@@ -92,19 +120,22 @@ Your communications team wants Claude to draft consistent event announcements. H
 
 ## Question 5: Updating Knowledge Bases
 
-You update a product document that was uploaded as a static file to a Project. How do you keep the project knowledge current?
+**Format: Select two**
 
-**A)** Upload the new file with the same name and assume the older version is replaced\
-**B)** You need to manually update files in the Project  
-**C)** Keep both versions and tell Claude to prefer whichever seems newer\
-**D)** Add a note to project instructions describing changes without updating the source
+You update a product document that was uploaded as a static file to a Project. Which TWO actions help keep the knowledge current and reliable?
+
+**A)** Upload the new file with the same name and assume the old version is replaced\
+**B)** Replace or update the uploaded source and remove conflicting versions\
+**C)** Keep both versions and tell Claude to guess which is newer\
+**D)** Describe changes in the instructions without updating the source\
+**E)** Test important questions against the updated material
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, E**
 
-**Explanation:** Replace or update the uploaded file and remove conflicting versions. Verify that responses use the current document; a correct upload does not guarantee a correct answer.
+**Explanation:** Update the source and remove conflicting copies, then verify that responses use the current version. A successful upload alone does not guarantee accurate retrieval.
 
 **Key Takeaway:** Maintain knowledge bases actively.
 
@@ -114,19 +145,30 @@ You update a product document that was uploaded as a static file to a Project. H
 
 ## Question 6: Collaboration Settings in Projects
 
-Your team has five people, and your plan supports project sharing. You need authorized colleagues to use the same Project. How?
+**Format: Sequence**
 
-**A)** Share exported copies of the reference files and ask each person to maintain them\
-**B)** Use Project sharing features to give team access  
-**C)** Share one account so all five people see the same Projects\
-**D)** Keep one owner and have colleagues request answers instead of access
+Your team needs authorized colleagues to use a shared Project. Arrange these collaboration steps:
+
+1. Confirm the plan supports the required sharing features.
+2. Identify who needs access and what they should be able to do.
+3. Share the Project using supported permissions.
+4. Verify that access to knowledge and conversations is appropriate.
+5. Review membership and permissions as the team changes.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 2 → 5 → 4\
+**D)** 3 → 2 → 4 → 1 → 5\
+**E)** 2 → 3 → 5 → 4 → 1
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Use supported project sharing and check permissions for the knowledge, instructions, and individual conversations.
+**Explanation:** Confirm the feature, establish intended access, share with appropriate permissions, verify actual access, and review it over time. Sharing credentials or assuming permissions are correct is not an adequate control.
 
 **Key Takeaway:** Projects enable team collaboration.
 

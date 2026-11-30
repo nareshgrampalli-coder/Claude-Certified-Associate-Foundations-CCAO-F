@@ -32,9 +32,9 @@ For each domain, read its comprehensive study guide, attempt its practice questi
 
 ## 4. Take the randomized practice exam
 
-Choose an exam length from 5 to 100 questions in multiples of five. Questions are selected in random order. The exam shows an explanation and the question's domain/topic after each submission, then reports an overall score and domain breakdown. You can pause, resume, or reset it; saved progress remains in local browser storage on that device.
+Choose an exam length from 5 to 100 questions in multiples of five. The practice exam includes single-answer, select-two, and sequence-order items. Select-two items award partial credit for each correct selection. Sequence-order items are supplementary practice; the official exam guide currently describes multiple-choice and multiple-response questions. After each submission, the practice exam shows an explanation and the question's domain/topic, then reports an overall score and domain breakdown. You can pause, resume, or reset it; saved progress remains in local browser storage on that device.
 
-Treat the result as a learning signal, not a pass prediction. The practice exam is untimed and its score does not convert to Anthropic's scaled passing score. The official exam may include multiple-response questions; review the current official guide and prep courses for the actual format.
+Treat the result as a learning signal, not a pass prediction. The practice exam is untimed and its score does not convert to Anthropic's scaled passing score. Review the current official guide and prep courses for the actual format.
 
 ## Disclaimer
 

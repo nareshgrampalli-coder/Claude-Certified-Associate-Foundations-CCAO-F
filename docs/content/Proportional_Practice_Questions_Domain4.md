@@ -4,19 +4,22 @@
 
 ## Question 1: Clarity in Instructions
 
-You ask Claude: "Write something about our product." Claude provides generic marketing copy.
+**Format: Select two**
 
-**A)** Ask Claude to produce three variations without specifying which customer or placement each serves\
-**B)** Your instruction lacked specificity; clarify audience, tone, length, purpose  
-**C)** Provide more product features but leave the audience and purpose unspecified\
-**D)** Keep the prompt broad and edit the generic copy after each generation
+You need product copy for a specific audience and placement. Which TWO prompt details are most useful to add?
+
+**A)** Ask for the strongest possible claim, even if supporting evidence is not provided\
+**B)** Specify the intended audience and what they need to understand\
+**C)** Request a persuasive tone without describing the copy's purpose or constraints\
+**D)** State the placement, desired length, and required output structure\
+**E)** Ask Claude to infer missing product details from the company name
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, D**
 
-**Explanation:** Vague instructions = unpredictable outputs. Better: "Write a 200-word product description for our website's hero section, targeting small business owners, emphasizing ROI and ease of use."
+**Explanation:** The audience and intended placement help Claude tailor the content and format. Keep factual claims grounded in supplied or verified evidence rather than asking Claude to invent missing product details.
 
 **Key Takeaway:** Specific instructions → better outputs.
 
@@ -26,24 +29,30 @@ You ask Claude: "Write something about our product." Claude provides generic mar
 
 ## Question 2: Providing Context and Examples
 
-You ask Claude to generate customer support responses, but don't provide:
-- Your company's tone (friendly vs formal)
-- Product information
-- Example responses you like
+**Format: Sequence**
 
-What's the result?
+Your support team wants reusable, on-brand responses grounded in current product information. Arrange these steps to build and validate the prompt:
 
-**A)** Provide the product information but expect Claude to infer the company's voice\
-**B)** Outputs might not match your style/standards  
-**C)** Provide a tone label only, assuming it captures support standards and escalation language\
-**D)** Include examples from several brands and assume Claude will select the relevant style
+1. Define the support task, audience, and constraints.
+2. Provide approved product facts and relevant policy context.
+3. Supply representative examples that demonstrate the desired voice.
+4. Test with typical and edge-case requests.
+5. Review outputs and refine instructions where they miss the target.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 5 → 4\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 3 → 2 → 4 → 1 → 5\
+**D)** 1 → 3 → 5 → 2 → 4\
+**E)** 2 → 3 → 1 → 5 → 4
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Without examples, Claude guesses at your style. With examples: Claude learns your tone, standards, and company voice. Examples are powerful.
+**Explanation:** Clarify the task first, supply accurate context and examples, then test and refine. Examples guide style but do not replace current product facts or policy.
 
 **Key Takeaway:** Provide examples to guide output quality.
 
@@ -53,19 +62,22 @@ What's the result?
 
 ## Question 3: Handling Ambiguous Requests
 
-You ask Claude: "Analyze our Q3 sales data and tell me what matters." Claude provides surface-level observations.
+**Format: Select two**
 
-**A)** Ask for more observations without defining what decision the analysis should support\
-**B)** Your request is ambiguous; specify what you're looking for  
-**C)** Request a list of unusual numbers, then infer which ones matter\
-**D)** Re-run the same request with the data in a different format
+You ask Claude to analyze sales data and "tell me what matters." Which TWO changes would make the task clearer?
+
+**A)** Ask for a longer answer without changing the request\
+**B)** State which business decision or question the analysis should support\
+**C)** Ask Claude to identify every unusual value without defining relevance\
+**D)** Reformat the same data and keep the prompt unchanged\
+**E)** Specify the desired comparisons, output structure, and supporting evidence
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, E**
 
-**Explanation:** "What matters" is subjective. Better: "Identify: (1) top 3 revenue drivers, (2) underperforming segments, (3) emerging trends, with supporting data."
+**Explanation:** Define the decision and what evidence and output will help answer it. Reformatting data or asking for more observations does not resolve an unclear objective.
 
 **Key Takeaway:** Specific questions get better answers.
 
@@ -75,19 +87,30 @@ You ask Claude: "Analyze our Q3 sales data and tell me what matters." Claude pro
 
 ## Question 4: Role-Playing and Perspectives
 
-You need Claude to generate ideas from multiple viewpoints but ask in a generic way.
+**Format: Sequence**
 
-**A)** Ask for a balanced response without naming the stakeholders or their priorities\
-**B)** Assign Claude a role: "You're the VP of Sales. What would you prioritize?"  
-**C)** Ask one executive to review the ideas and infer the other teams' views\
-**D)** Assign Claude a single role, then treat the answer as representative of all viewpoints
+You want ideas from sales, operations, and customer-success perspectives. Arrange these prompting and review steps:
+
+1. Define the decision and the shared business context.
+2. Name each stakeholder perspective and its relevant priorities.
+3. Ask Claude to analyze each perspective separately.
+4. Compare trade-offs and identify disagreements or missing evidence.
+5. Validate important assumptions with the relevant people or sources.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 5 → 2 → 4\
+**D)** 3 → 2 → 1 → 4 → 5\
+**E)** 2 → 3 → 4 → 1 → 5
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Role-playing guides Claude's perspective. Sales VP prioritizes revenue; Ops VP prioritizes efficiency; Customer Success VP prioritizes retention. Different roles = different insights.
+**Explanation:** Provide a shared context, specify distinct priorities, compare the resulting trade-offs, and validate assumptions. A role-played answer is a perspective to examine, not evidence of what a stakeholder actually thinks.
 
 **Key Takeaway:** Use role-playing to explore different perspectives.
 
@@ -97,21 +120,22 @@ You need Claude to generate ideas from multiple viewpoints but ask in a generic 
 
 ## Question 5: Iterative Refinement
 
-You ask Claude for a marketing strategy, get a first draft, then ask: "Better?" Without providing feedback.
+**Format: Select two**
 
-What happens?
+Claude drafts a marketing strategy, but the first version misses key requirements. Which TWO kinds of feedback are most useful for a targeted revision?
 
-**A)** Ask "Better?" again, expecting the earlier draft to identify its own weaknesses\
-**B)** Specific feedback is more likely to guide a useful revision\
-**C)** Ask for a more persuasive version without identifying what was unsatisfactory\
-**D)** Start a new conversation and request a full rewrite without carrying over the useful parts
+**A)** Ask Claude to make it better without naming a problem\
+**B)** Identify what works and what specific requirement is missing\
+**C)** Request a more persuasive tone without saying what the strategy needs to achieve\
+**D)** Start over without preserving useful parts of the draft\
+**E)** Give actionable changes tied to the audience, evidence, or constraints
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, E**
 
-**Explanation:** Vague "Better?" doesn't guide improvement. Specific feedback: "I like the email section but the event section misses our budget constraints" guides Claude to fix exactly what matters.
+**Explanation:** Specific feedback should preserve useful work while identifying a gap and a concrete change tied to the task. Vague requests such as "better" or "more persuasive" leave the target unclear.
 
 **Key Takeaway:** Specific feedback → better iteration.
 
@@ -121,19 +145,30 @@ What happens?
 
 ## Question 6: Constraint-Based Prompting
 
-You ask Claude to "write email content" with no constraints. Claude produces 2000-word email.
+**Format: Sequence**
 
-**A)** Ask Claude to shorten the email after generation, without specifying the intended length or purpose\
-**B)** You need to specify: length (100-150 words), tone, call-to-action  
-**C)** Provide a sample email but leave the desired audience and action unspecified\
-**D)** Ask for a "concise" email and assume that means the same length to every reader
+You need a concise email that asks customers to take a specific action. Arrange the prompt-building and review steps:
+
+1. Define the email's purpose and audience.
+2. Set concrete length, tone, and call-to-action constraints.
+3. Supply relevant facts and any approved examples.
+4. Ask Claude to draft within those constraints.
+5. Check factual accuracy, length, tone, and action before sending.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 5 → 2 → 4\
+**D)** 3 → 1 → 4 → 2 → 5\
+**E)** 2 → 3 → 4 → 1 → 5
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Without constraints, Claude guesses at appropriate length. With constraints: "Write a 120-word promotional email, friendly tone, one clear CTA" produces focused content.
+**Explanation:** Clarify purpose and audience, provide measurable constraints and context, generate, and verify against the requirements. Review remains necessary even when the prompt is specific.
 
 **Key Takeaway:** Constraints improve output quality.
 

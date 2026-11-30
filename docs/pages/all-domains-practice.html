@@ -88,11 +88,15 @@
     <script>
         async function loadMarkdown() {
             try {
-                const response = await fetch('../content/Practice_Questions_All_Domains.md');
-                const markdown = await response.text();
-                const html = marked.parse(markdown);
+                const sources = await Promise.all(Array.from({ length: 7 }, async (_, index) => {
+                    const response = await fetch(`../content/Proportional_Practice_Questions_Domain${index + 1}.md`);
+                    if (!response.ok) throw new Error(`Domain ${index + 1}: HTTP ${response.status}`);
+                    return response.text();
+                }));
+                const html = marked.parse(sources.join('\n\n'));
                 document.getElementById('content').innerHTML = html;
             } catch (error) {
+                console.error('Unable to load practice questions:', error);
                 document.getElementById('content').innerHTML = '<p>Error loading content. Please try again.</p>';
             }
         }

@@ -4,21 +4,22 @@
 
 ## Question 1: Choosing Workflow Pattern
 
-Your marketing team needs to create 50 customer case studies. Each requires: Claude drafts from interview notes → customer approves → manager edits → legal reviews.
+**Format: Select two**
 
-Which workflow pattern fits?
+Your marketing team creates customer case studies from interview notes. Customers approve drafts, a manager edits for brand consistency, and legal reviews claims. Which TWO workflow choices preserve effective human oversight?
 
-**A)** Draft-and-Refine Loop, with Claude producing successive versions until the writer approves\
-**B)** Expert-Guided Workflow\
-**C)** Augmentation Workflow, with Claude drafting and the customer, manager, and legal reviewer retaining their handoffs\
-**D)** Full automation after a one-time legal review of the prompt
+**A)** Have Claude draft from approved notes, with the customer, manager, and legal reviewer retaining their review steps\
+**B)** Let Claude approve claims after legal reviews only the initial prompt\
+**C)** Use Claude to draft and route the work through the existing human approval handoffs\
+**D)** Automate delivery after a manager checks a small sample of cases\
+**E)** Remove customer approval once the team has reviewed several earlier drafts
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: C** - Augmentation Workflow
+**Correct Answers: A, C**
 
-**Explanation:** Claude handles drafting (repetitive task automation), humans handle oversight at each stage (legal, marketing, customer approval).
+**Explanation:** Claude can assist with drafting while people remain responsible for customer approval, brand consistency, and claims review. This is augmentation, not end-to-end automation.
 
 **Key Takeaway:** Augmentation = Claude handles routine parts, humans maintain control.
 
@@ -28,21 +29,30 @@ Which workflow pattern fits?
 
 ## Question 2: Identifying Workflow Risks
 
-You design a workflow where Claude categorizes incoming support tickets automatically, then support team responds without reviewing Claude's categorization.
+**Format: Sequence**
 
-What's the primary risk?
+Claude categorizes support tickets, and the team wants to improve the workflow after noticing occasional misroutes. Arrange these steps from diagnosis through follow-up:
 
-**A)** The team may have to correct individual labels, increasing handling time\
-**B)** Errors accumulate if not caught\
-**C)** The ticket categories may need occasional updates as support themes change\
-**D)** A correct categorization may still route a request to the wrong specialist
+1. Define routing quality measures and identify high-impact ticket types.
+2. Review a representative sample of classifications and misroutes.
+3. Determine whether errors stem from categories, context, or instructions.
+4. Update the workflow and add review or escalation where needed.
+5. Monitor results and adjust using new evidence.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 4 → 3 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 5 → 2 → 4\
+**D)** 3 → 2 → 1 → 5 → 4\
+**E)** 2 → 4 → 1 → 3 → 5
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B** - Errors accumulate
+**Correct Answer: B**
 
-**Explanation:** Without human review, wrong categories compound. Quality degrades invisibly until high error rates appear.
+**Explanation:** Establish measures, examine representative results, diagnose causes, make targeted changes, and then monitor whether those changes work. Changing prompts before understanding the failure can introduce new errors.
 
 **Fix:** Add review appropriate to the stakes and error rate; increase oversight for consequential cases.
 
@@ -54,21 +64,22 @@ What's the primary risk?
 
 ## Question 3: Workflow Context Management
 
-Your team uses Claude Chat (not Projects) for a 6-month project. Each conversation requires re-explaining: company background, project goals, constraints, policies.
+**Format: Select two**
 
-What's the problem?
+Your team repeatedly supplies the same background, goals, constraints, and policies in chats for a long-running project. Which TWO changes could improve consistency and reduce repetition?
 
-**A)** The team cannot reuse the same context consistently between separate chats\
-**B)** Repeating context wastes time and increases errors\
-**C)** A Project will automatically keep every conversation synchronized and current\
-**D)** The main issue is that the team has not standardized a context checklist
+**A)** Evaluate a Claude Project for approved recurring context across conversations\
+**B)** Keep pasting the same background without standardizing or reviewing it\
+**C)** Assume a Project automatically synchronizes every document and policy update\
+**D)** Create a reviewed context checklist and assign an owner for keeping it current\
+**E)** Treat conversation history as a shared source of truth for the entire team
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: A, D**
 
-**Explanation:** Without persistent context, each conversation requires re-uploading. Wastes 10+ min per conversation. Over 6 months with 50 conversations = 500+ wasted minutes.
+**Explanation:** A Project may support reusable context, while an owned checklist helps keep recurring information accurate. Project knowledge does not automatically stay synchronized with every source.
 
 **Solution:** Use Claude Projects. Upload context once.
 
@@ -80,21 +91,30 @@ What's the problem?
 
 ## Question 4: Detecting Workflow Optimization Opportunities
 
-Your current workflow: Send document to Claude → Claude provides response → Manually reformat response → Email to team. The repeated formatting takes most of the time.
+**Format: Sequence**
 
-Where's the optimization?
+Your team spends most of its time reformatting Claude's responses. Arrange steps to improve the workflow without skipping quality checks:
 
-**A)** Create a reusable template outside Claude and continue reformatting each response\
-**B)** Ask Claude for the required structure and review the formatted result\
-**C)** Ask Claude for a shorter answer, then apply the team's formatting manually\
-**D)** Batch the emails before specifying the output format
+1. Document the required structure and acceptance criteria.
+2. Add the structure and constraints to a reusable prompt or workflow.
+3. Test it on representative documents.
+4. Review the output for formatting and content accuracy.
+5. Refine the workflow and monitor time saved and error rates.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 5 → 4\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 4 → 2 → 5\
+**D)** 3 → 2 → 5 → 1 → 4\
+**E)** 2 → 3 → 1 → 4 → 5
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Specify the desired format in the prompt to reduce repeated manual formatting. Check whether the result meets the team's requirements and actually saves time.
+**Explanation:** Define the target, configure the workflow, test it, review both format and accuracy, then refine and measure. A correctly formatted but inaccurate response is not a successful optimization.
 
 **Key Takeaway:** Identify manual steps in workflows—these are optimization opportunities.
 
@@ -104,21 +124,22 @@ Where's the optimization?
 
 ## Question 5: Workflow Handoff Points
 
-You have 5 sequential workflow steps: Claude drafts → human reviews → Claude refines → human approves → publishes.
+**Format: Select two**
 
-Where are the handoff risks?
+Your workflow passes a draft from Claude to a reviewer, then back to Claude for revision, then to an approver. Which TWO controls can reduce handoff risk?
 
-**A)** The human review is the only handoff that needs written acceptance criteria\
-**B)** Information loss or misunderstanding at human-Claude transitions\
-**C)** The final approval can replace checks at earlier handoffs\
-**D)** A consistent template eliminates the need to verify handoff content
+**A)** Rely on final approval to catch any issue from earlier handoffs\
+**B)** Define clear acceptance criteria and required feedback at each transition\
+**C)** Assume a standard template prevents meaning from being lost\
+**D)** Skip checks when Claude passes work between stages\
+**E)** Preserve relevant context and confirm that revisions address the review feedback
 
 <details>
 <summary>Show Answer</summary>
 
-**Correct Answer: B**
+**Correct Answers: B, E**
 
-**Explanation:** Each handoff is a risk point. Reviewer feedback might be unclear to Claude. Claude refinements might not address reviewer concerns. Document handoff requirements clearly.
+**Explanation:** Clear criteria and preserved context help each participant understand what is required. Verify that revisions address the feedback rather than assuming templates or final approval catch every handoff failure.
 
 **Key Takeaway:** Handoff points need clear requirements and feedback loops.
 
@@ -128,19 +149,30 @@ Where are the handoff risks?
 
 ## Question 6: Integrating Claude into Existing Systems
 
-You want to add Claude to your existing CRM workflow. The CRM has customer data Claude shouldn't access (passwords, payment info).
+**Format: Sequence**
 
-**A)** Give read-only access to the CRM, then rely on the prompt to exclude sensitive records\
-**B)** Pass specific customer context to Claude, exclude sensitive data  
-**C)** Include the complete record but ask Claude not to repeat payment details\
-**D)** Let each CRM user decide which fields are safe to include
+Your team plans to add Claude to a CRM workflow that contains sensitive fields. Arrange the implementation steps:
+
+1. Define the task and the minimum customer context it requires.
+2. Confirm organizational policy and approved integration permissions.
+3. Exclude unnecessary sensitive fields before data reaches Claude.
+4. Test with representative cases and verify access boundaries.
+5. Monitor operation and review failures or permission changes.
+
+Which sequence is appropriate?
+
+**A)** 2 → 1 → 3 → 4 → 5\
+**B)** 1 → 2 → 3 → 4 → 5\
+**C)** 1 → 3 → 2 → 5 → 4\
+**D)** 3 → 1 → 4 → 2 → 5\
+**E)** 2 → 3 → 5 → 1 → 4
 
 <details>
 <summary>Show Answer</summary>
 
 **Correct Answer: B**
 
-**Explanation:** Carefully control what data Claude sees. Extract only necessary context (customer name, support history, previous interactions), exclude passwords and payment data.
+**Explanation:** Establish data needs and authorization before configuring data minimization, testing, and monitoring. A prompt asking Claude to ignore sensitive data does not prevent the integration from sharing it.
 
 **Key Takeaway:** Principle of least privilege—Claude only gets what it needs.
 

@@ -88,7 +88,7 @@
     <script>
         async function loadMarkdown() {
             try {
-                const response = await fetch('../content/Practice_Questions_Domain_1.md');
+                const response = await fetch('../content/Proportional_Practice_Questions_Domain1.md');
                 const markdown = await response.text();
                 const html = marked.parse(markdown);
                 document.getElementById('content').innerHTML = html;
