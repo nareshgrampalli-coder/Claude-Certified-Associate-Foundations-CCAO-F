@@ -66,7 +66,12 @@ Other requirements: [optional]
 2. Use verified official question formats where feasible. Clearly label any
    additional formats as supplementary, and distinguish practice scoring
    from official scoring. Never claim a practice percentage predicts an
-   official result or reproduces undisclosed scoring rules.
+   official result or reproduces undisclosed scoring rules. For supplementary
+   ordering questions, show exactly five statements in a randomized display
+   order and exactly five distinct sequence choices, with one correct answer.
+   Let the student select one sequence; do not ask them to order steps using
+   dropdowns. Score the choice as correct or incorrect, without partial
+   credit, and preserve the statement-to-sequence mapping when saving progress.
 3. Provide a practice exam that lets students choose a question count in
    multiples of five, bounded by the available bank. If the bank has fewer
    than five questions, explain the limitation instead of offering an invalid
@@ -91,9 +96,12 @@ Other requirements: [optional]
    Pages unless there is a specific need.
 3. Test question counts and domain allocation, answer validation and
    scoring, shuffling without lost or duplicated questions, navigation,
-   saved-session resume, and reset confirmation. Check local links and
-   case-sensitive paths. Run the relevant tests and verify representative
-   pages and interactions in a browser when available.
+   saved-session resume, and reset confirmation. For ordering questions,
+   verify that five statements are shuffled, five distinct sequence choices
+   are shown as single-select options, and the saved statement mapping remains
+   stable when resuming. Check local links and case-sensitive paths. Run the
+   relevant tests and verify representative pages and interactions in a
+   browser when available.
 4. Implement and verify the project, rather than only producing a plan.
    Report what was created, the sources and exam version used, test results,
    unresolved uncertainties, and any limitations. Do not commit or deploy

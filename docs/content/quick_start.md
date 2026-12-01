@@ -34,7 +34,7 @@ For each domain, read its comprehensive study guide, attempt its practice questi
 
 Choose an exam length from 5 to 105 questions in multiples of five (the default is 5). The 106-question practice bank includes single-select, multiple-response, ordering, and matching items. Ordering questions show five shuffled statements and five sequence choices; select the one correct sequence. Multiple-response items award partial credit per correct selection, and matching items award partial credit per correct pair. These are independent practice formats; consult Anthropic's current guide for the actual exam format. After each submission, the practice exam shows an explanation and the question's domain/topic and AI Fluency connection, then reports an overall score and domain breakdown. You can pause, resume, or reset it; saved progress remains in local browser storage on that device.
 
-The Version 1.1 exam guide describes scenario-based multiple-choice items that specify how many responses to select. Ordering and matching here are supplementary learning exercises, not confirmed live-exam formats; the site's partial-credit rules are not official scoring rules.
+The Version 1.1 exam guide describes scenario-based multiple-choice items that specify how many responses to select. Ordering and matching here are supplementary learning exercises, not confirmed live-exam formats. Partial credit for multiple-response and matching items is a learning aid; ordering choices are scored correct or incorrect.
 
 Treat the result as a learning signal, not a pass prediction. The practice exam is untimed and its score does not convert to Anthropic's scaled passing score. Review the current official guide and prep courses for the actual format.
 

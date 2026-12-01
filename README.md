@@ -18,7 +18,7 @@ The independent practice exam lets you choose 5–105 questions in increments of
 
 The practice questions are not official or endorsed by Anthropic, and do not guarantee exam coverage or a passing result. The practice exam is untimed, and its percentage is not comparable to the official scaled score. Version 1.1 of the official guide takes effect December 7, 2026; consult Anthropic's guide for the current format and requirements.
 
-The Version 1.1 guide describes scenario-based multiple-choice items with the required number of responses stated. Ordering and matching in this site are supplementary exercises, not confirmed live-exam formats; partial-credit scoring here is a learning aid.
+The Version 1.1 guide describes scenario-based multiple-choice items with the required number of responses stated. Ordering and matching in this site are supplementary exercises, not confirmed live-exam formats. Partial credit for multiple-response and matching items is a learning aid; ordering choices are scored correct or incorrect.
 
 Questions are randomized when a new exam starts; resuming an exam retains its saved order. Domain questions and scenario groups are also shuffled on page load. Resetting an exam requires confirmation and clears its saved progress.
 
