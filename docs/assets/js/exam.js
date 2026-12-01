@@ -1,7 +1,7 @@
 const examElement = document.getElementById('exam');
 const examIntro = document.getElementById('exam-intro');
 const storageWarning = document.getElementById('storage-warning');
-const storageKey = 'ccao-f-practice-exam-v2';
+const storageKey = 'ccao-f-practice-exam-v3';
 const domainCounts = [21, 19, 18, 16, 16, 16];
 const domainNames = [
     'Output Evaluation and Quality Control',
@@ -100,18 +100,16 @@ function parseDomain(markdown, domain, expectedCount) {
         }
         if (type === 'sequence') {
             const steps = [...prompt.matchAll(/^(\d+)\. (.+)$/gm)];
-            const sequence = options[choices.indexOf(answers[0])].match(/^[1-5](?:\s*→\s*[1-5]){4}$/);
-            if (steps.length !== 5 || steps.some((step, index) => Number(step[1]) !== index + 1) || !sequence) {
+            const sequences = options.map(option => option.match(/^[1-5](?:\s*→\s*[1-5]){4}$/));
+            if (steps.length !== 5 || matches.length !== 5 ||
+                steps.some((step, index) => Number(step[1]) !== index + 1) ||
+                sequences.some(sequence => !sequence || new Set(sequence[0].split(/\s*→\s*/)).size !== 5) ||
+                new Set(options).size !== 5) {
                 throw new Error(`Domain ${domain}, question ${number} has an invalid sequence.`);
-            }
-            const order = sequence[0].split(/\s*→\s*/).map(number => choices[Number(number) - 1]);
-            if (new Set(order).size !== steps.length) {
-                throw new Error(`Domain ${domain}, question ${number} has duplicate sequence steps.`);
             }
             prompt = prompt.replace(/(?:^\d+\. .+\r?\n){5}/m, '')
                 .replace(/Which sequence is appropriate\?\s*$/i, '').trim();
-            options = steps.map(step => step[2]);
-            correctAnswer = order;
+            items = steps.map(step => step[2]);
         }
         questions.set(id, {
             domain,
@@ -127,7 +125,7 @@ function parseDomain(markdown, domain, expectedCount) {
 }
 
 function isValidState(saved) {
-    if (!saved || saved.version !== 2 || saved.fingerprint !== fingerprint ||
+    if (!saved || saved.version !== 3 || saved.fingerprint !== fingerprint ||
         !Array.isArray(saved.order) || saved.order.length < 5 || saved.order.length > 105 ||
         saved.order.length % 5 !== 0 ||
         new Set(saved.order).size !== saved.order.length || !saved.order.every(id => questions.has(id)) ||
@@ -137,6 +135,12 @@ function isValidState(saved) {
             return Array.isArray(order) && order.length === options.length &&
                 new Set(order).size === options.length &&
                 order.every(choice => choices.slice(0, options.length).includes(choice));
+        }) ||
+        !Array.isArray(saved.statementOrders) || saved.statementOrders.length !== saved.order.length ||
+        !saved.statementOrders.every((order, index) => {
+            if (questions.get(saved.order[index]).type !== 'sequence') return order === null;
+            return Array.isArray(order) && order.length === 5 && new Set(order).size === 5 &&
+                order.every(statement => Number.isInteger(statement) && statement >= 1 && statement <= 5);
         }) ||
         !Array.isArray(saved.answers) || saved.answers.length !== saved.order.length ||
         !Number.isInteger(saved.index) || saved.index < 0 || saved.index > saved.order.length ||
@@ -154,7 +158,7 @@ function isValidState(saved) {
 function isValidAnswer(id, answer) {
     const question = questions.get(id);
     const allowed = question.options.map((_, index) => choices[index]);
-    if (question.type === 'multiple' || question.type === 'sequence' || question.type === 'matching') {
+    if (question.type === 'multiple' || question.type === 'matching') {
         return Array.isArray(answer) && answer.length === question.answer.length &&
             new Set(answer).size === answer.length && answer.every(choice => allowed.includes(choice));
     }
@@ -164,7 +168,7 @@ function isValidAnswer(id, answer) {
 function isValidDraft(id, draft) {
     const question = questions.get(id);
     const allowed = question.options.map((_, index) => choices[index]);
-    if (question.type === 'sequence' || question.type === 'matching') {
+    if (question.type === 'matching') {
         return Array.isArray(draft) && draft.length === question.answer.length &&
             draft.every(choice => choice === '' || allowed.includes(choice));
     }
@@ -183,14 +187,21 @@ function shuffle(items) {
     return result;
 }
 
+function formatSequenceOption(question, choice, statementOrder) {
+    const sequence = question.options[choices.indexOf(choice)].split(/\s*→\s*/);
+    return sequence.map(statement => statementOrder.indexOf(Number(statement)) + 1).join(' → ');
+}
+
 function newExam(questionCount) {
     const order = shuffle([...questions.keys()]).slice(0, questionCount);
     state = {
-        version: 2,
+        version: 3,
         fingerprint,
         order,
         optionOrders: Array.from({ length: questionCount }, (_, index) =>
             shuffle(questions.get(order[index]).options.map((_, option) => choices[option]))),
+        statementOrders: order.map(id => questions.get(id).type === 'sequence'
+            ? shuffle([1, 2, 3, 4, 5]) : null),
         answers: Array(questionCount).fill(null),
         index: 0,
         draft: null,
@@ -289,6 +300,15 @@ function renderQuestion() {
     heading.textContent = `Question ${state.index + 1} of ${state.order.length}`;
     const prompt = document.createElement('div');
     prompt.innerHTML = marked.parse(question.prompt);
+    if (question.type === 'sequence') {
+        const statements = document.createElement('ol');
+        state.statementOrders[state.index].forEach(statement => {
+            const item = document.createElement('li');
+            item.textContent = question.items[statement - 1];
+            statements.append(item);
+        });
+        prompt.append(statements);
+    }
 
     const form = document.createElement('form');
     const fieldset = document.createElement('fieldset');
@@ -297,13 +317,13 @@ function renderQuestion() {
     legend.textContent = question.type === 'multiple'
         ? `Select ${question.answer.length} answers. Partial credit is awarded for each correct selection.`
         : question.type === 'sequence'
-            ? 'Select each step in order. Each step must be used once; correctly placed steps earn partial credit.'
+            ? 'Choose the correct sequence:'
             : question.type === 'matching'
                 ? 'Match each item to a different option. Correct matches earn partial credit.'
                 : 'Choose one answer:';
     fieldset.append(legend);
 
-    if (question.type === 'sequence' || question.type === 'matching') {
+    if (question.type === 'matching') {
         const selected = submitted ? state.answers[state.index] : state.draft;
         for (let position = 0; position < question.answer.length; position++) {
             const label = document.createElement('label');
@@ -364,7 +384,10 @@ function renderQuestion() {
             saveProgress();
         });
         const text = document.createElement('span');
-        text.innerHTML = `${choices[index]}) ${marked.parseInline(question.options[choices.indexOf(originalChoice)])}`;
+        const optionText = question.type === 'sequence'
+            ? formatSequenceOption(question, originalChoice, state.statementOrders[state.index])
+            : question.options[choices.indexOf(originalChoice)];
+        text.innerHTML = `${choices[index]}) ${marked.parseInline(optionText)}`;
         label.append(input, text);
         fieldset.append(label);
     });
@@ -407,9 +430,11 @@ function renderQuestion() {
         result.textContent = points === 1 ? 'Correct' : points > 0 ? 'Partially correct' : 'Incorrect';
         const explanation = document.createElement('div');
         const displayedAnswers = (Array.isArray(question.answer) ? question.answer : [question.answer])
-            .map(answer => ['sequence', 'matching'].includes(question.type) ? question.options[choices.indexOf(answer)] :
+            .map(answer => question.type === 'sequence'
+                ? formatSequenceOption(question, answer, state.statementOrders[state.index])
+                : question.type === 'matching' ? question.options[choices.indexOf(answer)] :
                 choices[state.optionOrders[state.index].indexOf(answer)]);
-        const answerLabel = question.type === 'sequence' ? 'Correct order' : question.type === 'matching' ? 'Correct matches' :
+        const answerLabel = question.type === 'sequence' ? 'Correct sequence' : question.type === 'matching' ? 'Correct matches' :
             displayedAnswers.length === 1 ? 'Correct Answer' : 'Correct Answers';
         const answerText = question.type === 'matching'
             ? displayedAnswers.map((answer, index) => `${question.items[index]} — ${answer}`).join('; ')
@@ -434,7 +459,7 @@ function renderQuestion() {
 }
 
 function scoreQuestion(question, answer) {
-    if (question.type === 'sequence' || question.type === 'matching') {
+    if (question.type === 'matching') {
         return answer.filter((choice, index) => choice === question.answer[index]).length / question.answer.length;
     }
     if (question.type !== 'multiple') return answer === question.answer ? 1 : 0;

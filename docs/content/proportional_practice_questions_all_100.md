@@ -19,7 +19,7 @@ This independent practice collection follows the six-domain Version 1.1 blueprin
 4. Use the randomized [practice exam](../pages/exam.html) to select 5–105 questions in increments of five.
 5. Confirm current requirements and question formats in Anthropic's official exam guide.
 
-The bank mixes single-select, multiple-response, ordering, and matching practice. Multiple-response items award partial credit per correct selection; ordering and matching award partial credit per correct position or pair. The interactive exam presents ordering and matching controls, while the domain pages show the source questions and answers. These independent practice formats are not a statement of the live exam format.
+The bank mixes single-select, multiple-response, ordering, and matching practice. Ordering items present five shuffled statements and five candidate sequences, with one correct choice. Multiple-response items award partial credit per correct selection; matching items award partial credit per correct pair. The interactive exam presents these formats, while the domain pages show the source questions and answers. These independent practice formats are not a statement of the live exam format.
 
 ## Scenario archetypes
 
