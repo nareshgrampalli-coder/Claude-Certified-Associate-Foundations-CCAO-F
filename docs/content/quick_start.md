@@ -36,7 +36,7 @@ Choose an exam length from 5 to 105 questions in multiples of five (the default 
 
 The Version 1.1 exam guide describes scenario-based multiple-choice items that specify how many responses to select. Ordering and matching here are supplementary learning exercises, not confirmed live-exam formats. Partial credit for multiple-response and matching items is a learning aid; ordering choices are scored correct or incorrect.
 
-The separate AI Fluency practice includes 12 questions, three for each 4D competency. Submit all answers to see the total score, percentage, and competency breakdown; you can review your answers afterward.
+The separate AI Fluency practice includes 12 questions, three for each 4D competency. Submit all answers to see correct answers out of 12, the percentage, and correct answers out of three for each competency. This is practice feedback, not an official exam score. You can review submitted answers afterward.
 
 Treat the result as a learning signal, not a pass prediction. The practice exam is untimed and its score does not convert to Anthropic's scaled passing score. Review the current official guide and prep courses for the actual format.
 
