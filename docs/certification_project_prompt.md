@@ -48,7 +48,11 @@ Other requirements: [optional]
    components, map them to the domains, and provide three original practice
    questions per component. Present one question at a time with Previous,
    Next, and Submit controls. Reveal the component in the answer explanation,
-   not in the question. Do not invent a framework when none is applicable.
+   not in the question. After all framework questions are submitted, show a
+   score card with the total correct, percentage, and score breakdown by
+   component. Allow students to review their submitted answers afterward.
+   Clearly label the score as practice feedback, not an official exam score.
+   Do not invent a framework when none is applicable.
 
 ## Practice questions and exam
 
@@ -99,9 +103,11 @@ Other requirements: [optional]
    saved-session resume, and reset confirmation. For ordering questions,
    verify that five statements are shuffled, five distinct sequence choices
    are shown as single-select options, and the saved statement mapping remains
-   stable when resuming. Check local links and case-sensitive paths. Run the
-   relevant tests and verify representative pages and interactions in a
-   browser when available.
+   stable when resuming. For framework practice, verify the score card's
+   total, percentage, component breakdown, availability only after all
+   answers are submitted, and answer-review navigation. Check local links and
+   case-sensitive paths. Run the relevant tests and verify representative
+   pages and interactions in a browser when available.
 4. Implement and verify the project, rather than only producing a plan.
    Report what was created, the sources and exam version used, test results,
    unresolved uncertainties, and any limitations. Do not commit or deploy

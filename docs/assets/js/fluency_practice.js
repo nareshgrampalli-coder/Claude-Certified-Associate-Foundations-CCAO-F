@@ -1,3 +1,25 @@
+const fluencyCompetencies = ['Delegation', 'Description', 'Discernment', 'Diligence'];
+
+function calculateFluencyScore(questions, selections) {
+    const competencyTotals = new Map(fluencyCompetencies.map(name => [name, { score: 0, total: 0 }]));
+    let score = 0;
+    questions.forEach((question, index) => {
+        const correct = selections[index] === question.answer;
+        const competency = competencyTotals.get(question.competency);
+        competency.total++;
+        if (correct) {
+            score++;
+            competency.score++;
+        }
+    });
+    return {
+        score,
+        total: questions.length,
+        percentage: Math.round(score / questions.length * 100),
+        competencies: [...competencyTotals].map(([name, result]) => ({ name, ...result }))
+    };
+}
+
 function initializeFluencyPractice(container) {
     const headings = [...container.querySelectorAll('h3')]
         .filter(heading => /^Question \d+$/.test(heading.textContent.trim()));
@@ -15,7 +37,8 @@ function initializeFluencyPractice(container) {
             /^[A-D]\)/.test(node.textContent.trim()));
         const details = nodes.find(node => node.tagName === 'DETAILS');
         const answer = details && details.textContent.match(/Correct answer:\s*([A-D])\./);
-        if (options.length !== 4 || !answer ||
+        const competency = details && details.textContent.match(/Framework:\s*(Delegation|Description|Discernment|Diligence)\./);
+        if (options.length !== 4 || !answer || !competency ||
             options.some((option, i) => !option.textContent.trim().startsWith(`${'ABCD'[i]})`))) {
             throw new Error(`Invalid AI Fluency practice question ${index + 1}.`);
         }
@@ -29,6 +52,7 @@ function initializeFluencyPractice(container) {
             prompt,
             options: options.map(option => option.textContent.trim().replace(/^[A-D]\)\s*/, '')),
             answer: answer[1],
+            competency: competency[1],
             explanation: explanation.innerHTML
         };
     }));
@@ -50,8 +74,57 @@ function initializeFluencyPractice(container) {
     const selections = Array(questions.length).fill(null);
     const submitted = Array(questions.length).fill(false);
     let index = 0;
+    let showingResults = false;
+
+    function renderResults(focusHeading = false) {
+        const results = calculateFluencyScore(questions, selections);
+        const heading = document.createElement('h3');
+        heading.textContent = 'AI Fluency test score';
+        heading.tabIndex = -1;
+        const card = document.createElement('section');
+        card.className = 'fluency-score-card';
+        card.setAttribute('aria-labelledby', 'fluency-score-title');
+        const title = document.createElement('h4');
+        title.id = 'fluency-score-title';
+        title.textContent = 'Your results';
+        const summary = document.createElement('p');
+        summary.className = 'fluency-score-summary';
+        summary.textContent = `${results.score} / ${results.total} correct (${results.percentage}%)`;
+        const breakdownHeading = document.createElement('h4');
+        breakdownHeading.textContent = 'Competency breakdown';
+        const table = document.createElement('table');
+        table.className = 'fluency-score-table';
+        table.innerHTML = '<thead><tr><th scope="col">Competency</th><th scope="col">Score</th></tr></thead>';
+        const body = document.createElement('tbody');
+        results.competencies.forEach(competency => {
+            const row = document.createElement('tr');
+            const name = document.createElement('th');
+            name.scope = 'row';
+            name.textContent = competency.name;
+            const score = document.createElement('td');
+            score.textContent = `${competency.score} / ${competency.total}`;
+            row.append(name, score);
+            body.append(row);
+        });
+        table.append(body);
+        card.append(title, summary, breakdownHeading, table);
+        const review = document.createElement('button');
+        review.type = 'button';
+        review.textContent = 'Review answers';
+        review.addEventListener('click', () => {
+            showingResults = false;
+            index = 0;
+            render(true);
+        });
+        practice.replaceChildren(heading, card, review);
+        if (focusHeading) heading.focus();
+    }
 
     function render(focusHeading = false) {
+        if (showingResults) {
+            renderResults(focusHeading);
+            return;
+        }
         const question = questions[index];
         const heading = document.createElement('h3');
         heading.textContent = `Question ${index + 1} of ${questions.length}`;
@@ -104,9 +177,14 @@ function initializeFluencyPractice(container) {
         previous.addEventListener('click', () => { index--; render(true); });
         const next = document.createElement('button');
         next.type = 'button';
-        next.textContent = 'Next question';
-        next.disabled = index === questions.length - 1;
-        next.addEventListener('click', () => { index++; render(true); });
+        const isLastQuestion = index === questions.length - 1;
+        next.textContent = isLastQuestion ? 'View score' : 'Next question';
+        next.disabled = isLastQuestion && submitted.some(isSubmitted => !isSubmitted);
+        next.addEventListener('click', () => {
+            if (isLastQuestion) showingResults = true;
+            else index++;
+            render(true);
+        });
         navigation.append(previous, next);
 
         practice.replaceChildren(heading, prompt, form);
@@ -121,6 +199,11 @@ function initializeFluencyPractice(container) {
             practice.append(feedback);
         }
         practice.append(navigation);
+        if (isLastQuestion && !submitted.every(Boolean)) {
+            const reminder = document.createElement('p');
+            reminder.textContent = 'Submit all 12 answers to view your score.';
+            practice.append(reminder);
+        }
         if (focusHeading) heading.focus();
     }
 

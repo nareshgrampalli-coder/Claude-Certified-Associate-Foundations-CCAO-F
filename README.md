@@ -22,7 +22,7 @@ The Version 1.1 guide describes scenario-based multiple-choice items with the re
 
 Questions are randomized when a new exam starts; resuming an exam retains its saved order. Domain questions and scenario groups are also shuffled on page load. Resetting an exam requires confirmation and clears its saved progress.
 
-The [AI Fluency guide](docs/content/ai_fluency_4d_framework.md) includes 12 separate practice questions, three for each 4D competency. On the study site, answer feedback identifies the relevant competency, and Previous and Next allow navigation. Their order is randomized on page load, and progress lasts until the page is reloaded or left.
+The [AI Fluency guide](docs/content/ai_fluency_4d_framework.md) includes 12 separate practice questions, three for each 4D competency. On the study site, answer feedback identifies the relevant competency, Previous and Next allow navigation, and a score card reports the total, percentage, and competency breakdown after all answers are submitted. Their order is randomized on page load, and progress lasts until the page is reloaded or left.
 
 ## Exam reference
 

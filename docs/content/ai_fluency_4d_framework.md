@@ -76,7 +76,9 @@ task—not relying on prompting alone.
 
 Choose an answer and submit it to see feedback. Use Previous and Next to
 review the questions; the order is randomized on each page load and progress
-lasts until you leave or reload the page.
+lasts until you leave or reload the page. Submit all 12 answers to view a score
+card with the overall result and breakdown by competency; you can review your
+answers afterward.
 These questions are specific to the 4D Framework and are separate from the
 randomized domain practice exam.
 
