@@ -12,7 +12,7 @@ function initializeFluencyPractice(container) {
             nodes.push(node);
         }
         const options = nodes.filter(node => node.tagName === 'P' &&
-            /^\*\*?[A-D]\)|^[A-D]\)/.test(node.textContent.trim()));
+            /^[A-D]\)/.test(node.textContent.trim()));
         const details = nodes.find(node => node.tagName === 'DETAILS');
         const answer = details && details.textContent.match(/Correct answer:\s*([A-D])\./);
         if (options.length !== 4 || !answer ||

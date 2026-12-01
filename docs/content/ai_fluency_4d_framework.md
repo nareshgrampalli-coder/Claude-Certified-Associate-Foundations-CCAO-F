@@ -90,8 +90,10 @@ of work?
 decisions to the responsible manager.
 
 **B)** Let Claude approve refunds based on past cases and have managers audit decisions after they are sent.
+
 **C)** Have a manager approve the prompt once, then send later drafts without
 reviewing individual messages.
+
 **D)** Define a broad handoff rule but let Claude infer which refunds need manager approval from past examples.
 
 <details>
